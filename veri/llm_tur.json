@@ -1,0 +1,332 @@
+{
+ "Dg-Icr1i6db-2026-12-23": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Intro to ML/AI Oturumu",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg-MuMPtbd7-2026-12-16": {
+  "tur": "Film Gösterimi",
+  "baslik": "Dune Çöl Gezegeni Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg-wJsdoq3m-2026-12-22": {
+  "tur": "Buluşma & Toplantı",
+  "baslik": "CreaTECH+ Hazırlık Toplantısı",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg219uRoNmK-2026-12-16": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Özel Görelilik Sunumu ve Gözlem",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg3Ce2YIhJw-2026-12-17": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "Karaoke ve Quiz Gecesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg4uKNnNgFm-2026-12-16": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Kendini Savunma Eğitimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg5arJ4xvkB-2026-12-18": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Yılbaşı Temalı Toast Atölyesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg5qRP1IHpE-2026-12-14": {
+  "tur": "Kermes, Stant & Market",
+  "baslik": "Yılbaşı Kermesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg7iNJhNhL--2026-12-18": {
+  "tur": "Buluşma & Toplantı",
+  "baslik": "Yurtdışı Planları Buluşması",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg8Cqc7oCLA-2026-12-23": {
+  "tur": "Yarışma & Hackathon",
+  "baslik": "O Ses İnovasyon Şarkı Yarışması",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dg8Gji_yg21-2026-12-17": {
+  "tur": "Film Gösterimi",
+  "baslik": "Tenzing Film Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgcKRNyRxbs-2026-12-03": {
+  "tur": "Kermes, Stant & Market",
+  "baslik": "Lösemili Çocuklar Yararına Potlaç",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgcafjaRUs2-2026-12-03": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Drawing Night Çizim Etkinliği",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgfOT71KSZ8-2026-12-20": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Virtual DevFest Türkiye Sesli Yapay Zekâ Atölyesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgjhoQhI_Qi-2026-12-05": {
+  "tur": "Spor & Maç",
+  "baslik": "Amerikan Futbolu Maçı",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dgm-WkXAk89-2026-12-07": {
+  "tur": "Kermes, Stant & Market",
+  "baslik": "Tanıtım ve Stant Etkinliği",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dgm-WkXAk89-2026-12-08": {
+  "tur": "Kermes, Stant & Market",
+  "baslik": "Tanıtım ve Stant Etkinliği",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgpMxT-COjq-2027-02-27": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "4th IZTECH Quantum Days",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgpMxT-COjq-2027-02-28": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "4th IZTECH Quantum Days",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgpNhIZuges-2026-12-09": {
+  "tur": "Film Gösterimi",
+  "baslik": "4 Ay, 3 Hafta, 2 Gün Film Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgpRuRkikZ9-2026-12-10": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Yılbaşı Kawaii Mini Monster Atölyesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgpbvA6F5Zt-2026-12-10": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Akademik Yolculuk Sohbeti",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgplVk0MWgl-2026-12-10": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "AIDS Farkındalık Semineri",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dgpm8lSodci-2026-12-09": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Late Night Talks ile Gülce Aksu Söyleşisi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgptjxuCCMO-2026-12-15": {
+  "tur": "Başvuru & Fırsat",
+  "baslik": "IZTECH Roboleague Ön Başvurusu",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgptjxuCCMO-2026-12-19": {
+  "tur": "Başvuru & Fırsat",
+  "baslik": "IZTECH Roboleague Klasik Kategori Başvurusu",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgptjxuCCMO-2026-12-20": {
+  "tur": "Yarışma & Hackathon",
+  "baslik": "IZTECH Roboleague 2026",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgrzjgaCFmy-2026-12-14": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Büyük Ölçekli Projelerde Liderlik ve Yönetim",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dgu9ssto04f-2026-12-10": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "ChemisTree Yeni Yıl Ağacı Süsleme",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DguM7gEtUmf-2026-12-20": {
+  "tur": "Sosyal Sorumluluk & Farkındalık",
+  "baslik": "Bir Kutu Bin Umut Bağış Kampanyası",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DguQ4aXM9Dv-2026-12-10": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Agentic Coding Eğitimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgulI-FiMa2-2026-12-31": {
+  "tur": "Başvuru & Fırsat",
+  "baslik": "EU OptiDAMS Projesi Yüksek Lisans ve Doktora İlanı",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgwmJOfttC3-2026-12-20": {
+  "tur": "Başvuru & Fırsat",
+  "baslik": "Yapay Zekâ ve İklim Çözümleri Doktora Bursu",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgwpON8IA3X-2026-12-16": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Excel Eğitimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "Dgx---WoYMF-2026-12-15": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Yılbaşı Workshopu",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgxEeX0Mh7Q-2026-12-24": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "İYTEEN Yılbaşı Partisi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgzbUfnNJIg-2026-12-21": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Yılbaşı NFT Tasarım Atölyesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DgzndGDR0zt-2026-12-15": {
+  "tur": "Film Gösterimi",
+  "baslik": "Avengers Infinity War ve Endgame Film Gecesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhAHE9aNKC3-2026-12-25": {
+  "tur": "Kermes, Stant & Market",
+  "baslik": "Yilbasi Marketi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhATu3axqO3-2026-12-22": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Korkuyu Beklerken Okuma Atölyesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhAdNGbADT3-2026-12-22": {
+  "tur": "Gezi & Ziyaret",
+  "baslik": "Webrazzi Sessions Builders İstanbul Gezisi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhBPhTmNZak-2026-12-23": {
+  "tur": "Film Gösterimi",
+  "baslik": "Yılbaşı Film Gecesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhDVfx7F2EQ-2026-12-23": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Yapay Zeka ve Araştırma Sohbeti",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhDeUBhxQz1-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Gıda Mühendisliğinde Uluslararası Kariyer Yolculuğu",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhEOOCHxHUp-2026-12-18": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Tostarlık Boyama Atölyesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhF0OWyAMZ1-2026-12-23": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "Yılbaşı Dans Gecesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhFeExNINMa-2026-12-23": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Devre 101 Uygulamalı Etkinlik",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhFfZb3tv67-2026-12-21": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Staj ve Kariyer Söyleşisi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhFyl0FhYyo-2026-12-26": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Pixilation Film Çekimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhH4RZPtEb6-2026-12-22": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "SolidWorks Eğitimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhHw4bCNR8q-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Physics Talks: Meet Our Professor",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhINNmuCPQD-2026-12-24": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "Game Night",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhISbZuN0td-2026-12-23": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "ChEristmas Yeni Yıl Programı",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhIvoVuhhYt-2026-12-22": {
+  "tur": "Eğitim & Atölye",
+  "baslik": "Yapay Zeka Destekli Yazılım Geliştirme Eğitimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhLEehEPIrd-2026-12-22": {
+  "tur": "Film Gösterimi",
+  "baslik": "Cars 1 Film Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhLEehEPIrd-2026-12-23": {
+  "tur": "Film Gösterimi",
+  "baslik": "Cars 2 Film Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhLEehEPIrd-2026-12-25": {
+  "tur": "Film Gösterimi",
+  "baslik": "Cars 3 Film Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhLQEidIJtI-2026-12-22": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "Kostüm Partisi ve Meme Quiz Gecesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhLRY2osXdA-2026-12-21": {
+  "tur": "Kermes, Stant & Market",
+  "baslik": "Yeni Yıl Kermesi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhN731utflA-2026-12-23": {
+  "tur": "Oyun, Quiz & Eğlence Gecesi",
+  "baslik": "ChEristmas Yılbaşı Etkinliği",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhNJbHgPsiV-2026-12-24": {
+  "tur": "Buluşma & Toplantı",
+  "baslik": "Yıl Sonu Toplantısı",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhNLZHEF9rN-2026-12-25": {
+  "tur": "Gezi & Ziyaret",
+  "baslik": "Konak Kültürpark Yılbaşı Market Gezisi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhNkb9kqviq-2026-12-24": {
+  "tur": "Film Gösterimi",
+  "baslik": "Ağaç Süsleme ve Evde Tek Başına 2 Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhNph4qSBDu-2026-12-23": {
+  "tur": "Film Gösterimi",
+  "baslik": "Amores Perros Film Gösterimi",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhNsJalIzjc-2026-12-23": {
+  "tur": "Yarışma & Hackathon",
+  "baslik": "O Ses İnovasyon Etkinliği",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "DhNts9QN4Ph-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Zulme Ses Ver: Filistin Programı",
+  "model": "gemini-3.5-flash-lite"
+ }
+}
