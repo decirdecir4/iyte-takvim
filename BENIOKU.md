@@ -1,0 +1,87 @@
+# İYTE Topluluk Etkinlik Takvimi
+
+İYTE topluluklarının Instagram gönderi açıklamalarını okuyup, içindeki tarih, saat ve yer
+bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
+
+- **Yapay zekâ yok:** tarih, saat ve yer kurallarla (düzenli ifadelerle) çıkarılır.
+- **Kimsenin bilgisayarında çalışmaz:** her gece 00.00'da ve öğlen 12.00'de GitHub Actions çalışır, site GitHub Pages'te durur.
+- **Yalnızca yeni gönderilere bakar:** Apify'dan sadece son taramadan sonra atılan gönderiler istenir. Ücret dönen gönderi sayısına göre işlediği için maliyet ayda yaklaşık 0,6 $, yani Apify'ın aylık 5 $'lık ücretsiz hakkının içinde kalır.
+
+## Nasıl çalışır?
+
+```
+GitHub Actions (her gece 00.00, öğlen 12.00)
+  └─ python guncelle.py
+       1. veri/durum.json → son tarama ne zamandı?
+       2. cek_apify.py    → Apify'dan yalnızca o tarihten (2 gün payla) yeni gönderiler
+       3. veri/gonderiler.json → daha önce görülmemiş gönderiler eklenir (aynı gönderi iki kez girmez)
+       4. ayristir.py     → açıklamadan tarih/saat/yer; etkinlik olmayanlar kenarda kalır
+       5. takvim_olustur.py → site/index.html + site/etkinlikler.ics
+  └─ veri/ ve site/ depoya kaydedilir, site GitHub Pages'e yayımlanır
+```
+
+Bir adım hata verirse (Apify kredisi biter, Instagram engeller, testler başarısız olur)
+site **değişmez**, eski hâliyle yayında kalır. GitHub da depo sahibine e-posta ile haber verir.
+
+## Kurulum (bir kerelik, ~15 dakika)
+
+1. **Apify hesabı:** <https://apify.com> adresinden ücretsiz hesap aç.
+   Settings → API & Integrations → **Personal API token**'ı kopyala.
+2. **GitHub deposu:** GitHub'da yeni bir depo aç (örn. `iyte-takvim`) ve bu klasörün içeriğini yükle.
+   Herkese açık depo olursa GitHub Actions dakikaları ücretsizdir.
+3. **Anahtarı ekle:** Depoda Settings → Secrets and variables → Actions → **New repository secret**.
+   Adı `APIFY_TOKEN`, değeri 1. adımda kopyaladığın anahtar.
+4. **Pages'i aç:** Settings → Pages → Source: **GitHub Actions**.
+5. **İlk çalıştırma:** Actions sekmesi → "Günlük güncelleme" → **Run workflow**.
+   Birkaç dakika sonra site `https://KULLANICI-ADIN.github.io/iyte-takvim/` adresinde yayında olur.
+
+Bundan sonra kimsenin bir şey yapmasına gerek yok.
+
+**İlk koşuda kontrol et:** Apify panelinde (Billing/Usage) koşunun ne kadar tuttuğunu gör.
+Yeni gönderisi olmayan profiller için ücret alınmamalı. Tek bir koşu en fazla 0,50 $ harcayabilir
+(`APIFY_MAKS_UCRET_USD` ile değiştirilebilir).
+
+## Elle çalıştırmak
+
+```bash
+export APIFY_TOKEN='anahtarın'           # Apify anahtarı
+python3 guncelle.py                       # gerçek tarama
+python3 guncelle.py --cekme               # çekmeden, eldeki veriyle siteyi yeniden oluştur
+python3 guncelle.py --ornek kayit.json    # Apify yerine kayıtlı bir Apify çıktısıyla dene (ücretsiz)
+python3 test_ayristir.py                  # ayrıştırıcı testleri
+```
+
+## Topluluk eklemek / çıkarmak
+
+- `topluluklar.txt`: izlenecek Instagram hesapları, satır başına bir tane.
+- `veri/topluluklar_sks.tsv`: SKS listesi; sitede görünen resmî adlar buradan gelir.
+- `topluluk_adlari.py`: kısaltmalar (ADT, TÜDAT, Caracals…). Arama bunlarla da çalışır.
+- `takvim_olustur.py` → `KATEGORILER`: hangi topluluk hangi renk/kategoride.
+
+## Neyi tanır?
+
+- `25 Aralık`, `25 Aralık 2026`, `2-3 Ocak`, `December 25`, `25.12.2026`, `25/12`, `📅 25.12`
+- `bugün`, `yarın`, `bu akşam`, `Cuma günü` (gönderi tarihine göre)
+- Saat: `saat 18.00`, `18:30`, `⏰ 19.00-21.00`; yer: `📍 …`, `Yer: …`, `Konum: …`
+- `Son başvuru …`, `… tarihine kadar` → takvimde ⏳ son tarih ("akşama kadar" gibi gün içi ifadeler hariç)
+- Geçmişe dönük gönderiler ("kareler", "gerçekleştirdik", "10 Kasım 1938") etkinlik sayılmaz
+- Parantez içindeki yan tarihler ("(21 Aralık gece çıkış)") ayrı etkinlik sayılmaz
+- Aynı etkinlik tekrar paylaşılırsa takvimde tek kayıt kalır
+- Açıklamadaki telefon numaraları sitede `[telefon gizlendi]` olarak görünür
+
+Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa sistem göremez.
+
+## Dosyalar
+
+| Dosya | Görevi |
+|---|---|
+| `guncelle.py` | Tüm akış (çek → ayıkla → site) |
+| `cek_apify.py` | Apify'dan artımlı çekme |
+| `ayristir.py` | Kural tabanlı tarih/saat/yer çıkarımı |
+| `takvim_olustur.py` | Siteyi ve .ics dosyasını üretir |
+| `sablon.html` | Sitenin tasarımı |
+| `.github/workflows/gunluk.yml` | Gece 00.00 / öğlen 12.00 otomasyonu |
+| `veri/gonderiler.json` | Biriken tüm gönderiler |
+| `veri/durum.json` | Son tarama zamanı |
+| `veri/ilk_gorulme.json` | Her etkinliğin ilk görüldüğü gün ("Son eklenenler" için) |
+| `cek.py`, `veri/donustur.py`, `veri/ham*.`… | İlk, tarayıcıyla yapılan toplamadan kalan eski araçlar |

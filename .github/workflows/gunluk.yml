@@ -1,0 +1,62 @@
+# Her gece 00.00'da (Türkiye saati) ve öğlen 12.00'de çalışır:
+# yeni Instagram gönderilerini Apify'dan çeker, kuralla ayrıştırır, siteyi GitHub Pages'e yayımlar.
+# Hiçbir yapay zekâ modeli kullanılmaz; kimsenin bilgisayarında çalışmaz.
+name: Günlük güncelleme
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 21:00 UTC = 00:00 TR
+    - cron: "0 9 * * *"    # 09:00 UTC = 12:00 TR (aynı gün duyurulan etkinlikler için)
+  workflow_dispatch:        # Actions sekmesinden elle de çalıştırılabilir
+
+permissions:
+  contents: write   # güncellenen veriyi depoya kaydetmek için
+  pages: write
+  id-token: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: Europe/Istanbul
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ayrıştırıcı testleri
+        run: python test_ayristir.py
+
+      - name: Yeni gönderileri çek ve siteyi oluştur
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python guncelle.py
+
+      - name: Güncellenen veriyi depoya kaydet
+        run: |
+          git config user.name "iyte-takvim-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri site
+          git diff --cached --quiet || git commit -m "Otomatik güncelleme: $(date '+%Y-%m-%d %H:%M')"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  yayinla:
+    needs: guncelle
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    steps:
+      - id: dagit
+        uses: actions/deploy-pages@v4
