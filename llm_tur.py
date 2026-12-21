@@ -17,7 +17,7 @@ ONBELLEK = KOK / "veri" / "llm_tur.json"
 TR = timezone(timedelta(hours=3))
 TABAN = "https://generativelanguage.googleapis.com/v1beta"
 MODELLER = [m for m in os.environ.get(
-    "LLM_MODELLER", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-4-hydrogen,gemini-2.5-flash-lite").split(",") if m]
+    "LLM_MODELLER", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-4-hydrogen").split(",") if m]
 PAKET = 8            # bir istekte en fazla kaç gönderi
 MAKS_ISTEK = 15      # bir gecede en fazla istek (ilk doldurmada ~70 etkinlik ≈ 9 istek)
 ARA = 5              # istekler arası saniye
@@ -149,8 +149,9 @@ def zenginlestir(etkinlikler, gonderiler, anahtar=None, bekle=time.sleep, sor_=N
     anahtar = anahtar if anahtar is not None else os.environ.get("GEMINI_API_KEY", "")
     sor_ = sor_ or sor
     onbellek = json.loads(ONBELLEK.read_text("utf-8")) if ONBELLEK.exists() else {}
-    onbellek = {k: v for k, v in onbellek.items() if v.get("surum") == SURUM}  # eski tür listesi: yeniden sor
-    eksik = [e for e in etkinlikler if e["id"] not in onbellek]
+    # Eski tür listesinden kalanlar yeniden sorulur, ama yenisi gelene kadar dosyada kalır
+    guncel = lambda i: onbellek.get(i, {}).get("surum") == SURUM
+    eksik = [e for e in etkinlikler if not guncel(e["id"])]
     if not eksik:
         return 0, "tür: yeni etkinlik yok"
     if not anahtar:
@@ -168,7 +169,7 @@ def zenginlestir(etkinlikler, gonderiler, anahtar=None, bekle=time.sleep, sor_=N
             break
         paket = sira[i:i + PAKET]
         istenen = {e["id"] for _, es in paket for e in es}
-        for deneme in range(4):
+        for deneme in range(6):
             if model_sira >= len(MODELLER):
                 break
             model = MODELLER[model_sira]
@@ -176,17 +177,21 @@ def zenginlestir(etkinlikler, gonderiler, anahtar=None, bekle=time.sleep, sor_=N
             try:
                 cevap = sor_(model, istem_metni(paket), anahtar)
                 for s in cevap.get("sonuclar", []):
-                    if s.get("id") in istenen and s["id"] not in onbellek:
+                    if s.get("id") in istenen and not guncel(s["id"]):
                         onbellek[s["id"]] = {"tur": tur_duzelt(s.get("tur")), "baslik": baslik_duzelt(s.get("baslik")),
                                              "model": model, "surum": SURUM}
                         yeni += 1
                 break
             except urllib.error.HTTPError as h:
                 hatalar.append(f"HTTP {h.code} ({model})")
-                if h.code in (429, 401, 403, 404) or deneme >= 1:
-                    model_sira += 1          # sınır/erişim sorunu ya da ısrarlı yoğunluk: sıradaki model
+                if h.code in (429, 401, 403, 404):
+                    model_sira += 1          # sınır ya da erişim sorunu: sıradaki model
+                elif h.code >= 500:          # yoğunluk genelde geçicidir: önce bekleyip aynı modeli yeniden dene
+                    bekle(30 * (deneme + 1))
+                    if deneme % 2 == 1:
+                        model_sira += 1      # iki deneme olmadıysa sıradaki modele geç
                 else:
-                    bekle(20)                # 503 yoğunluk: biraz bekleyip yeniden dene
+                    model_sira += 1
             except Exception as h:            # ağ, zaman aşımı, bozuk cevap: takvimi asla durdurma
                 hatalar.append(f"{type(h).__name__} ({model})")
                 model_sira += 1 if deneme >= 1 else 0
@@ -196,7 +201,7 @@ def zenginlestir(etkinlikler, gonderiler, anahtar=None, bekle=time.sleep, sor_=N
             break
         bekle(ARA)
     ONBELLEK.write_text(json.dumps(dict(sorted(onbellek.items())), ensure_ascii=False, indent=1), "utf-8")
-    kalan = len([e for e in etkinlikler if e["id"] not in onbellek])
+    kalan = len([e for e in etkinlikler if not guncel(e["id"])])
     mesaj = f"tür: {yeni} etkinliğe Gemini ile tür verildi" + (f", {kalan} etkinlik sonraki geceye kaldı" if kalan else "")
     if hatalar:
         mesaj += f" (sorunlar: {', '.join(dict.fromkeys(hatalar))})"
