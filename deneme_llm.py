@@ -19,7 +19,7 @@ from takvim_olustur import telefon_gizle  # noqa: E402
 KOK = Path(__file__).resolve().parent
 TR = timezone(timedelta(hours=3))
 TABAN = "https://generativelanguage.googleapis.com/v1beta"
-MODELLER = [m for m in os.environ.get("LLM_MODELLER", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-2.5-flash-lite").split(",") if m]
+MODELLER = [m for m in os.environ.get("LLM_MODELLER", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-4-hydrogen,gemini-2.5-flash-lite").split(",") if m]
 PAKET = 6          # bir istekte kaç gönderi
 ARA = 6            # istekler arası saniye (dakikada 15 istek sınırının altında kalmak için)
 
