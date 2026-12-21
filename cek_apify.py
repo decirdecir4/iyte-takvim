@@ -48,7 +48,7 @@ def _istek(yontem, yol, token, govde=None, sorgu=None):
 
 
 def yeni_gonderiler(kullanicilar, su_tarihten_yeni, token=None):
-    """kullanicilar: ['ieeeiyte', ...]; su_tarihten_yeni: 'YYYY-MM-DD' (UTC).
+    """kullanicilar: ['ieeeiyte', ...]; su_tarihten_yeni: 'YYYY-MM-DDTHH:MM:SSZ' (UTC zaman damgası).
     Apify'ın ham gönderi kayıtlarını (dict listesi) döndürür."""
     token = token or os.environ.get("APIFY_TOKEN")
     if not token:

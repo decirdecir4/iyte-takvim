@@ -9,7 +9,7 @@ Hiçbir yapay zekâ modeli kullanılmaz. Her gece GitHub Actions bunu çalışt�
 
 Adımlar:
  1. veri/durum.json'daki son tarama zamanını oku (ilk seferde eldeki en yeni gönderiden bulunur).
- 2. Apify'dan yalnızca o zamandan (2 gün payla) sonraki gönderileri iste.  →  "D yöntemi"
+ 2. Apify'dan yalnızca o andan (3 saat payla) sonraki gönderileri iste.  →  "D yöntemi"
  3. Daha önce görülmemiş gönderileri veri/gonderiler.json'a ekle (aynı kodlu gönderi tekrar eklenmez).
  4. ayristir.py: açıklamalardan tarih/saat/yer çıkar; etkinlik olmayanlar kenarda kalır.
  5. takvim_olustur.py: site/index.html ve site/etkinlikler.ics'i yaz.
@@ -25,7 +25,7 @@ KOK = Path(__file__).resolve().parent
 VERI = KOK / "veri"
 SITE = KOK / "site"
 TR = timezone(timedelta(hours=3))
-PAY = timedelta(days=2)  # saat dilimi ve geç görünen gönderiler için güvenlik payı
+PAY = timedelta(hours=3)  # geç görünen gönderiler için küçük güvenlik payı (fazlası tekrar ücretlendirilir)
 
 
 def oku(yol, varsayilan):
@@ -82,7 +82,9 @@ def main():
             son = datetime.fromtimestamp(max(g["zaman"] for g in gonderiler.values()), TR)
         else:
             son = simdi - timedelta(days=21)  # hiç veri yoksa son 3 hafta
-        esik = (son - PAY).astimezone(timezone.utc).strftime("%Y-%m-%d")
+        # Tam zaman damgası (UTC) verilir; yalnızca tarih verilirse Apify o günün tamamını
+        # tekrar döndürür ve zaten bilinen gönderiler için de ücret alınır.
+        esik = (son - PAY).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
         if "--ornek" in arg:
             ogeler = json.loads(Path(arg[arg.index("--ornek") + 1]).read_text(encoding="utf-8"))

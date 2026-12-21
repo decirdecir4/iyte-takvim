@@ -13,7 +13,7 @@ bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
 GitHub Actions (her gece 00.00, öğlen 12.00)
   └─ python guncelle.py
        1. veri/durum.json → son tarama ne zamandı?
-       2. cek_apify.py    → Apify'dan yalnızca o tarihten (2 gün payla) yeni gönderiler
+       2. cek_apify.py    → Apify'dan yalnızca o andan (3 saat payla) yeni gönderiler
        3. veri/gonderiler.json → daha önce görülmemiş gönderiler eklenir (aynı gönderi iki kez girmez)
        4. ayristir.py     → açıklamadan tarih/saat/yer; etkinlik olmayanlar kenarda kalır
        5. takvim_olustur.py → site/index.html + site/etkinlikler.ics
