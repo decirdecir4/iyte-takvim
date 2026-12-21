@@ -6,7 +6,7 @@ bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
 - **Yapay zekâ yok:** tarih, saat ve yer kurallarla (düzenli ifadelerle) çıkarılır.
 - **Kimsenin bilgisayarında çalışmaz:** her gece 00.00'da GitHub Actions çalışır, site GitHub Pages'te durur.
 - **Yalnızca yeni gönderilere bakar:** Apify'dan sadece son taramadan sonra atılan gönderiler istenir.
-- **Maliyet ayda ~4,3 $:** Apify taranan her profil için ücret alır (~0,0017 $), yeni gönderi olmasa bile. Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, yalnızca pazar geceleri (pazartesi 00.00) bakılır. Aylık 5 $'lık ücretsiz hakkın içinde kalır.
+- **Maliyet ayda ~4,3 $:** Apify taranan her profil için ücret alır (~0,0017 $), yeni gönderi olmasa bile. Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, yalnızca pazar geceleri (pazartesi 00.00) bakılır. Günlük listedeki topluluk 3 ay paylaşım yapmazsa haftalığa düşer; haftalıktaki topluluk ancak art arda 3 pazar gecesi yeni gönderisi görülürse günlüğe çıkar (bir hafta boş geçerse sayaç sıfırlanır). Durum `veri/seviye.json` dosyasında tutulur. Aylık 5 $'lık ücretsiz hakkın içinde kalır.
 
 ## Nasıl çalışır?
 
@@ -15,7 +15,7 @@ GitHub Actions (her gece 00.00)
   └─ python guncelle.py
        1. veri/durum.json → son tarama ne zamandı?
        2. cek_apify.py    → Apify'dan yalnızca o andan (3 saat payla) yeni gönderiler
-                            (her gece aktif topluluklar, pazar geceleri sessizler de)
+                            (her gece günlük liste, pazar geceleri haftalık liste de)
        3. veri/gonderiler.json → daha önce görülmemiş gönderiler eklenir (aynı gönderi iki kez girmez)
        4. ayristir.py     → açıklamadan tarih/saat/yer; etkinlik olmayanlar kenarda kalır
        5. takvim_olustur.py → site/index.html + site/etkinlikler.ics

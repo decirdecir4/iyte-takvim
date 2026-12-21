@@ -34,6 +34,8 @@ AKTIF_SURE = timedelta(days=90)
 # GitHub'ın zamanlayıcısı gecikebildiği için pazartesi sabah 06.00'ya kadar başlayan çalıştırma da pazar gecesi sayılır.
 # O gece bir sebeple atlanırsa 8 gün dolunca ilk gece telafi edilir.
 TELAFI_SURE = timedelta(days=8)
+# Haftalık listeden günlüğe çıkmak için art arda kaç pazar gecesi yeni gönderi görülmeli
+GEREKEN_SERI = 3
 
 
 def oku(yol, varsayilan):
@@ -57,6 +59,44 @@ def son_gonderi_gunleri(gonderiler):
         if gun > son.get(g["hesap"], ""):
             son[g["hesap"]] = gun
     return son
+
+
+def seviyeleri_yukle(takip, son_gonderi, sinir):
+    """veri/seviye.json: {"gunluk": [...], "haftalik": {topluluk: seri}}.
+    Günlük listedeki topluluk 3 aydır paylaşım yapmadıysa haftalığa düşer.
+    Haftalıktaki topluluk ise yalnızca seri_guncelle ile (art arda 3 hafta) günlüğe çıkar."""
+    kayit = oku(VERI / "seviye.json", None)
+    gunluk, haftalik = (set(kayit["gunluk"]), dict(kayit["haftalik"])) if kayit else (set(), {})
+    dusenler = []
+    for h in takip:
+        if h not in gunluk and h not in haftalik:  # yeni eklenen ya da ilk kurulum
+            if son_gonderi.get(h, "") >= sinir:
+                gunluk.add(h)
+            else:
+                haftalik[h] = 0
+        elif h in gunluk and son_gonderi.get(h, "") < sinir:
+            gunluk.discard(h)
+            haftalik[h] = 0
+            dusenler.append(h)
+    takip = set(takip)
+    return {"gunluk": sorted(gunluk & takip),
+            "haftalik": {h: n for h, n in sorted(haftalik.items()) if h in takip}}, dusenler
+
+
+def seri_guncelle(seviye, icerikli):
+    """Haftalık tarama sonrası: o hafta gönderi gelen topluluğun serisi 1 artar, gelmeyeninki sıfırlanır.
+    Seri GEREKEN_SERI'ye ulaşınca topluluk günlüğe çıkar. Çıkanların listesini döndürür."""
+    cikanlar = []
+    for h in list(seviye["haftalik"]):
+        seri = seviye["haftalik"][h] + 1 if h in icerikli else 0
+        if seri >= GEREKEN_SERI:
+            del seviye["haftalik"][h]
+            seviye["gunluk"].append(h)
+            cikanlar.append(h)
+        else:
+            seviye["haftalik"][h] = seri
+    seviye["gunluk"].sort()
+    return cikanlar
 
 
 def donustur(oge, takip, adlar):
@@ -106,8 +146,10 @@ def main():
         # veri/son_gonderi.json her topluluğun bilinen son gönderi gününü tutar (her taramada güncellenir).
         son_gonderi = son_gonderi_gunleri(gonderiler)
         sinir = (simdi - AKTIF_SURE).strftime("%Y-%m-%d")
-        aktif = [h for h in takip if son_gonderi.get(h, "") >= sinir]
-        sessiz = [h for h in takip if h not in aktif]
+        seviye, dusenler = seviyeleri_yukle(takip, son_gonderi, sinir)
+        aktif, sessiz = seviye["gunluk"], list(seviye["haftalik"])
+        if dusenler:
+            print(f"3 aydır paylaşım yok, haftalığa düştü: {', '.join(dusenler)}")
         pazar_gecesi = (simdi - timedelta(hours=6)).weekday() == 6
         haftalik = (pazar_gecesi and simdi - son_tam >= timedelta(days=1)) or simdi - son_tam >= TELAFI_SURE
         gun = simdi.date()
@@ -130,10 +172,14 @@ def main():
         taranan = sum(len(p) for p, _ in gruplar)
 
         degisen = 0
+        icerikli = set()  # bu taramada yeni gönderisi gelen topluluklar
         for oge in ogeler:
             g = donustur(oge, set(takip), adlar)
             if not g:
                 continue
+            kaynak = kullanici_adi(oge.get("inputUrl"))
+            if g["zaman"] >= (son_tam - PAY).timestamp():
+                icerikli.update({kaynak, g["hesap"]} & set(takip))
             if g["kod"] not in gonderiler:
                 gonderiler[g["kod"]] = g
                 yeni_kodlar.append(g["kod"])
@@ -143,6 +189,13 @@ def main():
         havuz["hesaplar"] = {h: adlar.get(h, {}).get("ad", h) for h in takip}
         yaz(VERI / "gonderiler.json", havuz)
         yaz(VERI / "son_gonderi.json", dict(sorted(son_gonderi_gunleri(gonderiler).items())))
+        if haftalik:
+            for h in seri_guncelle(seviye, icerikli):
+                print(f"{h}: {GEREKEN_SERI} hafta üst üste paylaşım yaptı, artık her gece taranacak")
+            seriler = {h: n for h, n in seviye["haftalik"].items() if n}
+            if seriler:
+                print("Günlüğe çıkma yolunda: " + ", ".join(f"{h} {n}/{GEREKEN_SERI}" for h, n in seriler.items()))
+        yaz(VERI / "seviye.json", seviye)
         yaz(VERI / "son_tarama.json", {"tarih": simdi.strftime("%Y-%m-%d"), "profil": taranan, "kodlar": yeni_kodlar})
         print(f"{len(yeni_kodlar)} yeni gönderi eklendi, {degisen} açıklama güncellendi. Toplam {len(gonderiler)} gönderi.")
 

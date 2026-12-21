@@ -50,5 +50,13 @@ print("✓" if iyi else "✗", "apify dönüşümü:", g and (g["hesap"], g["zam
 iyi = donustur({"error": "not_found", "inputUrl": "x"}, set(), {}) is None; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "hatalı Apify kaydı atlanır")
 
+# Haftalıktan günlüğe çıkış: art arda 3 hafta paylaşım şart, bir hafta boş geçerse seri sıfırlanır
+from guncelle import seri_guncelle
+sv = {"gunluk": [], "haftalik": {"a": 0, "b": 0}}
+haftalar = [{"a", "b"}, {"a", "b"}, {"a"}, {"a", "b"}]  # b 3. hafta paylaşmıyor
+cikis = [seri_guncelle(sv, h) for h in haftalar]
+iyi = cikis == [[], [], ["a"], []] and sv == {"gunluk": ["a"], "haftalik": {"b": 1}}; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "3 hafta seri kuralı:", cikis, sv)
+
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)
