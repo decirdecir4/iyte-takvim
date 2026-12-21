@@ -60,8 +60,21 @@ def iste(model, gonderiler, token):
         "Authorization": f"Bearer {token}", "Content-Type": "application/json",
         "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
     with urllib.request.urlopen(istek, timeout=120) as y:
-        cevap = json.load(y)
-    return json.loads(cevap["choices"][0]["message"]["content"]).get("sonuclar", []), cevap.get("usage", {})
+        ham = y.read().decode("utf-8", errors="replace")
+    try:
+        cevap = json.loads(ham)
+        icerik = (cevap["choices"][0]["message"]["content"] or "").strip()
+        if icerik.startswith("```"):  # ```json ... ``` sarmalı
+            icerik = icerik.split("\n", 1)[1].rsplit("```", 1)[0]
+        return json.loads(icerik).get("sonuclar", []), cevap.get("usage", {})
+    except (json.JSONDecodeError, KeyError, IndexError, TypeError) as h:
+        raise ValueError(f"çözülemedi: {h}; ham cevap: {ham[:400]!r}")
+
+
+def kaydet(sonuc, kullanim, hatalar):
+    (KOK / "llm_sonuc.json").write_text(json.dumps(
+        {"sonuclar": sonuc, "kullanim": kullanim, "okunamayan": hatalar, "turler": TURLER},
+        ensure_ascii=False, indent=1), "utf-8")
 
 
 def main():
@@ -72,6 +85,7 @@ def main():
                         key=lambda g: g["zaman"])
     sonuc, kullanim, hatalar = {}, {"istek": 0, "girdi": 0, "cikti": 0}, []
     model_sira = 0
+    art_arda_hata = [0]
     for i in range(0, len(gonderiler), PAKET):
         paket = gonderiler[i:i + PAKET]
         for deneme in range(4):
@@ -85,6 +99,8 @@ def main():
                 kullanim["girdi"] += u.get("prompt_tokens", 0)
                 kullanim["cikti"] += u.get("completion_tokens", 0)
                 print(f"{i + len(paket)}/{len(gonderiler)} gönderi ({model})", flush=True)
+                art_arda_hata[0] = 0
+                kaydet(sonuc, kullanim, hatalar)
                 break
             except urllib.error.HTTPError as h:
                 govde = h.read().decode(errors="replace")[:300]
@@ -95,15 +111,16 @@ def main():
                     model_sira += 1
                 else:
                     time.sleep(30 * (deneme + 1))
-            except (urllib.error.URLError, json.JSONDecodeError, KeyError, TimeoutError) as h:
+            except (urllib.error.URLError, ValueError, TimeoutError) as h:
                 print(f"Hata ({model}): {h}", flush=True)
+                art_arda_hata[0] += 1
+                if art_arda_hata[0] >= 6:
+                    sys.exit("Üst üste 6 hata: deneme durduruldu.")
                 time.sleep(10)
         else:
             hatalar.append([g["kod"] for g in paket])
         time.sleep(ARA)
-    (KOK / "llm_sonuc.json").write_text(json.dumps(
-        {"sonuclar": sonuc, "kullanim": kullanim, "okunamayan": hatalar, "turler": TURLER},
-        ensure_ascii=False, indent=1), "utf-8")
+    kaydet(sonuc, kullanim, hatalar)
     print(f"Bitti: {len(sonuc)}/{len(gonderiler)} gönderi okundu, {kullanim}")
 
 
