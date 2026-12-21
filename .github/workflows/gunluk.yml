@@ -1,13 +1,19 @@
 # Her gece 00.00'da (Türkiye saati) çalışır: yeni Instagram gönderilerini Apify'dan çeker,
 # kuralla ayrıştırır, siteyi GitHub Pages'e yayımlar. Son 3 ayda paylaşım yapmamış
 # topluluklara her gece değil, yalnızca pazar geceleri bakılır (maliyeti düşük tutmak için).
-# Hiçbir yapay zekâ modeli kullanılmaz; kimsenin bilgisayarında çalışmaz.
+# Tarih/saat/yer kurallarla bulunur; yalnızca etkinlik türü ve temiz başlık için Google Gemini'nin
+# ücretsiz sürümü kullanılır (çalışmazsa atlanır). Kimsenin bilgisayarında çalışmaz.
 name: Günlük güncelleme
 
 on:
   schedule:
     - cron: "0 21 * * *"   # 21:00 UTC = 00:00 TR
   workflow_dispatch:        # Actions sekmesinden elle de çalıştırılabilir
+    inputs:
+      apifysiz:
+        description: "Apify'a sorma (ücretsiz): yalnızca türleri doldur ve siteyi yeniden oluştur"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # güncellenen veriyi depoya kaydetmek için
@@ -37,7 +43,8 @@ jobs:
       - name: Yeni gönderileri çek ve siteyi oluştur
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: python guncelle.py
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python guncelle.py ${{ inputs.apifysiz && '--cekme' || '' }}
 
       - name: Güncellenen veriyi depoya kaydet
         run: |

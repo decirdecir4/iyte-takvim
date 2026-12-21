@@ -58,5 +58,31 @@ cikis = [seri_guncelle(sv, h) for h in haftalar]
 iyi = cikis == [[], [], ["a"], []] and sv == {"gunluk": ["a"], "haftalik": {"b": 1}}; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "3 hafta seri kuralı:", cikis, sv)
 
+# Gemini tür/başlık katmanı: tür düzeltme, önbellek, anahtarsız ve hatalı durumlar takvimi durdurmaz
+import llm_tur, tempfile, urllib.error, io
+iyi = (llm_tur.tur_duzelt("Kermes") == "Kermes, Stant & Market" and llm_tur.tur_duzelt("Quiz & Eğlence Gecesi") == "Oyun, Quiz & Eğlence Gecesi"
+       and llm_tur.tur_duzelt("Film Gösterimi") == "Film Gösterimi" and llm_tur.tur_duzelt("uzay gemisi") == "Diğer"); ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "tür düzeltme")
+llm_tur.ONBELLEK = Path(tempfile.mkdtemp()) / "llm_tur.json"
+gon = {"ABC": {"kod": "ABC", "hesap": "h", "zaman": 1797781371, "aciklama": "Film gecesi 24 Aralık 20.00 · 0532 123 45 67"}}
+etk_ = [{"id": "ABC-2026-12-24", "tarih": "2026-12-24", "saat": "20:00", "tur": "etkinlik"}]
+giden = []
+def sahte(model, metin, anahtar):
+    giden.append(metin)
+    return {"sonuclar": [{"id": "ABC-2026-12-24", "tur": "Film", "baslik": "  Yılbaşı Film Gecesi "}, {"id": "uydurma", "tur": "Diğer", "baslik": "x"}]}
+n1, _ = llm_tur.zenginlestir(etk_, gon, anahtar="x", bekle=lambda s: None, sor_=sahte)
+n2, m2 = llm_tur.zenginlestir(etk_, gon, anahtar="x", bekle=lambda s: None, sor_=sahte)  # önbellekten
+kayit = json.loads(llm_tur.ONBELLEK.read_text())
+iyi = (n1 == 1 and n2 == 0 and len(giden) == 1 and "0532" not in giden[0] and "uydurma" not in kayit
+       and kayit["ABC-2026-12-24"]["tur"] == "Film Gösterimi" and kayit["ABC-2026-12-24"]["baslik"] == "Yılbaşı Film Gecesi"); ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "Gemini önbelleği, telefon gizleme, uydurma id reddi:", kayit)
+llm_tur.ONBELLEK = Path(tempfile.mkdtemp()) / "llm_tur.json"
+def bozuk(model, metin, anahtar):
+    raise urllib.error.HTTPError("u", 503, "yoğun", {}, io.BytesIO(b""))
+n3, m3 = llm_tur.zenginlestir(etk_, gon, anahtar="x", bekle=lambda s: None, sor_=bozuk)
+n4, m4 = llm_tur.zenginlestir(etk_, gon, anahtar="", bekle=lambda s: None, sor_=bozuk)
+iyi = n3 == 0 and "sonraki geceye" in m3 and n4 == 0 and "GEMINI_API_KEY yok" in m4; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "Gemini çalışmazsa sessizce atlanır:", m3, "|", m4)
+
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)

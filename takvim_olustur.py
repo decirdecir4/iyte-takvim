@@ -89,8 +89,14 @@ def main():
     ilk = json.loads(ilk_yol.read_text(encoding="utf-8")) if ilk_yol.exists() else {}
     from topluluk_adlari import adlar
     ad = adlar()
+    tur_yol = KOK / "veri" / "llm_tur.json"
+    turler = json.loads(tur_yol.read_text(encoding="utf-8")) if tur_yol.exists() else {}
     for e in etkinlikler:
         e["kategori"] = kategori(e["hesap"])
+        t = turler.get(e["id"]) or {}
+        e["etkinlik_turu"] = t.get("tur")  # Gemini'nin verdiği tür (yoksa None)
+        if t.get("baslik"):
+            e["baslik"] = t["baslik"]
         e["aciklama"] = telefon_gizle(e["aciklama"])
         if e["hesap"] in ad:
             e["hesap_adi"] = ad[e["hesap"]]["ad"]

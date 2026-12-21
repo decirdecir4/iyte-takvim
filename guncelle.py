@@ -203,6 +203,11 @@ def main():
     import takvim_olustur
     sys.argv = sys.argv[:1]  # alt betikler kendi argümanlarını okumasın
     ayristir.main()
+    # Gemini: kuralların bulduğu yeni etkinliklere tür ve temiz başlık (çalışmazsa takvim yine oluşur)
+    import llm_tur
+    etk = json.loads((VERI / "etkinlikler.json").read_text(encoding="utf-8"))["etkinlikler"]
+    havuz_son = oku(VERI / "gonderiler.json", {"gonderiler": {}})["gonderiler"]
+    print(llm_tur.zenginlestir(etk, havuz_son)[1], flush=True)
     takvim_olustur.main()
 
     SITE.mkdir(exist_ok=True)

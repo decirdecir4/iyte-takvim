@@ -1,0 +1,184 @@
+"""Kuralların bulduğu etkinliklere Google Gemini ile tür ve temiz başlık ekler.
+
+Tarih, saat, yer ve "etkinlik mi" kararı kurallarda (ayristir.py) kalır; Gemini bunlara dokunamaz.
+Sonuçlar veri/llm_tur.json'da saklanır, böylece her etkinlik yalnızca bir kez sorulur (gecede genelde 1 istek).
+GEMINI_API_KEY yoksa ya da Gemini o gece çalışmazsa sessizce atlanır; etkinlikler yine takvime girer.
+"""
+import json
+import os
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+KOK = Path(__file__).resolve().parent
+ONBELLEK = KOK / "veri" / "llm_tur.json"
+TR = timezone(timedelta(hours=3))
+TABAN = "https://generativelanguage.googleapis.com/v1beta"
+MODELLER = [m for m in os.environ.get(
+    "LLM_MODELLER", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-4-hydrogen,gemini-2.5-flash-lite").split(",") if m]
+PAKET = 8            # bir istekte en fazla kaç gönderi
+MAKS_ISTEK = 15      # bir gecede en fazla istek (ilk doldurmada ~70 etkinlik ≈ 9 istek)
+ARA = 5              # istekler arası saniye
+
+TURLER = [
+    "Söyleşi & Seminer", "Eğitim & Atölye", "Film Gösterimi", "Oyun, Quiz & Eğlence Gecesi",
+    "Kermes, Stant & Market", "Sosyal Sorumluluk & Farkındalık", "Spor & Maç", "Yarışma & Hackathon",
+    "Gezi & Ziyaret", "Buluşma & Toplantı", "Başvuru & Fırsat", "Diğer",
+]
+
+SISTEM = """İYTE öğrenci topluluklarının Instagram duyurularındaki etkinliklere tür ve kısa başlık veriyorsun.
+Her gönderide etkinliklerin kimliği (id) ve tarihi zaten belirlenmiş; sen yalnızca her id için tür ve başlık seç.
+Tarih, saat ya da yer değiştirme; yeni etkinlik ekleme; verilen her id için tam bir cevap döndür.
+
+tur alanı AŞAĞIDAKİ SATIRLARDAN BİRİNİN TAMAMI olmalı (kelimesi kelimesine, kısaltmadan):
+{turler}
+
+baslik: Türkçe, en fazla 60 karakter, etkinliğin ne olduğunu söylesin. Türkçe karakterleri (ç, ğ, ı, İ, ö, ş, ü) koru.
+Emoji, hashtag, tarih ve saat yazma. Topluluk adını başlığa ekleme. İngilizce özel adları (film, konuşmacı) olduğu gibi bırak.
+
+Yalnızca şu JSON'u döndür: {{"sonuclar": [{{"id": "...", "tur": "...", "baslik": "..."}}]}}"""
+
+
+def json_bul(x):
+    """Cevabın içinde {"sonuclar": ...} taşıyan ilk metni bulur (API biçimi değişse de çalışsın diye)."""
+    if isinstance(x, str):
+        t = x.strip()
+        if t.startswith("```"):
+            t = t.split("\n", 1)[-1].rsplit("```", 1)[0]
+        if t.startswith("{") and "sonuclar" in t:
+            try:
+                return json.loads(t)
+            except json.JSONDecodeError:
+                return None
+        return None
+    for v in (x.values() if isinstance(x, dict) else x if isinstance(x, list) else []):
+        r = json_bul(v)
+        if r is not None:
+            return r
+    return None
+
+
+def post(adres, govde, anahtar, ek=None):
+    istek = urllib.request.Request(adres, data=json.dumps(govde).encode(), method="POST", headers={
+        "x-goog-api-key": anahtar, "Content-Type": "application/json", **(ek or {})})
+    with urllib.request.urlopen(istek, timeout=120) as y:
+        return y.read().decode("utf-8", errors="replace")
+
+
+def sor(model, metin, anahtar):
+    """Önce yeni Interactions API, desteklenmezse klasik generateContent. {"sonuclar": [...]} döndürür."""
+    sistem = SISTEM.format(turler="\n".join(f"- {t}" for t in TURLER))
+    denemeler = [
+        (f"{TABAN}/interactions", {"model": model, "system_instruction": sistem, "input": metin,
+                                  "response_format": {"type": "text", "mime_type": "application/json"}},
+         {"Api-Revision": "2026-05-20"}),
+        (f"{TABAN}/models/{model}:generateContent", {
+            "systemInstruction": {"parts": [{"text": sistem}]},
+            "contents": [{"role": "user", "parts": [{"text": metin}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}, None),
+    ]
+    son = None
+    for adres, govde, ek in denemeler:
+        try:
+            bulunan = json_bul(json.loads(post(adres, govde, anahtar, ek)))
+        except urllib.error.HTTPError as h:
+            if h.code in (400, 404):
+                son = h
+                continue
+            raise
+        if bulunan is None:
+            raise ValueError("cevapta sonuç yok")
+        return bulunan
+    raise son or ValueError("hiçbir adres çalışmadı")
+
+
+def tur_duzelt(t):
+    """Modelin yazdığı türü listedeki karşılığına çevirir ("Kermes" → "Kermes, Stant & Market")."""
+    t = (t or "").strip()
+    if t in TURLER:
+        return t
+    kucuk = t.lower()
+    for tam in TURLER:
+        parcalar = [p.strip().lower() for p in tam.replace("&", ",").split(",")]
+        if kucuk and (kucuk in tam.lower() or any(p and p in kucuk for p in parcalar)):
+            return tam
+    return "Diğer"
+
+
+def baslik_duzelt(b):
+    b = " ".join((b or "").split()).strip(" -–·|\"'")
+    return b[:70] if len(b) >= 3 else None
+
+
+def istem_metni(gonderiler):
+    """gonderiler: [(gonderi, [etkinlik, ...])]"""
+    from takvim_olustur import telefon_gizle
+    parca = []
+    for g, es in gonderiler:
+        gun = datetime.fromtimestamp(g["zaman"], TR).strftime("%Y-%m-%d")
+        ids = "\n".join(f"- id: {e['id']} | tarih: {e['tarih']}" + (f" {e['saat']}" if e.get("saat") else "")
+                        + (" | son başvuru" if e.get("tur") == "son-tarih" else "") for e in es)
+        parca.append(f"### gönderi ({gun}, {g.get('hesap_adi') or g['hesap']})\netkinlikler:\n{ids}\n"
+                     f"açıklama:\n{telefon_gizle((g.get('aciklama') or '')[:1500])}")
+    return "\n\n".join(parca)
+
+
+def zenginlestir(etkinlikler, gonderiler, anahtar=None, bekle=time.sleep, sor_=None):
+    """Önbellekte olmayan etkinlikleri Gemini'ye sorar, önbelleği günceller.
+    Döndürür: (yeni_sayisi, mesaj). Hiçbir durumda hata fırlatmaz."""
+    anahtar = anahtar if anahtar is not None else os.environ.get("GEMINI_API_KEY", "")
+    sor_ = sor_ or sor
+    onbellek = json.loads(ONBELLEK.read_text("utf-8")) if ONBELLEK.exists() else {}
+    eksik = [e for e in etkinlikler if e["id"] not in onbellek]
+    if not eksik:
+        return 0, "tür: yeni etkinlik yok"
+    if not anahtar:
+        return 0, f"tür: GEMINI_API_KEY yok, {len(eksik)} etkinlik türsüz kaldı"
+    kodlu = {}
+    for e in eksik:
+        kod = e["id"][:-11]
+        if kod in gonderiler:
+            kodlu.setdefault(kod, []).append(e)
+    sira = [(gonderiler[k], es) for k, es in kodlu.items()]
+    yeni, model_sira, istek, hatalar = 0, 0, 0, []
+    for i in range(0, len(sira), PAKET):
+        if istek >= MAKS_ISTEK:
+            hatalar.append("gecelik istek sınırı")
+            break
+        paket = sira[i:i + PAKET]
+        istenen = {e["id"] for _, es in paket for e in es}
+        for deneme in range(4):
+            if model_sira >= len(MODELLER):
+                break
+            model = MODELLER[model_sira]
+            istek += 1
+            try:
+                cevap = sor_(model, istem_metni(paket), anahtar)
+                for s in cevap.get("sonuclar", []):
+                    if s.get("id") in istenen and s["id"] not in onbellek:
+                        onbellek[s["id"]] = {"tur": tur_duzelt(s.get("tur")), "baslik": baslik_duzelt(s.get("baslik")),
+                                             "model": model}
+                        yeni += 1
+                break
+            except urllib.error.HTTPError as h:
+                hatalar.append(f"HTTP {h.code} ({model})")
+                if h.code in (429, 401, 403, 404) or deneme >= 1:
+                    model_sira += 1          # sınır/erişim sorunu ya da ısrarlı yoğunluk: sıradaki model
+                else:
+                    bekle(20)                # 503 yoğunluk: biraz bekleyip yeniden dene
+            except Exception as h:            # ağ, zaman aşımı, bozuk cevap: takvimi asla durdurma
+                hatalar.append(f"{type(h).__name__} ({model})")
+                model_sira += 1 if deneme >= 1 else 0
+                bekle(10)
+        if model_sira >= len(MODELLER):
+            hatalar.append("tüm modeller denendi")
+            break
+        bekle(ARA)
+    ONBELLEK.write_text(json.dumps(dict(sorted(onbellek.items())), ensure_ascii=False, indent=1), "utf-8")
+    kalan = len([e for e in etkinlikler if e["id"] not in onbellek])
+    mesaj = f"tür: {yeni} etkinliğe Gemini ile tür verildi" + (f", {kalan} etkinlik sonraki geceye kaldı" if kalan else "")
+    if hatalar:
+        mesaj += f" (sorunlar: {', '.join(dict.fromkeys(hatalar))})"
+    return yeni, mesaj
