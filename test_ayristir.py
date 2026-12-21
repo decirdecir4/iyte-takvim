@@ -60,8 +60,9 @@ print("✓" if iyi else "✗", "3 hafta seri kuralı:", cikis, sv)
 
 # Gemini tür/başlık katmanı: tür düzeltme, önbellek, anahtarsız ve hatalı durumlar takvimi durdurmaz
 import llm_tur, tempfile, urllib.error, io
-iyi = (llm_tur.tur_duzelt("Kermes") == "Kermes, Stant & Market" and llm_tur.tur_duzelt("Quiz & Eğlence Gecesi") == "Oyun, Quiz & Eğlence Gecesi"
-       and llm_tur.tur_duzelt("Film Gösterimi") == "Film Gösterimi" and llm_tur.tur_duzelt("uzay gemisi") == "Diğer"); ok += iyi; toplam += 1
+iyi = (llm_tur.tur_duzelt("Kermes") == "Kermes & Stant" and llm_tur.tur_duzelt("Quiz & Eğlence Gecesi") == "Eğlence Gecesi"
+       and llm_tur.tur_duzelt("Kostüm Partisi") == "Parti" and llm_tur.tur_duzelt("Film Gösterimi") == "Film Gösterimi"
+       and llm_tur.tur_duzelt("uzay gemisi") == "Diğer" and len(set(llm_tur.TUR_RENK.values())) == len(llm_tur.TURLER)); ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "tür düzeltme")
 llm_tur.ONBELLEK = Path(tempfile.mkdtemp()) / "llm_tur.json"
 gon = {"ABC": {"kod": "ABC", "hesap": "h", "zaman": 1797781371, "aciklama": "Film gecesi 24 Aralık 20.00 · 0532 123 45 67"}}

@@ -22,18 +22,36 @@ PAKET = 8            # bir istekte en fazla kaç gönderi
 MAKS_ISTEK = 15      # bir gecede en fazla istek (ilk doldurmada ~70 etkinlik ≈ 9 istek)
 ARA = 5              # istekler arası saniye
 
-TURLER = [
-    "Söyleşi & Seminer", "Eğitim & Atölye", "Film Gösterimi", "Oyun, Quiz & Eğlence Gecesi",
-    "Kermes, Stant & Market", "Sosyal Sorumluluk & Farkındalık", "Spor & Maç", "Yarışma & Hackathon",
-    "Gezi & Ziyaret", "Buluşma & Toplantı", "Başvuru & Fırsat", "Diğer",
+# Tür, renk ve tanım tek yerde: site filtreleri ve takvim renkleri buradan gelir.
+# Sıra = sitedeki filtre listesinin sırası. SURUM değişince bütün etkinlikler yeniden sınıflandırılır.
+SURUM = 2
+TUR_BILGI = [
+    ("Atölye & Eğitim", "#2563eb", "katılımcının kendisinin bir şey yaptığı ya da öğrendiği: eğitim, workshop, bootcamp, okuma/boyama atölyesi"),
+    ("Söyleşi & Seminer", "#0d9488", "katılımcının birini dinlediği: konuk konuşmacı, kariyer sohbeti, panel, sunum, konferans"),
+    ("Film Gösterimi", "#7c3aed", "film ya da dizi gösterimi, film gecesi"),
+    ("Konser & Sahne", "#c026d3", "izleyici olarak izlenen gösteri: konser, tiyatro, dans gösterisi, sergi, performans"),
+    ("Parti", "#e11d48", "parti, yılbaşı partisi, kostüm partisi, mezuniyet partisi; genelde müzikli, biletli ya da mekânda"),
+    ("Eğlence Gecesi", "#ea580c", "herkesin katıldığı oyunlu sosyal etkinlik: quiz, karaoke, game night, dans gecesi, kutlama programı"),
+    ("Kermes & Stant", "#ca8a04", "kermes, tanıtım standı, yılbaşı marketi, satış"),
+    ("Yarışma", "#65a30d", "hackathon, turnuva, şarkı/fotoğraf/proje yarışması"),
+    ("Spor", "#15803d", "maç, antrenman, spor etkinliği"),
+    ("Gezi", "#0ea5e9", "şehir içi ya da dışı gezi, gözlem gezisi, ziyaret"),
+    ("Sosyal Sorumluluk", "#92400e", "bağış kampanyası, farkındalık etkinliği, gönüllülük"),
+    ("Toplantı", "#475569", "topluluk içi toplantı: tanışma, hazırlık toplantısı, genel kurul, yıl sonu toplantısı"),
+    ("Başvuru & İlan", "#6b7280", "katılınan bir etkinlik değil: yönetim kurulu alımı, burs, staj, yüksek lisans/doktora ilanı, sponsor çağrısı"),
+    ("Diğer", "#9ca3af", "hiçbirine açıkça uymayan"),
 ]
+TURLER = [t for t, _, _ in TUR_BILGI]
+TUR_RENK = {t: r for t, r, _ in TUR_BILGI}
 
 SISTEM = """İYTE öğrenci topluluklarının Instagram duyurularındaki etkinliklere tür ve kısa başlık veriyorsun.
 Her gönderide etkinliklerin kimliği (id) ve tarihi zaten belirlenmiş; sen yalnızca her id için tür ve başlık seç.
 Tarih, saat ya da yer değiştirme; yeni etkinlik ekleme; verilen her id için tam bir cevap döndür.
 
-tur alanı AŞAĞIDAKİ SATIRLARDAN BİRİNİN TAMAMI olmalı (kelimesi kelimesine, kısaltmadan):
+tur alanı AŞAĞIDAKİ TÜR ADLARINDAN BİRİ olmalı (yalnızca ":" işaretinden önceki ad, kelimesi kelimesine):
 {turler}
+Ayrım kuralları: dinleniyorsa Söyleşi, uygulanıyorsa Atölye. İzleniyorsa Konser & Sahne, katılınıyorsa Eğlence Gecesi.
+Adında "parti" geçen ya da parti olarak duyurulan etkinlik Parti'dir.
 
 baslik: Türkçe, en fazla 60 karakter, etkinliğin ne olduğunu söylesin. Türkçe karakterleri (ç, ğ, ı, İ, ö, ş, ü) koru.
 Emoji, hashtag, tarih ve saat yazma. Topluluk adını başlığa ekleme. İngilizce özel adları (film, konuşmacı) olduğu gibi bırak.
@@ -69,7 +87,7 @@ def post(adres, govde, anahtar, ek=None):
 
 def sor(model, metin, anahtar):
     """Önce yeni Interactions API, desteklenmezse klasik generateContent. {"sonuclar": [...]} döndürür."""
-    sistem = SISTEM.format(turler="\n".join(f"- {t}" for t in TURLER))
+    sistem = SISTEM.format(turler="\n".join(f"- {t}: {tanim}" for t, _, tanim in TUR_BILGI))
     denemeler = [
         (f"{TABAN}/interactions", {"model": model, "system_instruction": sistem, "input": metin,
                                   "response_format": {"type": "text", "mime_type": "application/json"}},
@@ -131,6 +149,7 @@ def zenginlestir(etkinlikler, gonderiler, anahtar=None, bekle=time.sleep, sor_=N
     anahtar = anahtar if anahtar is not None else os.environ.get("GEMINI_API_KEY", "")
     sor_ = sor_ or sor
     onbellek = json.loads(ONBELLEK.read_text("utf-8")) if ONBELLEK.exists() else {}
+    onbellek = {k: v for k, v in onbellek.items() if v.get("surum") == SURUM}  # eski tür listesi: yeniden sor
     eksik = [e for e in etkinlikler if e["id"] not in onbellek]
     if not eksik:
         return 0, "tür: yeni etkinlik yok"
@@ -159,7 +178,7 @@ def zenginlestir(etkinlikler, gonderiler, anahtar=None, bekle=time.sleep, sor_=N
                 for s in cevap.get("sonuclar", []):
                     if s.get("id") in istenen and s["id"] not in onbellek:
                         onbellek[s["id"]] = {"tur": tur_duzelt(s.get("tur")), "baslik": baslik_duzelt(s.get("baslik")),
-                                             "model": model}
+                                             "model": model, "surum": SURUM}
                         yeni += 1
                 break
             except urllib.error.HTTPError as h:

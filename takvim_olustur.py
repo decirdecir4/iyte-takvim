@@ -37,6 +37,9 @@ def telefon_gizle(metin):
     return TELEFON.sub("[telefon gizlendi]", metin or "")
 
 
+from llm_tur import TUR_RENK, SURUM  # noqa: E402
+
+
 def kategori(hesap):
     for ad, renk, hesaplar in KATEGORILER[:-1]:
         if hesap in hesaplar:
@@ -94,6 +97,8 @@ def main():
     for e in etkinlikler:
         e["kategori"] = kategori(e["hesap"])
         t = turler.get(e["id"]) or {}
+        if t.get("surum") != SURUM:
+            t = {}  # eski tür listesinden kalma: yeniden sınıflandırılana kadar türsüz
         e["etkinlik_turu"] = t.get("tur")  # Gemini'nin verdiği tür (yoksa None)
         if t.get("baslik"):
             e["baslik"] = t["baslik"]
@@ -123,6 +128,7 @@ def main():
     yuk = {
         "olusturulma": veri.get("olusturulma"),
         "kategoriler": {ad: renk for ad, renk, _ in KATEGORILER},
+        "turler": TUR_RENK,  # etkinlik türü → renk (filtre sırası da bu)
         "hesaplar": {h: ad.get(h, {"ad": a, "kisa": []}) for h, a in veri.get("hesaplar", {}).items()},
         "etkinlikler": etkinlikler,
         "bugun": bugun,
