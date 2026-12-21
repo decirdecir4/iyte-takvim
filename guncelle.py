@@ -10,6 +10,7 @@ Hiçbir yapay zekâ modeli kullanılmaz. Her gece GitHub Actions bunu çalışt�
 Adımlar:
  1. veri/durum.json'daki son tarama zamanını oku (ilk seferde eldeki en yeni gönderiden bulunur).
  2. Apify'dan yalnızca o andan (3 saat payla) sonraki gönderileri iste.  →  "D yöntemi"
+    Son 3 ayda paylaşım yapmamış topluluklara her gece değil, haftada bir bakılır.
  3. Daha önce görülmemiş gönderileri veri/gonderiler.json'a ekle (aynı kodlu gönderi tekrar eklenmez).
  4. ayristir.py: açıklamalardan tarih/saat/yer çıkar; etkinlik olmayanlar kenarda kalır.
  5. takvim_olustur.py: site/index.html ve site/etkinlikler.ics'i yaz.
@@ -25,7 +26,11 @@ KOK = Path(__file__).resolve().parent
 VERI = KOK / "veri"
 SITE = KOK / "site"
 TR = timezone(timedelta(hours=3))
-PAY = timedelta(hours=3)  # geç görünen gönderiler için küçük güvenlik payı (fazlası tekrar ücretlendirilir)
+PAY = timedelta(hours=3)  # geç görünen gönderiler için küçük güvenlik payı
+# Apify, yeni gönderisi olmasa da taranan her profil için ücret alır (~0,0017 $).
+# Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, haftada bir bakılır.
+AKTIF_SURE = timedelta(days=90)
+SESSIZ_ARALIK = timedelta(days=7)
 
 
 def oku(yol, varsayilan):
@@ -75,24 +80,39 @@ def main():
     simdi = datetime.now(TR)
 
     yeni_kodlar = []
+    taranan = 0
     if "--cekme" not in arg:
-        if durum.get("son_tarama"):
-            son = datetime.fromisoformat(durum["son_tarama"])
-        elif gonderiler:
-            son = datetime.fromtimestamp(max(g["zaman"] for g in gonderiler.values()), TR)
-        else:
-            son = simdi - timedelta(days=21)  # hiç veri yoksa son 3 hafta
-        # Tam zaman damgası (UTC) verilir; yalnızca tarih verilirse Apify o günün tamamını
-        # tekrar döndürür ve zaten bilinen gönderiler için de ücret alınır.
-        esik = (son - PAY).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        def baslangic(anahtar, varsayilan):
+            return datetime.fromisoformat(durum[anahtar]) if durum.get(anahtar) else varsayilan
+        en_yeni = datetime.fromtimestamp(max(g["zaman"] for g in gonderiler.values()), TR) if gonderiler else simdi - timedelta(days=21)
+        son = baslangic("son_tarama", en_yeni)
+        son_tam = baslangic("son_tam_tarama", son)
+        damga = lambda t: (t - PAY).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+        # Aktif: son 3 ayda en az bir gönderisi olan topluluk. Diğerleri sessiz.
+        son_gonderi = {}
+        for g in gonderiler.values():
+            son_gonderi[g["hesap"]] = max(son_gonderi.get(g["hesap"], 0), g["zaman"])
+        sinir = (simdi - AKTIF_SURE).timestamp()
+        aktif = [h for h in takip if son_gonderi.get(h, 0) >= sinir]
+        sessiz = [h for h in takip if h not in aktif]
+        haftalik = simdi - son_tam >= SESSIZ_ARALIK - timedelta(hours=1)
+        # (profiller, şu andan yeni) çiftleri: her gece aktifler, haftada bir sessizler de
+        gruplar = [(aktif, damga(son))] + ([(sessiz, damga(son_tam))] if haftalik and sessiz else [])
+        print(f"{len(aktif)} aktif topluluk" + (f" + {len(sessiz)} sessiz topluluk (haftalık tarama)" if haftalik else
+              f" taranıyor; {len(sessiz)} sessiz topluluğa {(son_tam + SESSIZ_ARALIK).strftime('%d.%m')} sonrasındaki ilk gece bakılacak"), flush=True)
 
         if "--ornek" in arg:
             ogeler = json.loads(Path(arg[arg.index("--ornek") + 1]).read_text(encoding="utf-8"))
             print(f"Örnek dosyadan {len(ogeler)} kayıt okundu (Apify çağrılmadı).")
         else:
             from cek_apify import yeni_gonderiler
-            print(f"{len(takip)} profil, {esik} tarihinden yeni gönderiler isteniyor…", flush=True)
-            ogeler = yeni_gonderiler(takip, esik)
+            ogeler = []
+            for profiller, esik in gruplar:
+                if profiller:
+                    print(f"  {len(profiller)} profil, {esik} sonrası isteniyor…", flush=True)
+                    ogeler += yeni_gonderiler(profiller, esik)
+        taranan = sum(len(p) for p, _ in gruplar)
 
         degisen = 0
         for oge in ogeler:
@@ -107,7 +127,7 @@ def main():
                 degisen += 1
         havuz["hesaplar"] = {h: adlar.get(h, {}).get("ad", h) for h in takip}
         yaz(VERI / "gonderiler.json", havuz)
-        yaz(VERI / "son_tarama.json", {"tarih": simdi.strftime("%Y-%m-%d"), "profil": len(takip), "kodlar": yeni_kodlar})
+        yaz(VERI / "son_tarama.json", {"tarih": simdi.strftime("%Y-%m-%d"), "profil": taranan, "kodlar": yeni_kodlar})
         print(f"{len(yeni_kodlar)} yeni gönderi eklendi, {degisen} açıklama güncellendi. Toplam {len(gonderiler)} gönderi.")
 
     import ayristir
@@ -123,6 +143,8 @@ def main():
 
     if "--cekme" not in arg:
         durum["son_tarama"] = simdi.isoformat(timespec="seconds")
+        if haftalik:
+            durum["son_tam_tarama"] = durum["son_tarama"]
         yaz(VERI / "durum.json", durum)
     print(f"Site hazır: {SITE / 'index.html'}")
 

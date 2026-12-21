@@ -1,12 +1,12 @@
-# Her gece 00.00'da (Türkiye saati) ve öğlen 12.00'de çalışır:
-# yeni Instagram gönderilerini Apify'dan çeker, kuralla ayrıştırır, siteyi GitHub Pages'e yayımlar.
+# Her gece 00.00'da (Türkiye saati) çalışır: yeni Instagram gönderilerini Apify'dan çeker,
+# kuralla ayrıştırır, siteyi GitHub Pages'e yayımlar. Son 3 ayda paylaşım yapmamış
+# topluluklara her gece değil, haftada bir bakılır (maliyeti düşük tutmak için).
 # Hiçbir yapay zekâ modeli kullanılmaz; kimsenin bilgisayarında çalışmaz.
 name: Günlük güncelleme
 
 on:
   schedule:
     - cron: "0 21 * * *"   # 21:00 UTC = 00:00 TR
-    - cron: "0 9 * * *"    # 09:00 UTC = 12:00 TR (aynı gün duyurulan etkinlikler için)
   workflow_dispatch:        # Actions sekmesinden elle de çalıştırılabilir
 
 permissions:

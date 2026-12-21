@@ -4,16 +4,18 @@
 bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
 
 - **Yapay zekâ yok:** tarih, saat ve yer kurallarla (düzenli ifadelerle) çıkarılır.
-- **Kimsenin bilgisayarında çalışmaz:** her gece 00.00'da ve öğlen 12.00'de GitHub Actions çalışır, site GitHub Pages'te durur.
-- **Yalnızca yeni gönderilere bakar:** Apify'dan sadece son taramadan sonra atılan gönderiler istenir. Ücret dönen gönderi sayısına göre işlediği için maliyet ayda yaklaşık 0,6 $, yani Apify'ın aylık 5 $'lık ücretsiz hakkının içinde kalır.
+- **Kimsenin bilgisayarında çalışmaz:** her gece 00.00'da GitHub Actions çalışır, site GitHub Pages'te durur.
+- **Yalnızca yeni gönderilere bakar:** Apify'dan sadece son taramadan sonra atılan gönderiler istenir.
+- **Maliyet ayda ~3 $:** Apify taranan her profil için ücret alır (~0,0017 $), yeni gönderi olmasa bile. Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, haftada bir bakılır. Aylık 5 $'lık ücretsiz hakkın içinde kalır.
 
 ## Nasıl çalışır?
 
 ```
-GitHub Actions (her gece 00.00, öğlen 12.00)
+GitHub Actions (her gece 00.00)
   └─ python guncelle.py
        1. veri/durum.json → son tarama ne zamandı?
        2. cek_apify.py    → Apify'dan yalnızca o andan (3 saat payla) yeni gönderiler
+                            (her gece aktif topluluklar, haftada bir sessizler de)
        3. veri/gonderiler.json → daha önce görülmemiş gönderiler eklenir (aynı gönderi iki kez girmez)
        4. ayristir.py     → açıklamadan tarih/saat/yer; etkinlik olmayanlar kenarda kalır
        5. takvim_olustur.py → site/index.html + site/etkinlikler.ics
@@ -38,7 +40,7 @@ site **değişmez**, eski hâliyle yayında kalır. GitHub da depo sahibine e-po
 Bundan sonra kimsenin bir şey yapmasına gerek yok.
 
 **İlk koşuda kontrol et:** Apify panelinde (Billing/Usage) koşunun ne kadar tuttuğunu gör.
-Yeni gönderisi olmayan profiller için ücret alınmamalı. Tek bir koşu en fazla 0,50 $ harcayabilir
+Normal bir gece ~0,09 $, haftalık tam tarama gecesi ~0,18 $ tutar. Tek bir koşu en fazla 0,50 $ harcayabilir
 (`APIFY_MAKS_UCRET_USD` ile değiştirilebilir).
 
 ## Elle çalıştırmak
@@ -80,8 +82,8 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 | `ayristir.py` | Kural tabanlı tarih/saat/yer çıkarımı |
 | `takvim_olustur.py` | Siteyi ve .ics dosyasını üretir |
 | `sablon.html` | Sitenin tasarımı |
-| `.github/workflows/gunluk.yml` | Gece 00.00 / öğlen 12.00 otomasyonu |
+| `.github/workflows/gunluk.yml` | Her gece 00.00 otomasyonu |
 | `veri/gonderiler.json` | Biriken tüm gönderiler |
-| `veri/durum.json` | Son tarama zamanı |
+| `veri/durum.json` | Son tarama ve son haftalık tam tarama zamanı |
 | `veri/ilk_gorulme.json` | Her etkinliğin ilk görüldüğü gün ("Son eklenenler" için) |
 | `cek.py`, `veri/donustur.py`, `veri/ham*.`… | İlk, tarayıcıyla yapılan toplamadan kalan eski araçlar |
