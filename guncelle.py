@@ -30,7 +30,10 @@ PAY = timedelta(hours=3)  # geç görünen gönderiler için küçük güvenlik 
 # Apify, yeni gönderisi olmasa da taranan her profil için ücret alır (~0,0017 $).
 # Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, haftada bir bakılır.
 AKTIF_SURE = timedelta(days=90)
-SESSIZ_ARALIK = timedelta(days=7)
+# Sessiz topluluklar her pazar gecesi (pazartesi 00.00 çalıştırması) taranır.
+# GitHub'ın zamanlayıcısı gecikebildiği için pazartesi sabah 06.00'ya kadar başlayan çalıştırma da pazar gecesi sayılır.
+# O gece bir sebeple atlanırsa 8 gün dolunca ilk gece telafi edilir.
+TELAFI_SURE = timedelta(days=8)
 
 
 def oku(yol, varsayilan):
@@ -105,11 +108,14 @@ def main():
         sinir = (simdi - AKTIF_SURE).strftime("%Y-%m-%d")
         aktif = [h for h in takip if son_gonderi.get(h, "") >= sinir]
         sessiz = [h for h in takip if h not in aktif]
-        haftalik = simdi - son_tam >= SESSIZ_ARALIK - timedelta(hours=1)
+        pazar_gecesi = (simdi - timedelta(hours=6)).weekday() == 6
+        haftalik = (pazar_gecesi and simdi - son_tam >= timedelta(days=1)) or simdi - son_tam >= TELAFI_SURE
+        gun = simdi.date()
+        sonraki_pazar = gun + timedelta(days=(6 - gun.weekday()) % 7 or 7)
         # (profiller, şu andan yeni) çiftleri: her gece aktifler, haftada bir sessizler de
         gruplar = [(aktif, damga(son))] + ([(sessiz, damga(son_tam))] if haftalik and sessiz else [])
         print(f"{len(aktif)} aktif topluluk" + (f" + {len(sessiz)} sessiz topluluk (haftalık tarama)" if haftalik else
-              f" taranıyor; {len(sessiz)} sessiz topluluğa {(son_tam + SESSIZ_ARALIK).strftime('%d.%m')} sonrasındaki ilk gece bakılacak"), flush=True)
+              f" taranıyor; {len(sessiz)} sessiz topluluğa {sonraki_pazar.strftime('%d.%m')} pazar gecesi bakılacak"), flush=True)
 
         if "--ornek" in arg:
             ogeler = json.loads(Path(arg[arg.index("--ornek") + 1]).read_text(encoding="utf-8"))
