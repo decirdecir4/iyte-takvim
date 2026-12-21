@@ -46,6 +46,16 @@ def kullanici_adi(url):
     return parca[0].lower() if parca else ""
 
 
+def son_gonderi_gunleri(gonderiler):
+    """{topluluk: 'YYYY-MM-DD'}: kayıtlı son gönderi günleri + eldeki gönderilerden en yenisi."""
+    son = oku(VERI / "son_gonderi.json", {})
+    for g in gonderiler.values():
+        gun = datetime.fromtimestamp(g["zaman"], TR).strftime("%Y-%m-%d")
+        if gun > son.get(g["hesap"], ""):
+            son[g["hesap"]] = gun
+    return son
+
+
 def donustur(oge, takip, adlar):
     """Apify kaydını bizim gönderi biçimimize çevirir; uygun değilse None."""
     kod = oge.get("shortCode")
@@ -90,11 +100,10 @@ def main():
         damga = lambda t: (t - PAY).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
         # Aktif: son 3 ayda en az bir gönderisi olan topluluk. Diğerleri sessiz.
-        son_gonderi = {}
-        for g in gonderiler.values():
-            son_gonderi[g["hesap"]] = max(son_gonderi.get(g["hesap"], 0), g["zaman"])
-        sinir = (simdi - AKTIF_SURE).timestamp()
-        aktif = [h for h in takip if son_gonderi.get(h, 0) >= sinir]
+        # veri/son_gonderi.json her topluluğun bilinen son gönderi gününü tutar (her taramada güncellenir).
+        son_gonderi = son_gonderi_gunleri(gonderiler)
+        sinir = (simdi - AKTIF_SURE).strftime("%Y-%m-%d")
+        aktif = [h for h in takip if son_gonderi.get(h, "") >= sinir]
         sessiz = [h for h in takip if h not in aktif]
         haftalik = simdi - son_tam >= SESSIZ_ARALIK - timedelta(hours=1)
         # (profiller, şu andan yeni) çiftleri: her gece aktifler, haftada bir sessizler de
@@ -127,6 +136,7 @@ def main():
                 degisen += 1
         havuz["hesaplar"] = {h: adlar.get(h, {}).get("ad", h) for h in takip}
         yaz(VERI / "gonderiler.json", havuz)
+        yaz(VERI / "son_gonderi.json", dict(sorted(son_gonderi_gunleri(gonderiler).items())))
         yaz(VERI / "son_tarama.json", {"tarih": simdi.strftime("%Y-%m-%d"), "profil": taranan, "kodlar": yeni_kodlar})
         print(f"{len(yeni_kodlar)} yeni gönderi eklendi, {degisen} açıklama güncellendi. Toplam {len(gonderiler)} gönderi.")
 

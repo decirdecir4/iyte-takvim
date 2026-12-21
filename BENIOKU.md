@@ -85,5 +85,6 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 | `.github/workflows/gunluk.yml` | Her gece 00.00 otomasyonu |
 | `veri/gonderiler.json` | Biriken tüm gönderiler |
 | `veri/durum.json` | Son tarama ve son haftalık tam tarama zamanı |
+| `veri/son_gonderi.json` | Her topluluğun son gönderi günü (aktif / sessiz ayrımı için) |
 | `veri/ilk_gorulme.json` | Her etkinliğin ilk görüldüğü gün ("Son eklenenler" için) |
 | `cek.py`, `veri/donustur.py`, `veri/ham*.`… | İlk, tarayıcıyla yapılan toplamadan kalan eski araçlar |
