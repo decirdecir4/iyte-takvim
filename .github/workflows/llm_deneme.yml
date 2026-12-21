@@ -1,0 +1,26 @@
+# Deneme: açıklamaları GitHub Models'taki ücretsiz bir LLM'e okutur, takvimi DEĞİŞTİRMEZ.
+# Sonuç "llm-sonuc" adlı dosya olarak bu çalıştırmanın sayfasından indirilebilir.
+name: LLM denemesi
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  models: read
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python deneme_llm.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: llm-sonuc
+          path: llm_sonuc.json
+          if-no-files-found: ignore
