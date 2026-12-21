@@ -88,3 +88,13 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 | `veri/son_gonderi.json` | Her topluluğun son gönderi günü (aktif / sessiz ayrımı için) |
 | `veri/ilk_gorulme.json` | Her etkinliğin ilk görüldüğü gün ("Son eklenenler" için) |
 | `cek.py`, `veri/donustur.py`, `veri/ham*.`… | İlk, tarayıcıyla yapılan toplamadan kalan eski araçlar |
+
+## LLM denemesi (isteğe bağlı, takvimi değiştirmez)
+
+`deneme_llm.py` gönderi açıklamalarını Google Gemini'nin ücretsiz sürümüne okutur ve sonucu kurallarla karşılaştırmak için `llm_sonuc.json` olarak kaydeder. Telefon numaraları gönderilmeden önce gizlenir.
+
+1. https://aistudio.google.com adresinden bir API anahtarı oluştur. Projeye faturalandırma ekleme; ücretsiz sürüm faturasız projede geçerlidir.
+2. Anahtarı GitHub'a gizli değer olarak ekle: Settings → Secrets and variables → Actions → New repository secret, adı `GEMINI_API_KEY`.
+3. Actions sekmesinde **LLM denemesi** iş akışını elle başlat; sonuç dosyası çalıştırmanın sayfasından indirilir.
+
+Not: Google'ın ücretsiz sürüm şartlarına göre gönderilen içerik ürünlerini geliştirmek için kullanılabilir ve insanlarca incelenebilir. Açıklamalar zaten herkese açık olduğu için sakıncası yok.

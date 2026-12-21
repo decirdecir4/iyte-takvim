@@ -1,11 +1,10 @@
-# Deneme: açıklamaları GitHub Models'taki ücretsiz bir LLM'e okutur, takvimi DEĞİŞTİRMEZ.
+# Deneme: açıklamaları Google Gemini'nin ücretsiz sürümüne okutur, takvimi DEĞİŞTİRMEZ.
 # Sonuç "llm-sonuc" adlı dosya olarak bu çalıştırmanın sayfasından indirilebilir.
 name: LLM denemesi
 on:
   workflow_dispatch:
 permissions:
   contents: read
-  models: read
 jobs:
   dene:
     runs-on: ubuntu-latest
@@ -17,7 +16,7 @@ jobs:
           python-version: "3.12"
       - run: python deneme_llm.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

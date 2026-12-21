@@ -1,6 +1,7 @@
 """Deneme: gönderi açıklamalarını GitHub Models'taki bir LLM'e okutup kurallarla karşılaştırmak için.
 
-Yalnızca GitHub Actions'ta "LLM denemesi" iş akışıyla çalışır (GITHUB_TOKEN, models: read izni).
+Google Gemini API'nin ücretsiz sürümünü kullanır. GitHub Actions'ta "LLM denemesi" iş akışıyla çalışır
+(GEMINI_API_KEY gizli değeri gerekir). Telefon numaraları gönderilmeden önce gizlenir.
 Takvimi değiştirmez; sonucu llm_sonuc.json olarak kaydeder.
 """
 import json
@@ -12,10 +13,13 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from takvim_olustur import telefon_gizle  # noqa: E402
+
 KOK = Path(__file__).resolve().parent
 TR = timezone(timedelta(hours=3))
-ADRES = "https://models.github.ai/inference/chat/completions"
-MODELLER = [m for m in os.environ.get("LLM_MODELLER", "openai/gpt-4.1-mini,openai/gpt-4o-mini").split(",") if m]
+TABAN = "https://generativelanguage.googleapis.com/v1beta"
+MODELLER = [m for m in os.environ.get("LLM_MODELLER", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-2.5-flash-lite").split(",") if m]
 PAKET = 6          # bir istekte kaç gönderi
 ARA = 6            # istekler arası saniye (dakikada 15 istek sınırının altında kalmak için)
 
@@ -45,30 +49,67 @@ Yalnızca şu biçimde JSON döndür:
   "yer": "..." veya null, "tur": "...", "son_tarih": true/false}}]}}]}}"""
 
 
-def iste(model, gonderiler, token):
+def json_bul(x):
+    """Cevabın içinde {"sonuclar": ...} taşıyan ilk metni bulur (API biçimi değişse de çalışsın diye)."""
+    if isinstance(x, str):
+        t = x.strip()
+        if t.startswith("```"):
+            t = t.split("\n", 1)[1].rsplit("```", 1)[0]
+        if t.startswith("{") and "sonuclar" in t:
+            try:
+                return json.loads(t)
+            except json.JSONDecodeError:
+                return None
+        return None
+    for v in (x.values() if isinstance(x, dict) else x if isinstance(x, list) else []):
+        r = json_bul(v)
+        if r is not None:
+            return r
+    return None
+
+
+def post(adres, govde, anahtar, ek=None):
+    istek = urllib.request.Request(adres, data=json.dumps(govde).encode(), method="POST", headers={
+        "x-goog-api-key": anahtar, "Content-Type": "application/json", **(ek or {})})
+    with urllib.request.urlopen(istek, timeout=180) as y:
+        return y.read().decode("utf-8", errors="replace")
+
+
+def iste(model, gonderiler, anahtar):
     metin = "\n\n".join(
         f"### kod: {g['kod']}\ntopluluk: {g.get('hesap_adi') or g['hesap']}\n"
         f"gönderi tarihi: {datetime.fromtimestamp(g['zaman'], TR).strftime('%Y-%m-%d (%A)')}\n"
-        f"açıklama:\n{(g.get('aciklama') or '')[:1500]}"
+        f"açıklama:\n{telefon_gizle((g.get('aciklama') or '')[:1500])}"
         for g in gonderiler)
-    govde = json.dumps({
-        "model": model, "temperature": 0,
-        "response_format": {"type": "json_object"},
-        "messages": [{"role": "system", "content": SISTEM}, {"role": "user", "content": metin}],
-    }).encode()
-    istek = urllib.request.Request(ADRES, data=govde, method="POST", headers={
-        "Authorization": f"Bearer {token}", "Content-Type": "application/json",
-        "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
-    with urllib.request.urlopen(istek, timeout=120) as y:
-        ham = y.read().decode("utf-8", errors="replace")
-    try:
+    # Önce belgelerdeki yeni Interactions API, olmazsa klasik generateContent
+    denemeler = [
+        (f"{TABAN}/interactions", {"model": model, "system_instruction": SISTEM, "input": metin,
+                                  "response_format": {"type": "text", "mime_type": "application/json"}},
+         {"Api-Revision": "2026-05-20"}),
+        (f"{TABAN}/models/{model}:generateContent", {
+            "systemInstruction": {"parts": [{"text": SISTEM}]},
+            "contents": [{"role": "user", "parts": [{"text": metin}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}, None),
+    ]
+    son_hata = None
+    for adres, govde, ek in denemeler:
+        try:
+            ham = post(adres, govde, anahtar, ek)
+        except urllib.error.HTTPError as h:
+            if h.code in (400, 404):  # bu biçim/adres desteklenmiyor: sıradakini dene
+                son_hata = f"HTTP {h.code} {adres.rsplit('/', 1)[-1]}: {h.read().decode(errors='replace')[:300]}"
+                print(son_hata, flush=True)
+                continue
+            raise
         cevap = json.loads(ham)
-        icerik = (cevap["choices"][0]["message"]["content"] or "").strip()
-        if icerik.startswith("```"):  # ```json ... ``` sarmalı
-            icerik = icerik.split("\n", 1)[1].rsplit("```", 1)[0]
-        return json.loads(icerik).get("sonuclar", []), cevap.get("usage", {})
-    except (json.JSONDecodeError, KeyError, IndexError, TypeError) as h:
-        raise ValueError(f"çözülemedi: {h}; ham cevap: {ham[:400]!r}")
+        bulunan = json_bul(cevap)
+        if bulunan is None:
+            raise ValueError(f"cevapta sonuç yok; ham cevap: {ham[:400]!r}")
+        u = cevap.get("usageMetadata") or cevap.get("usage") or {}
+        return bulunan.get("sonuclar", []), {
+            "prompt_tokens": u.get("promptTokenCount") or u.get("input_tokens") or u.get("total_input_tokens") or 0,
+            "completion_tokens": u.get("candidatesTokenCount") or u.get("output_tokens") or u.get("total_output_tokens") or 0}
+    raise ValueError(son_hata or "hiçbir adres çalışmadı")
 
 
 def kaydet(sonuc, kullanim, hatalar):
@@ -78,9 +119,9 @@ def kaydet(sonuc, kullanim, hatalar):
 
 
 def main():
-    token = os.environ.get("GITHUB_TOKEN")
+    token = os.environ.get("GEMINI_API_KEY")
     if not token:
-        sys.exit("GITHUB_TOKEN yok: bu betik GitHub Actions'ta çalışır.")
+        sys.exit("GEMINI_API_KEY yok: anahtarı GitHub'a gizli değer olarak ekle (BENIOKU'ya bak).")
     gonderiler = sorted(json.loads((KOK / "veri" / "gonderiler.json").read_text("utf-8"))["gonderiler"].values(),
                         key=lambda g: g["zaman"])
     sonuc, kullanim, hatalar = {}, {"istek": 0, "girdi": 0, "cikti": 0}, []
@@ -105,7 +146,7 @@ def main():
             except urllib.error.HTTPError as h:
                 govde = h.read().decode(errors="replace")[:300]
                 print(f"HTTP {h.code} ({model}): {govde}", flush=True)
-                if h.code == 429 and model_sira + 1 < len(MODELLER) and "day" in govde.lower():
+                if h.code == 429 and model_sira + 1 < len(MODELLER) and ("day" in govde.lower() or "quota" in govde.lower()):
                     model_sira += 1          # günlük sınır doldu: sıradaki modele geç
                 elif h.code in (401, 403, 404) and model_sira + 1 < len(MODELLER):
                     model_sira += 1
@@ -113,6 +154,9 @@ def main():
                     time.sleep(30 * (deneme + 1))
             except (urllib.error.URLError, ValueError, TimeoutError) as h:
                 print(f"Hata ({model}): {h}", flush=True)
+                if "HTTP 404" in str(h) and model_sira + 1 < len(MODELLER):
+                    model_sira += 1          # model bulunamadı: sıradakini dene
+                    continue
                 art_arda_hata[0] += 1
                 if art_arda_hata[0] >= 6:
                     sys.exit("Üst üste 6 hata: deneme durduruldu.")
