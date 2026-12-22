@@ -37,7 +37,7 @@ def telefon_gizle(metin):
     return TELEFON.sub("[telefon gizlendi]", metin or "")
 
 
-from llm_tur import TUR_RENK, SURUM  # noqa: E402
+from llm_tur import TUR_RENK, SURUM, baslik_onar, sozluk_kur  # noqa: E402
 
 
 def kategori(hesap):
@@ -94,14 +94,16 @@ def main():
     ad = adlar()
     tur_yol = KOK / "veri" / "llm_tur.json"
     turler = json.loads(tur_yol.read_text(encoding="utf-8")) if tur_yol.exists() else {}
+    g_yol = KOK / "veri" / "gonderiler.json"
+    tum = json.loads(g_yol.read_text(encoding="utf-8"))["gonderiler"].values() if g_yol.exists() else []
+    sozluk = sozluk_kur(g.get("aciklama") for g in tum)
     for e in etkinlikler:
         e["kategori"] = kategori(e["hesap"])
         t = turler.get(e["id"]) or {}
         if t.get("surum") != SURUM:
             t = {}  # eski tür listesinden kalma: yeniden sınıflandırılana kadar türsüz
         e["etkinlik_turu"] = t.get("tur")  # Gemini'nin verdiği tür (yoksa None)
-        if t.get("baslik"):
-            e["baslik"] = t["baslik"]
+        e["baslik"] = baslik_onar(t.get("baslik"), sozluk) or e["baslik"]
         e["aciklama"] = telefon_gizle(e["aciklama"])
         if e["hesap"] in ad:
             e["hesap_adi"] = ad[e["hesap"]]["ad"]

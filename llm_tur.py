@@ -6,9 +6,11 @@ GEMINI_API_KEY yoksa ya da Gemini o gece çalışmazsa sessizce atlanır; etkinl
 """
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
+from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -128,6 +130,63 @@ def tur_duzelt(t):
 def baslik_duzelt(b):
     b = " ".join((b or "").split()).strip(" -–·|\"'")
     return b[:70] if len(b) >= 3 else None
+
+
+DUZ = str.maketrans("çğıöşüâîû", "cgiosuaiu")
+KELIME = re.compile(r"[A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû]+")
+# Açıklamalarda az geçse de başlıklarda sık kullanılan sözcükler
+SIK = """eğitim eğitimi atölye atölyesi söyleşi söyleşisi gösterim gösterimi etkinlik etkinliği tanıtım tanıtımı
+hazırlık toplantı toplantısı çizim ağaç ağacı süsleme yıl yılı yılbaşı program programı araştırma farkındalık
+girişimcilik maç maçı gün günü önce sonra yarışma yarışması çekim çekimi başvuru başvurusu gezi gezisi""".split()
+
+
+def _kucuk(s):
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+def _duz(s):
+    return _kucuk(s).translate(DUZ)
+
+
+def sozluk_kur(metinler):
+    """{Türkçe harfsiz yazım: Counter(gerçek yazımlar)}: toplulukların kendi açıklamalarından."""
+    sozluk = defaultdict(Counter)
+    for m in metinler:
+        for k in KELIME.findall(m or ""):
+            if not k.isupper():  # TAMAMI BÜYÜK yazımlarda I/İ güvenilir değil
+                sozluk[_duz(k)][_kucuk(k)] += 1
+    for k in SIK:
+        sozluk[_duz(k)][k] += 100
+    return sozluk
+
+
+def baslik_onar(baslik, sozluk):
+    """Modelin düşürdüğü Türkçe harfleri geri koyar ("Egitimi" → "Eğitimi").
+    Onarılan başlıkta hiçbir açıklamada geçmeyen bir sözcük kalırsa yazım hatası sayılır ve None döner:
+    o zaman kuralların bulduğu başlık kullanılır."""
+    if not baslik:
+        return None
+    onarim, bilinmeyen = 0, 0
+
+    def degistir(m):
+        nonlocal onarim, bilinmeyen
+        k = m.group(0)
+        if k == "IYTE":
+            return "İYTE"
+        if any(h in "çğıöşüÇĞİÖŞÜ" for h in k) or k.isupper():
+            return k
+        adaylar = sozluk.get(_duz(k))
+        if not adaylar:
+            bilinmeyen += 1
+            return k
+        yeni = adaylar.most_common(1)[0][0]
+        if not any(h in "çğıöşü" for h in yeni.replace("ı", "ı" if "i" in k else "")):
+            return k
+        onarim += 1
+        return ("İ" if yeni[0] == "i" else yeni[0].upper()) + yeni[1:] if k[0].isupper() else yeni
+
+    sonuc = KELIME.sub(degistir, baslik)
+    return None if onarim and bilinmeyen else sonuc
 
 
 def istem_metni(gonderiler):

@@ -85,6 +85,14 @@ n4, m4 = llm_tur.zenginlestir(etk_, gon, anahtar="", bekle=lambda s: None, sor_=
 iyi = n3 == 0 and "sonraki geceye" in m3 and n4 == 0 and "GEMINI_API_KEY yok" in m4; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "Gemini çalışmazsa sessizce atlanır:", m3, "|", m4)
 
+# Gemini'nin Türkçe harfleri düşürdüğü başlıklar onarılır, yazım hatalı olan reddedilir
+sz = llm_tur.sozluk_kur(["Girişimcilik ve tanıtım standı, Game Night, SolidWorks ile film"])
+bk = {"SolidWorks Egitimi": "SolidWorks Eğitimi", "Cars 1 Gosterimi": None, "Game Night": "Game Night", "Film Gösterimi": "Film Gösterimi",
+      "Tanitim Stadi": None, "IYTE Film Gosterimi": "İYTE Film Gösterimi"}  # "Cars" bu küçük sözlükte yok
+cikan = {b: llm_tur.baslik_onar(b, sz) for b in bk}
+iyi = cikan == bk; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "başlık onarımı:", cikan)
+
 # Haftalık tarama: pazar gecesi çalıştırması pazartesi 12.00'ye kadar gecikse de sayılır
 from guncelle import haftalik_mi, TR as TR_
 z = lambda t: datetime.fromisoformat(t).replace(tzinfo=TR_)
