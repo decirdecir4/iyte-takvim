@@ -70,7 +70,7 @@ header{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-start;justify-
 .kutucuk input{appearance:none;width:17px;height:17px;border-radius:5px;border:1.5px solid var(--red);margin:0;display:grid;place-items:center;background:var(--panel)}
 .kutucuk input:checked{background:var(--grad)}
 .kutucuk input:checked::after{content:"";width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
-.tur-sec{position:relative;width:min(360px,100%);margin-top:8px;z-index:4}
+.tur-sec{position:relative;width:190px;margin-top:8px;z-index:4}
 #turBtn{width:100%;height:34px;display:flex;align-items:center;gap:8px;border:1.5px solid var(--frame);border-radius:7px;background:var(--panel);padding:0 12px;font-size:13.5px;font-weight:500;text-align:left}
 #turBtn span{flex:1}
 #turBtn b{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--grad);color:#fff;font-size:10.5px;font-weight:700}
@@ -175,6 +175,8 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 .gun-liste .s{width:56px;flex:none;color:var(--muted);font-variant-numeric:tabular-nums}
 .gun-liste b{font-weight:500}.gun-liste small{color:var(--muted)}
 
+/* telefonda takvimin üstünde duran, bugünün hücresinin büyütülmüş hâli */
+.bugun-kart{display:none}
 @media (max-width:1100px){.kap{padding:22px 22px 44px}}
 @media (max-width:640px){.kart-ay{width:100%}.tur-panel{grid-template-columns:1fr}
   .kap{padding:16px 12px 40px}
@@ -193,6 +195,24 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   .olay>*{display:none}
   .olay.gecmis{background:var(--gecmis)}
   .olay.canli-olay{background:var(--live)}
+  .bugun-kart{display:flex;flex-direction:column;gap:8px;margin-bottom:18px;padding:14px;border:2.5px solid transparent;border-radius:14px;background:linear-gradient(180deg,var(--today),color-mix(in srgb,var(--today) 50%,var(--panel)) 60%,var(--today)) padding-box,var(--grad) border-box;box-shadow:0 4px 16px color-mix(in srgb,var(--red) 18%,transparent)}
+  .bk-ust{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+  .bk-ust .no{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:24px;font-weight:700;box-shadow:0 2px 6px color-mix(in srgb,var(--red) 35%,transparent)}
+  .bk-ust h2{margin:0;font-size:19px;font-weight:700;line-height:1.2}
+  .bk-ust h2 small{display:block;font-size:13px;font-weight:500;color:var(--muted)}
+  .bk-ust .say{margin-left:auto;color:var(--red);font-size:13px;font-weight:700;letter-spacing:.08em}
+  .bk-olay{display:flex;gap:10px;align-items:baseline;width:100%;padding:10px 12px;border:1.5px solid var(--c);border-radius:8px;background:var(--panel);text-align:left;font-size:15.5px;line-height:1.3}
+  .bk-olay .s{flex:none;width:44px;color:var(--c);font-weight:600;font-variant-numeric:tabular-nums}
+  .bk-olay .s.gb{font-size:12px;line-height:1.2}
+  .bk-olay .m{min-width:0;overflow-wrap:anywhere}
+  .bk-olay b{font-weight:600}
+  .bk-olay small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
+  .bk-olay .canli{margin-right:7px}
+  .bk-olay.son{border-style:dashed}
+  .bk-olay.gecmis{border-color:var(--gecmis);background:color-mix(in srgb,var(--panel) 55%,transparent)}
+  .bk-olay.gecmis .s{color:var(--gecmis)}
+  .bk-olay.gecmis b{color:var(--muted);font-weight:500;text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--muted) 45%,transparent)}
+  .bk-bos{margin:0;padding:12px 4px;color:var(--muted);font-size:15px}
 }
 </style>
 </head>
@@ -302,6 +322,16 @@ function haftayaGit(t) {
   if (iso(d) < iso(durum.bas) || iso(d) > iso(son)) durum.bas = pazartesi(d);
 }
 
+// Telefonda takvimin üstünde bugünün hücresi büyütülmüş görünür (bilgisayarda CSS gizler)
+function bugunKarti(liste, simdi) {
+  const ol = liste.filter(e => e.tarih === iso(simdi));
+  const suzgec = durum.turlar.size || durum.hesaplar.size || durum.ara;
+  return `<section class="bugun-kart" aria-label="Bugünün etkinlikleri"><div class="bk-ust"><span class="no">${simdi.getDate()}</span><h2>${AYLAR[simdi.getMonth()]} ${UZUN_GUN[simdi.getDay()]}<small>${ol.length ? `${ol.length} etkinlik` : "Etkinlik yok"}</small></h2><span class="say">BUGÜN</span></div>${ol.map(e => {
+    const canli = canliMi(e, simdi), gecti = !canli && gectiMi(e, simdi);
+    return `<button type="button" class="bk-olay${e.tur === "son-tarih" ? " son" : ""}${gecti ? " gecmis" : ""}" style="--c:${renk(e)}" data-id="${esc(e.id)}"><span class="s${e.saat ? "" : " gb"}">${e.saat ? saatYaz(e.saat) : "Gün boyu"}</span><span class="m">${canli ? '<span class="canli" aria-label="Şu an canlı"></span>' : ""}<b>${onBaslik(e)}${esc(e.baslik)}</b><small>${esc(e.hesap_adi)}${e.yer ? ` · 📍 ${esc(e.yer)}` : ""}</small></span></button>`;
+  }).join("") || `<p class="bk-bos">${suzgec ? "Bugün seçimine uyan etkinlik yok." : "Bugün için duyurulmuş etkinlik yok."}</p>`}</section>`;
+}
+
 function ayCiz(liste) {
   const simdi = new Date(), bugun = iso(simdi);
   const gruplar = {};
@@ -310,7 +340,7 @@ function ayCiz(liste) {
   const buSira = (simdi.getDay() + 6) % 7, buGorunur = bugun >= iso(bas) && bugun <= iso(son);
   const yil = bas.getFullYear() === son.getFullYear() ? `${son.getFullYear()}` : `${bas.getFullYear()}–${son.getFullYear()}`;
   const aralik = bas.getMonth() === son.getMonth() ? `${bas.getDate()} – ${son.getDate()} ${AYLAR[son.getMonth()]}` : `${bas.getDate()} ${AYLAR[bas.getMonth()]} – ${son.getDate()} ${AYLAR[son.getMonth()]}`;
-  let html = `<div class="kart-ay"><div class="ay-ust"><h2>${aralik} <span>${yil}</span></h2><button id="onc" aria-label="Önceki hafta">‹</button><button id="bugunBtn">Bugün</button><button id="sonr" aria-label="Sonraki hafta">›</button></div>
+  let html = bugunKarti(liste, simdi) + `<div class="kart-ay"><div class="ay-ust"><h2>${aralik} <span>${yil}</span></h2><button id="onc" aria-label="Önceki hafta">‹</button><button id="bugunBtn">Bugün</button><button id="sonr" aria-label="Sonraki hafta">›</button></div>
     <div class="izgara">${GUNLER.map((g, i) => `<div class="gunadi${buGorunur && i === buSira ? " bu" : ""}">${g.toLocaleUpperCase("tr")}</div>`).join("")}`;
   for (let i = 0; i < HAFTA_SAY * 7; i++) {
     const d = gunEkle(bas, i), sira = i % 7;
