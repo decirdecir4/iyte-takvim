@@ -85,5 +85,15 @@ n4, m4 = llm_tur.zenginlestir(etk_, gon, anahtar="", bekle=lambda s: None, sor_=
 iyi = n3 == 0 and "sonraki geceye" in m3 and n4 == 0 and "GEMINI_API_KEY yok" in m4; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "Gemini çalışmazsa sessizce atlanır:", m3, "|", m4)
 
+# Haftalık tarama: pazar gecesi çalıştırması pazartesi 12.00'ye kadar gecikse de sayılır
+from guncelle import haftalik_mi, TR as TR_
+z = lambda t: datetime.fromisoformat(t).replace(tzinfo=TR_)
+once_ = z("2026-12-21T18:01")
+bekl = {"2026-12-23T00:17": False, "2026-12-27T05:30": False, "2026-12-28T00:17": True, "2026-12-28T05:33": True,
+        "2026-12-28T11:30": True, "2026-12-28T12:30": False, "2026-12-29T18:30": True}  # sonuncusu 8 gün telafisi
+cikan = {t: haftalik_mi(z(t), once_) for t in bekl}
+iyi = cikan == bekl and not haftalik_mi(z("2026-12-28T11:30"), z("2026-12-28T00:17")); ok += iyi; toplam += 1  # aynı gece iki kez olmaz
+print("✓" if iyi else "✗", "pazar gecesi sınırı:", cikan)
+
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)

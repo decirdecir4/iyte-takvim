@@ -31,9 +31,10 @@ PAY = timedelta(hours=3)  # geç görünen gönderiler için küçük güvenlik 
 # Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, haftada bir bakılır.
 AKTIF_SURE = timedelta(days=90)
 # Sessiz topluluklar her pazar gecesi (pazartesi 00.17 çalıştırması) taranır.
-# GitHub'ın zamanlayıcısı gecikebildiği için pazartesi sabah 06.00'ya kadar başlayan çalıştırma da pazar gecesi sayılır.
+# GitHub'ın zamanlayıcısı gecikebildiği için pazartesi öğlen 12.00'ye kadar başlayan çalıştırma da pazar gecesi sayılır.
 # O gece bir sebeple atlanırsa 8 gün dolunca ilk gece telafi edilir.
 TELAFI_SURE = timedelta(days=8)
+PAZAR_PAYI = timedelta(hours=12)
 # Haftalık listeden günlüğe çıkmak için art arda kaç pazar gecesi yeni gönderi görülmeli
 GEREKEN_SERI = 3
 
@@ -59,6 +60,12 @@ def son_gonderi_gunleri(gonderiler):
         if gun > son.get(g["hesap"], ""):
             son[g["hesap"]] = gun
     return son
+
+
+def haftalik_mi(simdi, son_tam):
+    """Bu çalıştırmada sessiz topluluklara da bakılsın mı? (pazar gecesi ya da telafi)"""
+    pazar_gecesi = (simdi - PAZAR_PAYI).weekday() == 6
+    return (pazar_gecesi and simdi - son_tam >= timedelta(days=1)) or simdi - son_tam >= TELAFI_SURE
 
 
 def seviyeleri_yukle(takip, son_gonderi, sinir):
@@ -150,8 +157,7 @@ def main():
         aktif, sessiz = seviye["gunluk"], list(seviye["haftalik"])
         if dusenler:
             print(f"3 aydır paylaşım yok, haftalığa düştü: {', '.join(dusenler)}")
-        pazar_gecesi = (simdi - timedelta(hours=6)).weekday() == 6
-        haftalik = (pazar_gecesi and simdi - son_tam >= timedelta(days=1)) or simdi - son_tam >= TELAFI_SURE
+        haftalik = haftalik_mi(simdi, son_tam)
         gun = simdi.date()
         sonraki_pazar = gun + timedelta(days=(6 - gun.weekday()) % 7 or 7)
         # (profiller, şu andan yeni) çiftleri: her gece aktifler, haftada bir sessizler de
