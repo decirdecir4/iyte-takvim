@@ -4,14 +4,14 @@
 bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
 
 - **Yapay zekâ yok:** tarih, saat ve yer kurallarla (düzenli ifadelerle) çıkarılır.
-- **Kimsenin bilgisayarında çalışmaz:** her gece 00.00'da GitHub Actions çalışır, site GitHub Pages'te durur.
+- **Kimsenin bilgisayarında çalışmaz:** her gece 00.17'de GitHub Actions çalışır, site GitHub Pages'te durur.
 - **Yalnızca yeni gönderilere bakar:** Apify'dan sadece son taramadan sonra atılan gönderiler istenir.
-- **Maliyet ayda ~4,3 $:** Apify taranan her profil için ücret alır (~0,0017 $), yeni gönderi olmasa bile. Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, yalnızca pazar geceleri (pazartesi 00.00) bakılır. Günlük listedeki topluluk 3 ay paylaşım yapmazsa haftalığa düşer; haftalıktaki topluluk ancak art arda 3 pazar gecesi yeni gönderisi görülürse günlüğe çıkar (bir hafta boş geçerse sayaç sıfırlanır). Durum `veri/seviye.json` dosyasında tutulur. Aylık 5 $'lık ücretsiz hakkın içinde kalır.
+- **Maliyet ayda ~4,3 $:** Apify taranan her profil için ücret alır (~0,0017 $), yeni gönderi olmasa bile. Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, yalnızca pazar geceleri (pazartesi 00.17) bakılır. Günlük listedeki topluluk 3 ay paylaşım yapmazsa haftalığa düşer; haftalıktaki topluluk ancak art arda 3 pazar gecesi yeni gönderisi görülürse günlüğe çıkar (bir hafta boş geçerse sayaç sıfırlanır). Durum `veri/seviye.json` dosyasında tutulur. Aylık 5 $'lık ücretsiz hakkın içinde kalır.
 
 ## Nasıl çalışır?
 
 ```
-GitHub Actions (her gece 00.00)
+GitHub Actions (her gece 00.17)
   └─ python guncelle.py
        1. veri/durum.json → son tarama ne zamandı?
        2. cek_apify.py    → Apify'dan yalnızca o andan (3 saat payla) yeni gönderiler
@@ -82,7 +82,7 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 | `ayristir.py` | Kural tabanlı tarih/saat/yer çıkarımı |
 | `takvim_olustur.py` | Siteyi ve .ics dosyasını üretir |
 | `sablon.html` | Sitenin tasarımı |
-| `.github/workflows/gunluk.yml` | Her gece 00.00 otomasyonu |
+| `.github/workflows/gunluk.yml` | Her gece 00.17 otomasyonu |
 | `veri/gonderiler.json` | Biriken tüm gönderiler |
 | `veri/durum.json` | Son tarama ve son haftalık tam tarama zamanı |
 | `veri/son_gonderi.json` | Her topluluğun son gönderi günü (aktif / sessiz ayrımı için) |

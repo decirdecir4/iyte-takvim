@@ -30,7 +30,7 @@ PAY = timedelta(hours=3)  # geç görünen gönderiler için küçük güvenlik 
 # Apify, yeni gönderisi olmasa da taranan her profil için ücret alır (~0,0017 $).
 # Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, haftada bir bakılır.
 AKTIF_SURE = timedelta(days=90)
-# Sessiz topluluklar her pazar gecesi (pazartesi 00.00 çalıştırması) taranır.
+# Sessiz topluluklar her pazar gecesi (pazartesi 00.17 çalıştırması) taranır.
 # GitHub'ın zamanlayıcısı gecikebildiği için pazartesi sabah 06.00'ya kadar başlayan çalıştırma da pazar gecesi sayılır.
 # O gece bir sebeple atlanırsa 8 gün dolunca ilk gece telafi edilir.
 TELAFI_SURE = timedelta(days=8)
