@@ -11,6 +11,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg-OSIvRe88-2026-12-18": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Yılbaşı Tostarlık Atölyesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg-n6M_MKt6-2026-12-21": {
+  "tur": "Kermes & Stant",
+  "baslik": "Dayanışma Kermesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "Dg-wJsdoq3m-2026-12-22": {
   "tur": "Toplantı",
   "baslik": "CreaTECH+ Hazirlik Toplantisi",
@@ -80,6 +92,12 @@
  "DgfOT71KSZ8-2026-12-20": {
   "tur": "Atölye & Eğitim",
   "baslik": "Virtual DevFest: Sesli Yapay Zekâ Asistanı Atölyesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dgh1VoRCExw-2026-12-14": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Büyük Ölçekli Projelerde Liderlik ve Yönetim",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
@@ -167,6 +185,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgsI6mqM76I-2026-12-22": {
+  "tur": "Parti",
+  "baslik": "Kostüm Partisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dgsa1_hoBO4-2026-12-17": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Karaoke ve Quiz Gecesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "Dgu9ssto04f-2026-12-10": {
   "tur": "Atölye & Eğitim",
   "baslik": "Yeni Yil Agaci Susleme Etkinligi",
@@ -212,6 +242,12 @@
  "DgxEeX0Mh7Q-2026-12-24": {
   "tur": "Parti",
   "baslik": "Yeni Yıl Partisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dgxi2RBRHGC-2026-12-15": {
+  "tur": "Film Gösterimi",
+  "baslik": "Avengers Film Gecesi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
@@ -275,6 +311,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhFJcPjtkv--2026-12-23": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Yeni Yıl Kutlama Programı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhFeExNINMa-2026-12-23": {
   "tur": "Atölye & Eğitim",
   "baslik": "Devre 101 Uygulamalı Devre Etkinliği",
@@ -308,6 +350,12 @@
  "DhINNmuCPQD-2026-12-24": {
   "tur": "Eğlence Gecesi",
   "baslik": "Game Night",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhIRCw0BW-J-2026-12-25": {
+  "tur": "Gezi",
+  "baslik": "Konak Yılbaşı Sokak Fotoğrafçılığı Gezisi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
