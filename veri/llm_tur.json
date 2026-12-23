@@ -394,5 +394,23 @@
   "baslik": "Zulme Ses Ver: Filistin",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
+ },
+ "DhQBkFdtdrc-2026-12-24": {
+  "tur": "Film Gösterimi",
+  "baslik": "Black Mirror White Christmas Film Gösterimi ve Söyleşi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhQDuIqIzUm-2026-12-24": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Game Night Etkinliği",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhQi5mtRYOX-2026-12-24": {
+  "tur": "Parti",
+  "baslik": "Yılbaşı Partisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
  }
 }
