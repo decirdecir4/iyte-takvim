@@ -99,3 +99,7 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 3. Actions sekmesinde **LLM denemesi** iş akışını elle başlat; sonuç dosyası çalıştırmanın sayfasından indirilir.
 
 Not: Google'ın ücretsiz sürüm şartlarına göre gönderilen içerik ürünlerini geliştirmek için kullanılabilir ve insanlarca incelenebilir. Açıklamalar zaten herkese açık olduğu için sakıncası yok.
+
+## Ziyaret istatistikleri
+
+Cloudflare paneli → Analytics → Web analytics → topluluktakvimi.com. Sayaç kodu `sablon.html` dosyasının sonundadır; çerez kullanmaz, ücretsizdir.
