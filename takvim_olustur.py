@@ -103,6 +103,7 @@ def main():
         if t.get("surum") != SURUM:
             t = {}  # eski tür listesinden kalma: yeniden sınıflandırılana kadar türsüz
         e["etkinlik_turu"] = t.get("tur")  # Gemini'nin verdiği tür (yoksa None)
+        e["kural_baslik"] = e["baslik"]
         e["baslik"] = baslik_onar(t.get("baslik"), sozluk) or e["baslik"]
         e["aciklama"] = telefon_gizle(e["aciklama"])
         if e["hesap"] in ad:
@@ -112,6 +113,18 @@ def main():
         e["eklenme"] = ilk.get(e["id"]) or ilk.get(anahtar) or bugun
         ilk.setdefault(e["id"], e["eklenme"])
         ilk.setdefault(anahtar, e["eklenme"])
+    # Aynı etkinliğin hatırlatma gönderileri tek etkinlikte toplanır
+    from tekrar import birlestir
+    ham_sayi = len(etkinlikler)
+    # id'ler birleşmeden önce toplanır: hatırlatma gönderileri "etkinlik değil" diye kenara konmuş sayılmasın
+    etkinlikli_kodlar = {e["id"][:-11] for e in etkinlikler}
+    etkinlikler = birlestir(etkinlikler)
+    for e in etkinlikler:
+        e.pop("kural_baslik", None)
+        for g in e.get("gonderiler", []):
+            g["aciklama"] = g["aciklama"][:500]
+    if ham_sayi > len(etkinlikler):
+        print(f"{ham_sayi - len(etkinlikler)} tekrar duyuru aynı etkinliğe eklendi")
     ilk_yol.write_text(json.dumps(ilk, ensure_ascii=False, indent=0), encoding="utf-8")
 
     # Son taramanın özeti: kaç profil, kaç yeni gönderi, hangileri etkinlik değildi (kenara konanlar)
@@ -120,12 +133,9 @@ def main():
     if t_yol.exists():
         t = json.loads(t_yol.read_text(encoding="utf-8"))
         gonderiler = json.loads((KOK / "veri" / "gonderiler.json").read_text(encoding="utf-8"))["gonderiler"]
-        # Tekrar paylaşıldığı için birleşen gönderiler de etkinlik içerir; kenara konmuş sayılmasın
-        from ayristir import ayristir
-        etkinlikli = {e["id"].rsplit("-", 3)[0] for e in etkinlikler} | {k for k in t["kodlar"] if k in gonderiler and ayristir(gonderiler[k])}
         kenara = [{"hesap": gonderiler[k]["hesap"], "hesap_adi": ad.get(gonderiler[k]["hesap"], {}).get("ad", gonderiler[k]["hesap_adi"]),
                    "metin": telefon_gizle(gonderiler[k]["aciklama"].split("\n")[0])[:90], "baglanti": gonderiler[k]["baglanti"]}
-                  for k in t["kodlar"] if k in gonderiler and k not in etkinlikli]
+                  for k in t["kodlar"] if k in gonderiler and k not in etkinlikli_kodlar]
         tarama = {"tarih": t["tarih"], "profil": t["profil"], "yeni_gonderi": len(t["kodlar"]), "kenara": kenara}
     yuk = {
         "olusturulma": veri.get("olusturulma"),

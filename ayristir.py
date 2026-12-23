@@ -253,12 +253,8 @@ def main():
     etkinlikler = []
     for g in veri["gonderiler"].values():
         etkinlikler.extend(ayristir(g))
-    # Aynı topluluğun aynı gün aynı saatli tekrar duyurularını birleştir
-    tekil = {}
-    for e in sorted(etkinlikler, key=lambda e: e["gonderi_tarihi"], reverse=True):
-        anahtar = (e["hesap"], e["tarih"], e["saat"])
-        tekil.setdefault(anahtar, e)
-    sonuc = sorted(tekil.values(), key=lambda e: (e["tarih"], e["saat"] or "99"))
+    # Tekrar duyurular burada değil, türler belli olduktan sonra birleştirilir (tekrar.py)
+    sonuc = sorted(etkinlikler, key=lambda e: (e["tarih"], e["saat"] or "99"))
     cikti.write_text(json.dumps({
         "olusturulma": datetime.now(TR).isoformat(timespec="minutes"),
         "hesaplar": veri.get("hesaplar", {}),

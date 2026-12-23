@@ -6,7 +6,7 @@ X-WR-CALNAME:İYTE Topluluk Etkinlikleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
 UID:DgcKRNyRxbs-2026-12-03@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261203T120000
 DTEND;TZID=Europe/Istanbul:20261203T150000
 SUMMARY:Yaşam Bilimleri Topluluğu – Potlaç Etkinliği ve Film Gösterimi
@@ -15,7 +15,7 @@ URL:https://www.instagram.com/iztech.yabito/p/DgcKRNyRxbs/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgcafjaRUs2-2026-12-03@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261203T190000
 DTEND;TZID=Europe/Istanbul:20261203T210000
 SUMMARY:Teknoloji\, Oyun\, Sanat ve Tasarım Topluluğu – Drawing Night Çizim Atölyesi
@@ -25,7 +25,7 @@ LOCATION:Mellon Cafe
 END:VEVENT
 BEGIN:VEVENT
 UID:DgjhoQhI_Qi-2026-12-05@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261205T140000
 DTEND;TZID=Europe/Istanbul:20261205T160000
 SUMMARY:Korumalı Futbol Topluluğu – Amerikan Futbolu Maçı
@@ -35,7 +35,7 @@ LOCATION:ADU Field
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgm-WkXAk89-2026-12-07@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Atatürkçü Düşünce Topluluğu – ADT stant etkinliği – Esenlikler
@@ -45,7 +45,7 @@ LOCATION:Gösteri Merkezi Önü
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgm-WkXAk89-2026-12-08@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Atatürkçü Düşünce Topluluğu – ADT stant etkinliği – Esenlikler
@@ -55,7 +55,7 @@ LOCATION:Gösteri Merkezi Önü
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgpm8lSodci-2026-12-09@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261209T190000
 DTEND;TZID=Europe/Istanbul:20261209T210000
 SUMMARY:IEEE Topluluğu – Late Night Talks: GEOCO Yazılım kurucusu Gülce Aksu – IEEE İYTE Entrepreneurship
@@ -65,7 +65,7 @@ LOCATION:EHM Z-43
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpNhIZuges-2026-12-09@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261209T190000
 DTEND;TZID=Europe/Istanbul:20261209T210000
 SUMMARY:Sinema Topluluğu – 4 Ay\, 3 Hafta\, 2 Gün Film Gösterimi
@@ -75,7 +75,7 @@ LOCATION:Erdal Saygın Amfisi
 END:VEVENT
 BEGIN:VEVENT
 UID:DgplVk0MWgl-2026-12-10@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261210T104500
 DTEND;TZID=Europe/Istanbul:20261210T123000
 SUMMARY:Yaşam Bilimleri Topluluğu – AIDS Farkındalık Semineri
@@ -85,7 +85,7 @@ LOCATION:İbrahim Demir Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgu9ssto04f-2026-12-10@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261210T120000
 DTEND;TZID=Europe/Istanbul:20261210T130000
 SUMMARY:Kimya Topluluğu – Yeni Yıl Ağacı Süsleme Etkinliği
@@ -95,7 +95,7 @@ LOCATION:İYTE Kütüphane
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpRuRkikZ9-2026-12-10@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261210T134500
 DTEND;TZID=Europe/Istanbul:20261210T151500
 SUMMARY:Türk Japon Kültürü Topluluğu – Yılbaşı Kawaii Mini Monster Atölyesi
@@ -105,7 +105,7 @@ LOCATION:Kütüphane - 1. Kat\, Kerim Cavit Baştürk Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpbvA6F5Zt-2026-12-10@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261210T160000
 DTEND;TZID=Europe/Istanbul:20261210T180000
 SUMMARY:Yazılım Topluluğu – Akademik Yolculuk Sohbeti
@@ -115,7 +115,7 @@ LOCATION:Bilgisayar Mühendisliği – D-1
 END:VEVENT
 BEGIN:VEVENT
 UID:DguQ4aXM9Dv-2026-12-10@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261210T180000
 DTEND;TZID=Europe/Istanbul:20261210T200000
 SUMMARY:Yazılım Topluluğu – Agentic Coding Eğitimi
@@ -125,7 +125,7 @@ LOCATION:CENG D-1
 END:VEVENT
 BEGIN:VEVENT
 UID:DgrzjgaCFmy-2026-12-14@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261214T100000
 DTEND;TZID=Europe/Istanbul:20261214T124500
 SUMMARY:Yapı Topluluğu – Büyük Ölçekli Projelerde Liderlik ve Yönetim
@@ -135,7 +135,7 @@ LOCATION:TAM Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg5qRP1IHpE-2026-12-14@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261214T123000
 DTEND;TZID=Europe/Istanbul:20261214T153000
 SUMMARY:Kimya Topluluğu – Yılbaşı Kermesi
@@ -145,7 +145,7 @@ LOCATION:İYTE Kütüphane
 END:VEVENT
 BEGIN:VEVENT
 UID:DgzndGDR0zt-2026-12-15@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261215T180000
 DTEND;TZID=Europe/Istanbul:20261215T200000
 SUMMARY:IEEE Topluluğu – Avengers Infinity War & Endgame Film Gecesi
@@ -154,17 +154,8 @@ URL:https://www.instagram.com/ieeeiyte.comsoc/p/DgzndGDR0zt/
 LOCATION:15 Aralık Salı | Gösteri Merkezi
 END:VEVENT
 BEGIN:VEVENT
-UID:Dgx---WoYMF-2026-12-15@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:İnovasyon Topluluğu – Yılbaşı Workshopu
-DESCRIPTION:🎄 Yılbaşı Workshopu | 15 Aralık ✨\nYılbaşı top süsleme\, kurabiye süsleme ve yeni yıl hedefleri atölyeleri\n\nhttps://www.instagram.com/iyte_inovasyon/p/Dgx---WoYMF/
-URL:https://www.instagram.com/iyte_inovasyon/p/Dgx---WoYMF/
-END:VEVENT
-BEGIN:VEVENT
 UID:DgptjxuCCMO-2026-12-15@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏳ Son tarih: IEEE Topluluğu – Iztech Roboleague Başvurusu
@@ -172,8 +163,17 @@ DESCRIPTION:🚀 IZTECH ROBOLEAGUE 2026 BAŞVURULARI DEVAM EDİYOR!\nÖn başvur
 URL:https://www.instagram.com/iztechroboleague/p/DgptjxuCCMO/
 END:VEVENT
 BEGIN:VEVENT
+UID:Dgx---WoYMF-2026-12-15@iyte-takvim
+DTSTAMP:20261223T130926Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:İnovasyon Topluluğu – Yılbaşı Workshopu
+DESCRIPTION:🎄 Yılbaşı Workshopu | 15 Aralık ✨\nYılbaşı top süsleme\, kurabiye süsleme ve yeni yıl hedefleri atölyeleri\n\nhttps://www.instagram.com/iyte_inovasyon/p/Dgx---WoYMF/
+URL:https://www.instagram.com/iyte_inovasyon/p/Dgx---WoYMF/
+END:VEVENT
+BEGIN:VEVENT
 UID:Dg4uKNnNgFm-2026-12-16@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261216T173000
 DTEND;TZID=Europe/Istanbul:20261216T190000
 SUMMARY:IEEE Topluluğu – Kendini Savunma Eğitimi
@@ -183,7 +183,7 @@ LOCATION:Spor Salonu - Küçük Aynalı Salon
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg219uRoNmK-2026-12-16@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261216T180000
 DTEND;TZID=Europe/Istanbul:20261216T200000
 SUMMARY:Astronomi Topluluğu – Özel Görelilik Sunumu ve Gözlem Etkinliği
@@ -193,7 +193,7 @@ LOCATION:Fizik Seminer Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg-MuMPtbd7-2026-12-16@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261216T183000
 DTEND;TZID=Europe/Istanbul:20261216T203000
 SUMMARY:Sinema Topluluğu – Dune: Çöl Gezegeni Bölüm Bir ve İki Gösterimi
@@ -202,7 +202,7 @@ URL:https://www.instagram.com/iytesinema/p/Dg-MuMPtbd7/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgwpON8IA3X-2026-12-16@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261216T200000
 DTEND;TZID=Europe/Istanbul:20261216T220000
 SUMMARY:İnovasyon Topluluğu – Excel Eğitimi
@@ -211,7 +211,7 @@ URL:https://www.instagram.com/iyte_inovasyon/p/DgwpON8IA3X/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg8Gji_yg21-2026-12-17@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261217T190000
 DTEND;TZID=Europe/Istanbul:20261217T210000
 SUMMARY:Sinema Topluluğu – Tenzing Film Gösterimi
@@ -221,7 +221,7 @@ LOCATION:Gösteri Merkezi
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg3Ce2YIhJw-2026-12-17@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261217T193000
 DTEND;TZID=Europe/Istanbul:20261217T213000
 SUMMARY:Müzik Topluluğu – Karaoke ve Quiz Gecesi
@@ -230,17 +230,18 @@ URL:https://www.instagram.com/iytemuzik/p/Dg3Ce2YIhJw/
 LOCATION:Atölye Üst Kat
 END:VEVENT
 BEGIN:VEVENT
-UID:DhEOOCHxHUp-2026-12-18@iyte-takvim
-DTSTAMP:20261222T083505Z
+UID:Dg-OSIvRe88-2026-12-18@iyte-takvim
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261218T190000
 DTEND;TZID=Europe/Istanbul:20261218T210000
 SUMMARY:Teknoloji\, Oyun\, Sanat ve Tasarım Topluluğu – Tostarlık Boyama Atölyesi
-DESCRIPTION:Tostarlık workshop: kâğıtları bir kenara bırakıp boyuyoruz\n18 Aralık | Saat 19.00 | Mellon Kafe\nTostarlık workshopumuz için hepinizi bekliyoruz #workshop\n\nhttps://www.instagram.com/iyte.tostt/p/DhEOOCHxHUp/
-URL:https://www.instagram.com/iyte.tostt/p/DhEOOCHxHUp/
+DESCRIPTION:Yılbaşı Tostarlık Atölyesi\nKendi yılbaşı hediyeni tasarlayıp boyayacağın\, bol sohbetli ve yaratıcı atölye (clicker'lı tostarlıklar)\n📅 Tarih: 18 Aralık\n🕖 Saat: 19.00\n📍 Yer: Mellon Cafe\nKatılım Ücreti: 250 TL\, kayıt biyografideki formdan\n\nhttps://www.instagram.com/iyte.tostt/p/Dg-OSIvRe88/
+URL:https://www.instagram.com/iyte.tostt/p/Dg-OSIvRe88/
+LOCATION:Mellon Cafe
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg7iNJhNhL--2026-12-18@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261218T200000
 DTEND;TZID=Europe/Istanbul:20261218T210000
 SUMMARY:Avrupa Çalışmaları Topluluğu – Yurtdışı Planları Buluşması
@@ -249,17 +250,8 @@ URL:https://www.instagram.com/avrupacalismalaritoplulugu/p/Dg7iNJhNhL-/
 LOCATION:Microsoft Teams
 END:VEVENT
 BEGIN:VEVENT
-UID:Dg5arJ4xvkB-2026-12-18@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Teknoloji\, Oyun\, Sanat ve Tasarım Topluluğu – Yılbaşı Atölyesi
-DESCRIPTION:Kalbinde kim var o mu yoksa 🍞 miyim? Cuma günü ne yapıyorsunuz 🎄 #midterms #workshop #christmastime\n\nhttps://www.instagram.com/iyte.tostt/p/Dg5arJ4xvkB/
-URL:https://www.instagram.com/iyte.tostt/p/Dg5arJ4xvkB/
-END:VEVENT
-BEGIN:VEVENT
 UID:DgptjxuCCMO-2026-12-19@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:⏳ Son tarih: IEEE Topluluğu – Iztech Roboleague Klasik Kategoriler Başvurusu
@@ -268,7 +260,7 @@ URL:https://www.instagram.com/iztechroboleague/p/DgptjxuCCMO/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgfOT71KSZ8-2026-12-20@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261220T110000
 DTEND;TZID=Europe/Istanbul:20261220T130000
 SUMMARY:Google Developer Student Clubs Topluluğu – Virtual DevFest: Sesli Yapay Zekâ Asistanı Atölyesi
@@ -277,8 +269,17 @@ URL:https://www.instagram.com/gdgoncampusiztech/p/DgfOT71KSZ8/
 LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
+UID:DgptjxuCCMO-2026-12-20@iyte-takvim
+DTSTAMP:20261223T130926Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:IEEE Topluluğu – Iztech Roboleague 2026
+DESCRIPTION:🚀 IZTECH ROBOLEAGUE 2026 BAŞVURULARI DEVAM EDİYOR!\nÖn başvurular 15 Aralık'a kadar\; klasik kategoriler için başvurular 19 Aralık 2026'ya kadar\n📅 Etkinlik Tarihi: 19-20 Aralık 2026\n\nhttps://www.instagram.com/iztechroboleague/p/DgptjxuCCMO/
+URL:https://www.instagram.com/iztechroboleague/p/DgptjxuCCMO/
+END:VEVENT
+BEGIN:VEVENT
 UID:DgwmJOfttC3-2026-12-20@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:⏳ Son tarih: Çevre Mühendisliği (@cevreiyte) – Doktora Bursu İlanı
@@ -288,7 +289,7 @@ LOCATION:Urla\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:DguM7gEtUmf-2026-12-20@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Toplum Gönüllüleri Topluluğu – Bir Kutu Bin Umut Bağış Kampanyası
@@ -296,17 +297,8 @@ DESCRIPTION:📦 BİR KUTU BİN UMUT – Akçapınar'daki çocuklar için kutula
 URL:https://www.instagram.com/comuyasamadokunus/p/DguM7gEtUmf/
 END:VEVENT
 BEGIN:VEVENT
-UID:DgptjxuCCMO-2026-12-20@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:IEEE Topluluğu – Iztech Roboleague 2026
-DESCRIPTION:🚀 IZTECH ROBOLEAGUE 2026 BAŞVURULARI DEVAM EDİYOR!\nÖn başvurular 15 Aralık'a kadar\; klasik kategoriler için başvurular 19 Aralık 2026'ya kadar\n📅 Etkinlik Tarihi: 19-20 Aralık 2026\n\nhttps://www.instagram.com/iztechroboleague/p/DgptjxuCCMO/
-URL:https://www.instagram.com/iztechroboleague/p/DgptjxuCCMO/
-END:VEVENT
-BEGIN:VEVENT
 UID:DhFfZb3tv67-2026-12-21@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261221T173000
 DTEND;TZID=Europe/Istanbul:20261221T193000
 SUMMARY:Malzeme Bilimi Topluluğu – Staj ve Kariyer Söyleşisi
@@ -316,7 +308,7 @@ LOCATION:EHM Binası
 END:VEVENT
 BEGIN:VEVENT
 UID:DgzbUfnNJIg-2026-12-21@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261221T180000
 DTEND;TZID=Europe/Istanbul:20261221T203000
 SUMMARY:Blockchain Topluluğu – NFT Tasarım Atölyesi
@@ -326,7 +318,7 @@ LOCATION:Bilgisayar Mühendisliği Binası – D1
 END:VEVENT
 BEGIN:VEVENT
 UID:DhLRY2osXdA-2026-12-21@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Hayvan Dostları Topluluğu – Yeni Yıl Kermesi
@@ -335,7 +327,7 @@ URL:https://www.instagram.com/iytehaydos/p/DhLRY2osXdA/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhAdNGbADT3-2026-12-22@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261222T100000
 DTEND;TZID=Europe/Istanbul:20261222T150000
 SUMMARY:Global Girişim Topluluğu – Webrazzi Sessions Builders İstanbul Gezisi
@@ -345,7 +337,7 @@ LOCATION:Paribu Art\, Kadıköy (21 Aralık gece 01:00 İYTE'den çıkış)
 END:VEVENT
 BEGIN:VEVENT
 UID:DhIvoVuhhYt-2026-12-22@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261222T160000
 DTEND;TZID=Europe/Istanbul:20261222T180000
 SUMMARY:Yazılım Topluluğu – İYTE Bootcamp: Önce Spec\, Sonra Kod
@@ -355,7 +347,7 @@ LOCATION:Bilgisayar Müh. D1
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg-wJsdoq3m-2026-12-22@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261222T173000
 DTEND;TZID=Europe/Istanbul:20261222T193000
 SUMMARY:İnovasyon Topluluğu – CreaTECH+ Hazırlık Toplantısı
@@ -365,7 +357,7 @@ LOCATION:EHM Binası Z-43
 END:VEVENT
 BEGIN:VEVENT
 UID:DhH4RZPtEb6-2026-12-22@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261222T180000
 DTEND;TZID=Europe/Istanbul:20261222T210000
 SUMMARY:IEEE Topluluğu – SolidWorks Eğitimi
@@ -375,7 +367,7 @@ LOCATION:Elektronik Haberleşme Mühendisliği Binası Z-42
 END:VEVENT
 BEGIN:VEVENT
 UID:DhLEehEPIrd-2026-12-22@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261222T190000
 DTEND;TZID=Europe/Istanbul:20261222T210000
 SUMMARY:Iztech Racing Topluluğu – Cars 1 Gösterimi
@@ -384,7 +376,7 @@ URL:https://www.instagram.com/iztechracing/p/DhLEehEPIrd/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhLQEidIJtI-2026-12-22@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261222T200000
 DTEND;TZID=Europe/Istanbul:20261223T000000
 SUMMARY:Iztech Mun Topluluğu – Costume Party ve Meme Quiz
@@ -394,7 +386,7 @@ LOCATION:Rite Cafe
 END:VEVENT
 BEGIN:VEVENT
 UID:DhATu3axqO3-2026-12-22@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Edebiyat Topluluğu – Korkuyu Beklerken Okuma Atölyesi
@@ -404,7 +396,7 @@ LOCATION:Genel Kültür Binası
 END:VEVENT
 BEGIN:VEVENT
 UID:DhISbZuN0td-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261223T150000
 DTEND;TZID=Europe/Istanbul:20261223T170000
 SUMMARY:Kimya Mühendisliği Öğrenci Topluluğu – ChEristmas Yeni Yıl Programı
@@ -414,7 +406,7 @@ LOCATION:Kimya Mühendisliği Binası
 END:VEVENT
 BEGIN:VEVENT
 UID:DhDVfx7F2EQ-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261223T160000
 DTEND;TZID=Europe/Istanbul:20261223T180000
 SUMMARY:Yazılım Topluluğu – Yapay Zeka ve Araştırma Sohbeti
@@ -424,7 +416,7 @@ LOCATION:Bilgisayar Mühendisliği – D-1
 END:VEVENT
 BEGIN:VEVENT
 UID:DhBPhTmNZak-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261223T173000
 DTEND;TZID=Europe/Istanbul:20261223T193000
 SUMMARY:Iztech Mun Topluluğu – Yılbaşı Film Gecesi
@@ -433,18 +425,8 @@ URL:https://www.instagram.com/iytemunazara/p/DhBPhTmNZak/
 LOCATION:Matematik binası Z 11
 END:VEVENT
 BEGIN:VEVENT
-UID:DhFeExNINMa-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;TZID=Europe/Istanbul:20261223T180000
-DTEND;TZID=Europe/Istanbul:20261223T200000
-SUMMARY:IEEE Topluluğu – Devre 101 Uygulamalı Devre Etkinliği
-DESCRIPTION:Devre 101 – IEEE İYTE PES\nEHM Araştırma Görevlisi Dr. Hasan Önder Yılmaz ile uygulamalı devre etkinliği\, ilk 3'e Arduino seti\n📅 Tarih: 23 Aralık 2026\n⏰ Saat: 18.00\n📍 Yer: EHM Haberleşme Laboratuvarı\nKontenjan sınırlı\, kayıt formu biyografide\n\nhttps://www.instagram.com/ieeeiyte.pes/p/DhFeExNINMa/
-URL:https://www.instagram.com/ieeeiyte.pes/p/DhFeExNINMa/
-LOCATION:EHM Haberleşme Laboratuvarı
-END:VEVENT
-BEGIN:VEVENT
 UID:Dg-Icr1i6db-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261223T180000
 DTEND;TZID=Europe/Istanbul:20261223T200000
 SUMMARY:Yazılım Topluluğu – Intro to ML/AI Oturumu
@@ -453,17 +435,18 @@ URL:https://www.instagram.com/iyte_yazilim/p/Dg-Icr1i6db/
 LOCATION:CENG D1
 END:VEVENT
 BEGIN:VEVENT
-UID:DhNph4qSBDu-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;TZID=Europe/Istanbul:20261223T190000
-DTEND;TZID=Europe/Istanbul:20261223T210000
-SUMMARY:Sinema Topluluğu – Amores Perros Film Gösterimi
-DESCRIPTION:📽️ Bu Çarşamba\, Meksika sinemasından "Amores Perros" ile bir araya geliyoruz. \n\nMeksiko'da yaşanan korkunç bir trafik kazasının birbirine bağladığı üç farklı hayatı\; aşk\, ihanet\, sınıf çatışması ve kayıp temaları etrafında bir kurguyla anlatan 2000 yapımı filmi Alejandro González Iñárritu yönetiyor.\n\nÇarşamba günü saat 19.00'da Prof. Dr. Erdal Saygın Amfisi'nde görüşmek üzere! Film sonrası tartışmamıza katılmayı unutmayın 🦷🫯⛓️\n\n*Film tetikleyici ve hassas unsurlar içerebilir!\n\nhttps://www.instagram.com/p/DhNph4qSBDu/
-URL:https://www.instagram.com/p/DhNph4qSBDu/
+UID:DhFeExNINMa-2026-12-23@iyte-takvim
+DTSTAMP:20261223T130926Z
+DTSTART;TZID=Europe/Istanbul:20261223T180000
+DTEND;TZID=Europe/Istanbul:20261223T200000
+SUMMARY:IEEE Topluluğu – Devre 101 Uygulamalı Devre Etkinliği
+DESCRIPTION:Devre 101 – IEEE İYTE PES\nEHM Araştırma Görevlisi Dr. Hasan Önder Yılmaz ile uygulamalı devre etkinliği\, ilk 3'e Arduino seti\n📅 Tarih: 23 Aralık 2026\n⏰ Saat: 18.00\n📍 Yer: EHM Haberleşme Laboratuvarı\nKontenjan sınırlı\, kayıt formu biyografide\n\nhttps://www.instagram.com/ieeeiyte.pes/p/DhFeExNINMa/
+URL:https://www.instagram.com/ieeeiyte.pes/p/DhFeExNINMa/
+LOCATION:EHM Haberleşme Laboratuvarı
 END:VEVENT
 BEGIN:VEVENT
 UID:DhLEehEPIrd-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261223T190000
 DTEND;TZID=Europe/Istanbul:20261223T210000
 SUMMARY:Iztech Racing Topluluğu – Cars 2 Gösterimi
@@ -471,8 +454,17 @@ DESCRIPTION:Final sınavları öncesi keyifli bir zaman için Cars serisini bera
 URL:https://www.instagram.com/iztechracing/p/DhLEehEPIrd/
 END:VEVENT
 BEGIN:VEVENT
+UID:DhNph4qSBDu-2026-12-23@iyte-takvim
+DTSTAMP:20261223T130926Z
+DTSTART;TZID=Europe/Istanbul:20261223T190000
+DTEND;TZID=Europe/Istanbul:20261223T210000
+SUMMARY:Sinema Topluluğu – Amores Perros Film Gösterimi
+DESCRIPTION:📽️ Bu Çarşamba\, Meksika sinemasından "Amores Perros" ile bir araya geliyoruz. \n\nMeksiko'da yaşanan korkunç bir trafik kazasının birbirine bağladığı üç farklı hayatı\; aşk\, ihanet\, sınıf çatışması ve kayıp temaları etrafında bir kurguyla anlatan 2000 yapımı filmi Alejandro González Iñárritu yönetiyor.\n\nÇarşamba günü saat 19.00'da Prof. Dr. Erdal Saygın Amfisi'nde görüşmek üzere! Film sonrası tartışmamıza katılmayı unutmayın 🦷🫯⛓️\n\n*Film tetikleyici ve hassas unsurlar içerebilir!\n\nhttps://www.instagram.com/p/DhNph4qSBDu/
+URL:https://www.instagram.com/p/DhNph4qSBDu/
+END:VEVENT
+BEGIN:VEVENT
 UID:Dg8Cqc7oCLA-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261223T200000
 DTEND;TZID=Europe/Istanbul:20261223T220000
 SUMMARY:İnovasyon Topluluğu – O Ses İnovasyon Şarkı Yarışması
@@ -482,7 +474,7 @@ LOCATION:Rite
 END:VEVENT
 BEGIN:VEVENT
 UID:DhF0OWyAMZ1-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261223T210000
 DTEND;TZID=Europe/Istanbul:20261223T230000
 SUMMARY:Dünya Dansları Topluluğu – Yılbaşı Dans Gecesi
@@ -491,26 +483,8 @@ URL:https://www.instagram.com/iyte_ddt/p/DhF0OWyAMZ1/
 LOCATION:Atölye PUB
 END:VEVENT
 BEGIN:VEVENT
-UID:DhNsJalIzjc-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:İnovasyon Topluluğu – O Ses İnovasyon Şarkı Yarışması
-DESCRIPTION:O Ses İnovasyon’a verilen para can yakmaz🔥🙌🏻\n\n23 Aralık Çarşamba günü herkesi bekliyoruz!!!\n\nhttps://www.instagram.com/p/DhNsJalIzjc/
-URL:https://www.instagram.com/p/DhNsJalIzjc/
-END:VEVENT
-BEGIN:VEVENT
-UID:DhN731utflA-2026-12-23@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Kimya Mühendisliği Öğrenci Topluluğu – ChEristmas Yılbaşı Etkinliği
-DESCRIPTION:23 Aralık Çarşamba Günü ChEristmas etkinliğimize hepinizi bekliyoruz.🎄 #iyte #iyteches #iztech #topluluk #yılbaşı\n\nhttps://www.instagram.com/p/DhN731utflA/
-URL:https://www.instagram.com/p/DhN731utflA/
-END:VEVENT
-BEGIN:VEVENT
 UID:DhNts9QN4Ph-2026-12-24@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261224T133000
 DTEND;TZID=Europe/Istanbul:20261224T153000
 SUMMARY:İnsan ve Medeniyet Topluluğu – Zulme Ses Ver: Filistin
@@ -520,7 +494,7 @@ LOCATION:Tümleşik Araştırma Merkezi (TAM)
 END:VEVENT
 BEGIN:VEVENT
 UID:DhNJbHgPsiV-2026-12-24@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261224T170000
 DTEND;TZID=Europe/Istanbul:20261224T190000
 SUMMARY:Çevre Topluluğu – Yıl Sonu Toplantısı
@@ -529,18 +503,8 @@ URL:https://www.instagram.com/iytecevretoplulugu/p/DhNJbHgPsiV/
 LOCATION:MoccaSin
 END:VEVENT
 BEGIN:VEVENT
-UID:DhNkb9kqviq-2026-12-24@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;TZID=Europe/Istanbul:20261224T180000
-DTEND;TZID=Europe/Istanbul:20261224T200000
-SUMMARY:Yaşam Bilimleri Topluluğu – Ağaç Süsleme ve Sinema Gecesi
-DESCRIPTION:Beraber yeni yıl ruhunu hissetmeye var mısınız? ✨\n\nİYTE YABİTO olarak\, her yıl olduğu gibi bu yıl da gelenekselleşen Ağaç Süsleme ve Sinema etkinliğimizle karşınızdayız!🎄\n\nSüslerimiz\, filmimiz ve sıcacık ortamımızla sizler için harika bir akşam planladık. Önce MBG önündeki ağacımızı birlikte süsleyecek\, ardından sizlerin seçtiği “Evde Tek Başına 2” (Home Alone 2) filmini birlikte izleyeceğiz. 🎬\n\n📅 24 Aralık\, Perşembe\n🕕 18.00\n📍 MBG Binası Önü\n\nBu geleneksel etkinliğimize hepinizi bekliyoruz!🎄🌟\n\n#yabito #iyte #iztech #newyear #topluluk\n\nhttps://www.instagram.com/p/DhNkb9kqviq/
-URL:https://www.instagram.com/p/DhNkb9kqviq/
-LOCATION:MBG Binası Önü
-END:VEVENT
-BEGIN:VEVENT
 UID:DhHw4bCNR8q-2026-12-24@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261224T180000
 DTEND;TZID=Europe/Istanbul:20261224T200000
 SUMMARY:Fizik Topluluğu – Physics Talks: Meet Our Professor
@@ -549,27 +513,38 @@ URL:https://www.instagram.com/iztechphysicsociety/p/DhHw4bCNR8q/
 LOCATION:Physics Seminar Room
 END:VEVENT
 BEGIN:VEVENT
-UID:DhINNmuCPQD-2026-12-24@iyte-takvim
-DTSTAMP:20261222T083505Z
+UID:DhNkb9kqviq-2026-12-24@iyte-takvim
+DTSTAMP:20261223T130926Z
+DTSTART;TZID=Europe/Istanbul:20261224T180000
+DTEND;TZID=Europe/Istanbul:20261224T200000
+SUMMARY:Yaşam Bilimleri Topluluğu – Ağaç Süsleme ve Sinema Gecesi
+DESCRIPTION:Beraber yeni yıl ruhunu hissetmeye var mısınız? ✨\n\nİYTE YABİTO olarak\, her yıl olduğu gibi bu yıl da gelenekselleşen Ağaç Süsleme ve Sinema etkinliğimizle karşınızdayız!🎄\n\nSüslerimiz\, filmimiz ve sıcacık ortamımızla sizler için harika bir akşam planladık. Önce MBG önündeki ağacımızı birlikte süsleyecek\, ardından sizlerin seçtiği “Evde Tek Başına 2” (Home Alone 2) filmini birlikte izleyeceğiz. 🎬\n\n📅 24 Aralık\, Perşembe\n🕕 18.00\n📍 MBG Binası Önü\n\nBu geleneksel etkinliğimize hepinizi bekliyoruz!🎄🌟\n\n#yabito #iyte #iztech #newyear #topluluk\n\nhttps://www.instagram.com/p/DhNkb9kqviq/
+URL:https://www.instagram.com/p/DhNkb9kqviq/
+LOCATION:MBG Binası Önü
+END:VEVENT
+BEGIN:VEVENT
+UID:DhQBkFdtdrc-2026-12-24@iyte-takvim
+DTSTAMP:20261223T130926Z
+DTSTART;TZID=Europe/Istanbul:20261224T180000
+DTEND;TZID=Europe/Istanbul:20261224T200000
+SUMMARY:Neuroscience Topluluğu – Black Mirror White Christmas Film Gösterimi ve Söyleşi
+DESCRIPTION:Zihin\, algı\, izolasyon ve dijital bilinç… Black Mirror – White Christmas bölümünü sinirbilim perspektifiyle birlikte izlemeye ve üzerine tartışmaya davetlisin 🧠❄️\n\nGerçeklik algımız ne kadar kırılgan? Gösterim sonrasında bölümdeki temaları nörobilim penceresinden birlikte değerlendireceğiz.\n\n📅 Tarih: 24 Aralık 2026\n\n🕕 Saat: 18.00\n\n📍 Yer: MBG Binası – G205\n\n#iztechneuro #iyte #neuroscience #blackmirror #whitechristmas filmgösterimi\n\nhttps://www.instagram.com/p/DhQBkFdtdrc/
+URL:https://www.instagram.com/p/DhQBkFdtdrc/
+LOCATION:MBG Binası – G205
+END:VEVENT
+BEGIN:VEVENT
+UID:DhQDuIqIzUm-2026-12-24@iyte-takvim
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261224T200000
 DTEND;TZID=Europe/Istanbul:20261224T220000
-SUMMARY:IEEE Topluluğu – Game Night
-DESCRIPTION:🎮 GAME NIGHT BAŞLIYOR! 🕹️\n\nDerslere kısa bir mola verip rekabetin\, eğlencenin ve bol kahkahanın bir araya geldiği bir geceye hazır mısınız? 👀\n\nClash Royale\, Deadlock\, League of Legends ve birbirinden eğlenceli kutu oyunlarıyla dolu bir akşam sizi bekliyor! 🏆\n\n✨ Ödüllü turnuvalar\n🎲 Kutu oyunları\n🍿 İkramlar\n🔥 Ve çok daha fazlası!\n\n📅 24 Aralık\n⏰ 20.00\n📍 Makine Mühendisliği D-7\, D-14\n\nİster rekabet etmeye ister arkadaşlarınla keyifli vakit geçirmeye gel\, bu gece eğlenceye sen de ortak ol\n\n🎯 Takımını kur\, arkadaşlarını çağır\, Game Night’ta buluşalım! \n\n📩Katılım için biodaki linke tıklamayı unutmayın\nYour Engineering Space\,\nIEEE İYTE\n💙\neklice\n\nhttps://www.instagram.com/ieeeiyte.ea/p/DhINNmuCPQD/
-URL:https://www.instagram.com/ieeeiyte.ea/p/DhINNmuCPQD/
+SUMMARY:ieeeiyte.cs & IEEE Topluluğu – Game Night Etkinliği
+DESCRIPTION:Herkesi Game Night etkinliğimize bekliyoruz!!!\n\n📅 24 Aralık\n⏰ 20.00\n📍 Makine Mühendisliği D-7\, D-14\n\n✉️ Katılım için biodaki linke tıklamayı unutmayın!\n\nhttps://www.instagram.com/p/DhQDuIqIzUm/
+URL:https://www.instagram.com/p/DhQDuIqIzUm/
 LOCATION:Makine Mühendisliği D-7\, D-14
 END:VEVENT
 BEGIN:VEVENT
-UID:DhDeUBhxQz1-2026-12-24@iyte-takvim
-DTSTAMP:20261222T083505Z
-DTSTART;TZID=Europe/Istanbul:20261224T200000
-DTEND;TZID=Europe/Istanbul:20261224T220000
-SUMMARY:Food Engineering Society Topluluğu – Gıda Mühendisliğinde Uluslararası Kariyer
-DESCRIPTION:Kariyer Sohbetleri: Gıda Mühendisliğinde Uluslararası Kariyer Yolculuğu\n📅 24 Aralık 2026 Perşembe\n🕗 saat 20.00\n\nhttps://www.instagram.com/iztechfoodengsociety/p/DhDeUBhxQz1/
-URL:https://www.instagram.com/iztechfoodengsociety/p/DhDeUBhxQz1/
-END:VEVENT
-BEGIN:VEVENT
 UID:DgxEeX0Mh7Q-2026-12-24@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261224T200000
 DTEND;TZID=Europe/Istanbul:20261224T220000
 SUMMARY:Enerji Topluluğu – Yeni Yıl Partisi
@@ -578,8 +553,17 @@ URL:https://www.instagram.com/iytenerjitoplulugu/p/DgxEeX0Mh7Q/
 LOCATION:Bani Pub
 END:VEVENT
 BEGIN:VEVENT
+UID:DhDeUBhxQz1-2026-12-24@iyte-takvim
+DTSTAMP:20261223T130926Z
+DTSTART;TZID=Europe/Istanbul:20261224T200000
+DTEND;TZID=Europe/Istanbul:20261224T220000
+SUMMARY:Food Engineering Society Topluluğu – Gıda Mühendisliğinde Uluslararası Kariyer
+DESCRIPTION:Kariyer Sohbetleri: Gıda Mühendisliğinde Uluslararası Kariyer Yolculuğu\n📅 24 Aralık 2026 Perşembe\n🕗 saat 20.00\n\nhttps://www.instagram.com/iztechfoodengsociety/p/DhDeUBhxQz1/
+URL:https://www.instagram.com/iztechfoodengsociety/p/DhDeUBhxQz1/
+END:VEVENT
+BEGIN:VEVENT
 UID:DhNLZHEF9rN-2026-12-25@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261225T133000
 DTEND;TZID=Europe/Istanbul:20261225T153000
 SUMMARY:Fotoğrafçılık Topluluğu – Yılbaşı Market Fotoğraf Gezisi
@@ -589,7 +573,7 @@ LOCATION:Konak Kültürpark Yılbaşı Market
 END:VEVENT
 BEGIN:VEVENT
 UID:DhLEehEPIrd-2026-12-25@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261225T190000
 DTEND;TZID=Europe/Istanbul:20261225T210000
 SUMMARY:Iztech Racing Topluluğu – Cars 3 Gösterimi
@@ -598,7 +582,7 @@ URL:https://www.instagram.com/iztechracing/p/DhLEehEPIrd/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhAHE9aNKC3-2026-12-25@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Tasarım Topluluğu – Yılbaşı Market Standı
@@ -608,7 +592,7 @@ LOCATION:Collective House Urla
 END:VEVENT
 BEGIN:VEVENT
 UID:DhFyl0FhYyo-2026-12-26@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;TZID=Europe/Istanbul:20261226T130000
 DTEND;TZID=Europe/Istanbul:20261226T150000
 SUMMARY:Sinema Topluluğu – Pixilation Film Çekimi Atölyesi
@@ -618,7 +602,7 @@ LOCATION:EHM Z41
 END:VEVENT
 BEGIN:VEVENT
 UID:DgulI-FiMa2-2026-12-31@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:⏳ Son tarih: Çevre Mühendisliği (@cevreiyte) – Yüksek Lisans ve Doktora Pozisyonları
@@ -628,7 +612,7 @@ LOCATION:Department of Environmental Engineering\, İYTE
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpMxT-COjq-2027-02-27@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kuantum Türkiye İYTE Topluluğu – Quantum Days Sponsorluk Çağrısı
@@ -637,7 +621,7 @@ URL:https://www.instagram.com/iztechquantum/p/DgpMxT-COjq/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpMxT-COjq-2027-02-28@iyte-takvim
-DTSTAMP:20261222T083505Z
+DTSTAMP:20261223T130926Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Kuantum Türkiye İYTE Topluluğu – Quantum Days Sponsorluk Çağrısı

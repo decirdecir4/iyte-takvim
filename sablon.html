@@ -96,7 +96,11 @@ header{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-start;justify-
 .selam .saat{margin-left:.22em}
 .selam .sn{display:inline-block;width:1.3em;margin-left:.12em;font-size:.22em;font-weight:600;letter-spacing:0;color:var(--muted);text-align:left;vertical-align:baseline}
 .selam .canli-ozet{margin-top:12px;font-size:15px;min-height:22px}
-.selam .canli-ozet button{border:0;background:none;padding:0}
+.canlilar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:9px}
+.canlilar button{max-width:min(320px,100%);padding:7px 13px;border:1.5px solid var(--live);border-radius:9px;background:color-mix(in srgb,var(--live) 7%,var(--panel));text-align:center;line-height:1.3}
+.canlilar button:hover{background:color-mix(in srgb,var(--live) 15%,var(--panel))}
+.canlilar b{display:block;font-size:14px;font-weight:600}
+.canlilar small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;color:var(--muted)}
 
 .kart-ay{width:85%;max-width:1370px;margin:0 auto;background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:18px 14px 14px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
 .ay-ust{display:flex;align-items:center;gap:10px;margin:0 2px 12px}
@@ -171,11 +175,16 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
 .modal .tus{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
 .modal .tus button,.modal .tus a{height:40px;display:inline-flex;align-items:center;padding:0 15px;border-radius:8px;border:1.5px solid var(--frame);background:var(--panel);text-decoration:none;color:var(--ink);font-size:14.5px}
 .modal .tus a{background:var(--grad);border-color:var(--red);color:#fff}
+.ilgili{margin-top:12px;font-size:13.5px}
+.ilgili summary{cursor:pointer;color:var(--red);font-weight:600}
+.ilgili div{margin-top:8px;padding:9px 12px;border:1px solid var(--line);border-radius:8px}
+.ilgili a{color:var(--ink);font-weight:600}
+.ilgili p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted)}
 .gun-liste button{display:flex;gap:12px;width:100%;text-align:left;padding:10px 0;border:0;border-top:1px solid var(--line);background:none;align-items:baseline}
 .gun-liste .s{width:56px;flex:none;color:var(--muted);font-variant-numeric:tabular-nums}
 .gun-liste b{font-weight:500}.gun-liste small{color:var(--muted)}
 
-/* telefonda takvimin üstünde duran, bugünün hücresinin büyütülmüş hâli */
+/* telefonda takvimin üstünde duran, bir günün hücresinin büyütülmüş hâli */
 .bugun-kart{display:none}
 @media (max-width:1100px){.kap{padding:22px 22px 44px}}
 @media (max-width:640px){.kart-ay{width:100%}.tur-panel{grid-template-columns:1fr}
@@ -200,7 +209,12 @@ dialog::backdrop{background:rgba(0,0,0,.35)}
   .bk-ust .no{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:24px;font-weight:700;box-shadow:0 2px 6px color-mix(in srgb,var(--red) 35%,transparent)}
   .bk-ust h2{margin:0;font-size:19px;font-weight:700;line-height:1.2}
   .bk-ust h2 small{display:block;font-size:13px;font-weight:500;color:var(--muted)}
-  .bk-ust .say{margin-left:auto;color:var(--red);font-size:13px;font-weight:700;letter-spacing:.08em}
+  .bk-ust h2{flex:1;min-width:0}
+  .bk-ust h2 em{font-style:normal;font-weight:700;letter-spacing:.06em;color:var(--red)}
+  .bk-ust .ok{flex:none;width:42px;height:42px;border:1.5px solid var(--frame);border-radius:9px;background:var(--panel);font-size:22px;line-height:1;padding:0 0 3px;touch-action:manipulation}
+  .bugun-kart.baska{border:1.5px solid var(--line);background:var(--panel);box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  .bugun-kart.eski .no{background:var(--gecmis);box-shadow:none}
+  .bk-don{align-self:center;border:0;background:none;color:var(--red);font-size:14px;font-weight:600;padding:8px 12px;text-decoration:underline}
   .bk-olay{display:flex;gap:10px;align-items:baseline;width:100%;padding:10px 12px;border:1.5px solid var(--c);border-radius:8px;background:var(--panel);text-align:left;font-size:15.5px;line-height:1.3}
   .bk-olay .s{flex:none;width:44px;color:var(--c);font-weight:600;font-variant-numeric:tabular-nums}
   .bk-olay .s.gb{font-size:12px;line-height:1.2}
@@ -273,37 +287,38 @@ const norm = s => (s || "").replace(/I/g,"ı").replace(/İ/g,"i").toLocaleLowerC
 const tarihYaz = t => { const d = new Date(t + "T12:00"); return `${d.getDate()} ${AYLAR[d.getMonth()]} ${d.getFullYear()}, ${UZUN_GUN[d.getDay()]}`; };
 const onBaslik = e => e.tur === "son-tarih" ? "⏳ Son tarih: " : "";
 
-const durum = { gorunum: "ay", ara: "", hesaplar: new Set(), turlar: new Set(), sonTarih: true };
+const durum = { gorunum: "ay", ara: "", hesaplar: new Set(), turlar: new Set(), sonTarih: true, gun: null };
 durum.bas = null; // pazartesi() tanımlandıktan sonra kurulur
 
 const etk = VERI.etkinlikler.slice().sort((a, b) => (a.tarih + (a.saat || "")).localeCompare(b.tarih + (b.saat || "")));
 etk.forEach(e => { e._ara = norm([e.baslik, e.hesap_adi, (e.kisa || []).join(" "), e.yer, e.etkinlik_turu].join(" ")); });
 
+const hesaplari = e => e.hesaplar || [e.hesap]; // iki topluluğun ortak etkinliğinde birden fazla
 function filtreli() {
-  return etk.filter(e => (!durum.turlar.size || durum.turlar.has(turAdi(e))) && (!durum.hesaplar.size || durum.hesaplar.has(e.hesap)) &&
-    (durum.sonTarih || e.tur !== "son-tarih") && (!durum.ara || e._ara.includes(durum.ara)));
+  return etk.filter(e => (!durum.turlar.size || durum.turlar.has(turAdi(e))) && (!durum.hesaplar.size || hesaplari(e).some(h => durum.hesaplar.has(h))) &&
+    (durum.sonTarih || e.tur !== "son-tarih") && (!durum.ara || (e._ara.includes(durum.ara) && aranir(e))));
 }
 
-// Etkinlik şu an sürüyor mu? Bitiş saati yoksa 2 saat sürdüğü varsayılır.
+// Etkinliğin bittiği an. Bitiş saati yoksa 2 saat sürdüğü varsayılır; saatsizler ve son tarihler gün sonunda biter.
+function bitisAni(e) {
+  if (!e.saat || e.tur === "son-tarih") return new Date(`${e.tarih}T23:59:59`);
+  const bas = new Date(`${e.tarih}T${e.saat}:00`);
+  const bit = e.bitis ? new Date(`${e.tarih}T${e.bitis}:00`) : new Date(bas.getTime() + 2 * 3600e3);
+  return bit <= bas ? new Date(bit.getTime() + 864e5) : bit;
+}
+// Etkinlik şu an sürüyor mu?
 function canliMi(e, simdi) {
   if (!e.saat || e.tur === "son-tarih") return false;
-  const bas = new Date(`${e.tarih}T${e.saat}:00`);
-  let bit = e.bitis ? new Date(`${e.tarih}T${e.bitis}:00`) : new Date(bas.getTime() + 2 * 3600e3);
-  if (bit <= bas) bit = new Date(bit.getTime() + 864e5);
-  return simdi >= bas && simdi < bit;
+  return simdi >= new Date(`${e.tarih}T${e.saat}:00`) && simdi < bitisAni(e);
 }
+// Biteli bir haftayı geçen etkinlikler takvimde kalır ama aramada çıkmaz
+const ARAMA_SURESI = 7 * 864e5;
+const aranir = (e, simdi = new Date()) => simdi - bitisAni(e) <= ARAMA_SURESI;
 // "Yeni" = son taramada eklenen. Her gece tarama olduğunda bu, bugün eklenenler demektir.
 const sonTaramaGunu = VERI.tarama?.tarih || VERI.bugun;
 const yeniMi = e => sonTaramaGunu && e.eklenme === sonTaramaGunu;
 
-// Etkinlik bitti mi? Saatli olanlar bitiş saatine (yoksa başlangıç + 2 saat), saatsizler gün sonuna göre.
-function gectiMi(e, simdi) {
-  if (!e.saat || e.tur === "son-tarih") return e.tarih < iso(simdi);
-  const bas = new Date(`${e.tarih}T${e.saat}:00`);
-  let bit = e.bitis ? new Date(`${e.tarih}T${e.bitis}:00`) : new Date(bas.getTime() + 2 * 3600e3);
-  if (bit <= bas) bit = new Date(bit.getTime() + 864e5);
-  return simdi >= bit;
-}
+const gectiMi = (e, simdi) => simdi >= bitisAni(e);
 
 function olayHTML(e, simdi) {
   const canli = canliMi(e, simdi), gecti = !canli && gectiMi(e, simdi);
@@ -322,14 +337,24 @@ function haftayaGit(t) {
   if (iso(d) < iso(durum.bas) || iso(d) > iso(son)) durum.bas = pazartesi(d);
 }
 
-// Telefonda takvimin üstünde bugünün hücresi büyütülmüş görünür (bilgisayarda CSS gizler)
-function bugunKarti(liste, simdi) {
-  const ol = liste.filter(e => e.tarih === iso(simdi));
+// Telefonda takvimin üstünde bir günün hücresi büyütülmüş görünür (bilgisayarda CSS gizler).
+// Bugünden başlar, oklarla gün gün gezilir. durum.gun boşsa bugün demektir (gece yarısı kendiliğinden ilerler).
+function gunKarti(liste, simdi) {
+  const bugun = iso(simdi), k = durum.gun || bugun, d = new Date(k + "T12:00");
+  const ol = liste.filter(e => e.tarih === k), fark = Math.round((d - new Date(bugun + "T12:00")) / 864e5);
   const suzgec = durum.turlar.size || durum.hesaplar.size || durum.ara;
-  return `<section class="bugun-kart" aria-label="Bugünün etkinlikleri"><div class="bk-ust"><span class="no">${simdi.getDate()}</span><h2>${AYLAR[simdi.getMonth()]} ${UZUN_GUN[simdi.getDay()]}<small>${ol.length ? `${ol.length} etkinlik` : "Etkinlik yok"}</small></h2><span class="say">BUGÜN</span></div>${ol.map(e => {
+  const ad = { "-1": "DÜN", 0: "BUGÜN", 1: "YARIN" }[fark];
+  return `<section class="bugun-kart${fark ? " baska" : ""}${fark < 0 ? " eski" : ""}" id="gunKart" aria-label="${tarihYaz(k)}"><div class="bk-ust"><button type="button" class="ok" data-gun-git="-1" aria-label="Önceki gün">‹</button><span class="no">${d.getDate()}</span><h2>${AYLAR[d.getMonth()]} ${UZUN_GUN[d.getDay()]}<small>${ad ? `<em>${ad}</em> · ` : ""}${ol.length ? `${ol.length} etkinlik` : "Etkinlik yok"}</small></h2><button type="button" class="ok" data-gun-git="1" aria-label="Sonraki gün">›</button></div>${ol.map(e => {
     const canli = canliMi(e, simdi), gecti = !canli && gectiMi(e, simdi);
     return `<button type="button" class="bk-olay${e.tur === "son-tarih" ? " son" : ""}${gecti ? " gecmis" : ""}" style="--c:${renk(e)}" data-id="${esc(e.id)}"><span class="s${e.saat ? "" : " gb"}">${e.saat ? saatYaz(e.saat) : "Gün boyu"}</span><span class="m">${canli ? '<span class="canli" aria-label="Şu an canlı"></span>' : ""}<b>${onBaslik(e)}${esc(e.baslik)}</b><small>${esc(e.hesap_adi)}${e.yer ? ` · 📍 ${esc(e.yer)}` : ""}</small></span></button>`;
-  }).join("") || `<p class="bk-bos">${suzgec ? "Bugün seçimine uyan etkinlik yok." : "Bugün için duyurulmuş etkinlik yok."}</p>`}</section>`;
+  }).join("") || `<p class="bk-bos">${suzgec ? "Bu gün seçimine uyan etkinlik yok." : fark < 0 ? "Bu gün için kayıtlı etkinlik yok." : "Bu gün için duyurulmuş etkinlik yok."}</p>`}${fark ? `<button type="button" class="bk-don" data-gun-git="0">Bugüne dön</button>` : ""}</section>`;
+}
+function gunGit(n) {
+  const simdi = new Date(), bugun = iso(simdi);
+  const k = n ? iso(gunEkle(new Date((durum.gun || bugun) + "T12:00"), n)) : bugun;
+  durum.gun = k === bugun ? null : k;
+  $("#gunKart").outerHTML = gunKarti(filtreli(), simdi);
+  $(`#gunKart [data-gun-git="${n || 1}"]`).focus({ preventScroll: true });
 }
 
 function ayCiz(liste) {
@@ -340,7 +365,7 @@ function ayCiz(liste) {
   const buSira = (simdi.getDay() + 6) % 7, buGorunur = bugun >= iso(bas) && bugun <= iso(son);
   const yil = bas.getFullYear() === son.getFullYear() ? `${son.getFullYear()}` : `${bas.getFullYear()}–${son.getFullYear()}`;
   const aralik = bas.getMonth() === son.getMonth() ? `${bas.getDate()} – ${son.getDate()} ${AYLAR[son.getMonth()]}` : `${bas.getDate()} ${AYLAR[bas.getMonth()]} – ${son.getDate()} ${AYLAR[son.getMonth()]}`;
-  let html = bugunKarti(liste, simdi) + `<div class="kart-ay"><div class="ay-ust"><h2>${aralik} <span>${yil}</span></h2><button id="onc" aria-label="Önceki hafta">‹</button><button id="bugunBtn">Bugün</button><button id="sonr" aria-label="Sonraki hafta">›</button></div>
+  let html = gunKarti(liste, simdi) + `<div class="kart-ay"><div class="ay-ust"><h2>${aralik} <span>${yil}</span></h2><button id="onc" aria-label="Önceki hafta">‹</button><button id="bugunBtn">Bugün</button><button id="sonr" aria-label="Sonraki hafta">›</button></div>
     <div class="izgara">${GUNLER.map((g, i) => `<div class="gunadi${buGorunur && i === buSira ? " bu" : ""}">${g.toLocaleUpperCase("tr")}</div>`).join("")}`;
   for (let i = 0; i < HAFTA_SAY * 7; i++) {
     const d = gunEkle(bas, i), sira = i % 7;
@@ -399,8 +424,9 @@ function saatCiz() {
   $("#saat").textContent = `${s.getHours()}.${String(s.getMinutes()).padStart(2, "0")}`;
   $("#sn").textContent = String(s.getSeconds()).padStart(2, "0");
   const canlilar = etk.filter(e => canliMi(e, s));
-  $("#canliOzet").innerHTML = !canlilar.length ? "" : `<button class="etiket-canli" data-id="${esc(canlilar[0].id)}"><span class="canli"></span>${canlilar.length === 1
-    ? `Şu an canlı: ${esc(canlilar[0].baslik)}` : `Şu an ${canlilar.length} etkinlik canlı`}</button>`;
+  $("#canliOzet").innerHTML = !canlilar.length ? "" :
+    `<div class="etiket-canli"><span class="canli"></span>${canlilar.length === 1 ? "Şu an canlı" : `Şu an ${canlilar.length} etkinlik canlı`}</div>
+    <div class="canlilar">${canlilar.map(e => `<button type="button" data-id="${esc(e.id)}"><b>${esc(e.baslik)}</b><small>${esc(e.hesap_adi)}${e.yer ? " · " + esc(e.yer) : ""}</small></button>`).join("")}</div>`;
 }
 
 function ciz() {
@@ -429,6 +455,7 @@ function detay(id) {
       ${e.saat ? `<dt>Saat</dt><dd>${saatYaz(e.saat)}${e.bitis ? " – " + saatYaz(e.bitis) : ""}</dd>` : ""}
       ${e.yer ? `<dt>Yer</dt><dd>${esc(e.yer)}</dd>` : ""}</dl>
     <div class="metin">${esc(e.aciklama)}</div>
+    ${e.gonderiler ? `<details class="ilgili"><summary>Bu etkinlik için ${e.gonderiler.length} gönderi paylaşılmış</summary>${e.gonderiler.map(g => `<div><a href="${esc(g.baglanti)}" target="_blank" rel="noopener">${tarihYaz(g.gonderi_tarihi)} ↗</a>${e.hesaplar ? ` · ${esc(g.hesap_adi)}` : ""}<p>${esc(g.aciklama)}</p></div>`).join("")}</details>` : ""}
     <div class="not">Tarih bilgisi gönderi açıklamasından otomatik çıkarıldı (gönderi: ${esc(e.gonderi_tarihi)}). Kesin bilgi için gönderiye bak.</div>
     <div class="tus"><button data-kapat>Kapat</button>${e.baglanti ? `<a href="${esc(e.baglanti)}" target="_blank" rel="noopener">Instagram'da aç ↗</a>` : ""}</div>`;
   ac();
@@ -509,7 +536,7 @@ document.addEventListener("click", ev => { if (!ev.target.closest("#turSec") && 
 document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !$("#turPanel").hidden) { turPanelAc(false); $("#turBtn").focus(); } });
 // Başlığa tıklayınca: aramayı ve filtreleri sıfırla, bu ayın takvimine dön
 $("#anaSayfa").onclick = () => {
-  Object.assign(durum, { gorunum: "ay", ara: "", sonTarih: true }); durum.hesaplar.clear(); etiketCiz();
+  Object.assign(durum, { gorunum: "ay", ara: "", sonTarih: true, gun: null }); durum.hesaplar.clear(); etiketCiz();
   durum.turlar.clear(); etiketCiz(); turPanelAc(false); durum.bas = pazartesi(new Date());
   $("#ara").value = ""; $("#oneri").hidden = true; $("#sonTarih").checked = true;
   if ($("#dlg").open) $("#dlg").close();
@@ -517,7 +544,7 @@ $("#anaSayfa").onclick = () => {
 };
 // ---- Arama önerileri: önce topluluklar, sonra etkinlikler ----
 const topluluklar = Object.entries(VERI.hesaplar).map(([h, v]) => ({ h, ad: v.ad || h, kisa: v.kisa || [],
-  _ara: norm([v.ad || h, ...(v.kisa || [])].join(" ")), sayi: etk.filter(e => e.hesap === h).length }));
+  _ara: norm([v.ad || h, ...(v.kisa || [])].join(" ")), sayi: etk.filter(e => hesaplari(e).includes(h)).length }));
 const vurgula = (metin, q) => { const n = norm(metin), i = n.indexOf(q);
   return i < 0 || !q ? esc(metin) : esc(metin.slice(0, i)) + "<mark>" + esc(metin.slice(i, i + q.length)) + "</mark>" + esc(metin.slice(i + q.length)); };
 let oneriSecim = -1;
@@ -528,7 +555,7 @@ function oneriCiz() {
   const tl = topluluklar.filter(t => t._ara.includes(q)).sort((a, b) => puan(a, norm(a.ad)) - puan(b, norm(b.ad)) || b.sayi - a.sayi).slice(0, 5);
   const bugun = iso(new Date());
   const tr = Object.keys(VERI.turler).filter(t => norm(t).includes(q)).slice(0, 3);
-  const el = etk.filter(e => norm(e.baslik).includes(q) || norm(e.yer).includes(q) || norm(e.etkinlik_turu || "").includes(q))
+  const el = etk.filter(e => aranir(e) && (norm(e.baslik).includes(q) || norm(e.yer).includes(q) || norm(e.etkinlik_turu || "").includes(q)))
     .sort((a, b) => (a.tarih < bugun) - (b.tarih < bugun) || (a.tarih < bugun ? b.tarih.localeCompare(a.tarih) : a.tarih.localeCompare(b.tarih))).slice(0, 6);
   const d = t => { const x = new Date(t + "T12:00"); return `${x.getDate()} ${AYLAR[x.getMonth()]}`; };
   kutu.innerHTML = `<div class="aranan">Aranan: <b>“${esc(ham)}”</b></div>` +
@@ -577,6 +604,7 @@ $("#gListe").onclick = () => { durum.gorunum = "liste"; ciz(); };
 $("#gYeni").onclick = () => { durum.gorunum = "yeni"; ciz(); };
 $("#icsBtn").onclick = icsIndir;
 $("#ana").onclick = ev => {
+  const git = ev.target.closest("[data-gun-git]"); if (git) return gunGit(+git.dataset.gunGit);
   const o = ev.target.closest("[data-id]");
   if (o && (!o.classList.contains("olay") || matchMedia("(min-width:641px)").matches)) return detay(o.dataset.id);
   const g = ev.target.closest("[data-gun]"); if (g) gunDetay(g.dataset.gun);

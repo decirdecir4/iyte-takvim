@@ -68,7 +68,8 @@ python3 test_ayristir.py                  # ayrıştırıcı testleri
 - `Son başvuru …`, `… tarihine kadar` → takvimde ⏳ son tarih ("akşama kadar" gibi gün içi ifadeler hariç)
 - Geçmişe dönük gönderiler ("kareler", "gerçekleştirdik", "10 Kasım 1938") etkinlik sayılmaz
 - Parantez içindeki yan tarihler ("(21 Aralık gece çıkış)") ayrı etkinlik sayılmaz
-- Aynı etkinlik tekrar paylaşılırsa takvimde tek kayıt kalır
+- Aynı etkinliğin hatırlatma gönderileri tek kayıtta toplanır (`tekrar.py`): aynı topluluk ve gün için saat aynıysa, ya da birinde saat yoksa ortak ayırt edici sözcük veya aynı tür varsa. İki topluluğun aynı gün, saat ve yerdeki ortak etkinliği de birleşir. Saatleri farklı olanlar ayrı kalır
+- Biteli 1 haftayı geçen etkinlikler aramada çıkmaz, takvimde kalır
 - Açıklamadaki telefon numaraları sitede `[telefon gizlendi]` olarak görünür
 
 Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa sistem göremez.

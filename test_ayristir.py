@@ -103,5 +103,28 @@ cikan = {t: haftalik_mi(z(t), once_) for t in bekl}
 iyi = cikan == bekl and not haftalik_mi(z("2026-12-28T11:30"), z("2026-12-28T00:17")); ok += iyi; toplam += 1  # aynı gece iki kez olmaz
 print("✓" if iyi else "✗", "pazar gecesi sınırı:", cikan)
 
+# Aynı etkinliğin hatırlatma gönderileri toplanır, gerçekten ayrı etkinlikler ayrı kalır
+from tekrar import birlestir
+def ek(kod, baslik, saat=None, yer=None, tur="Parti", hesap="iytedeneme", aciklama="", gonderi="2026-12-20", tarih="2026-12-24", cins="etkinlik"):
+    return {"id": f"{kod}-{tarih}", "baslik": baslik, "saat": saat, "bitis": None, "yer": yer, "etkinlik_turu": tur, "hesap": hesap,
+            "hesap_adi": hesap, "aciklama": aciklama or baslik, "gonderi_tarihi": gonderi, "tarih": tarih, "tur": cins, "eklenme": gonderi, "baglanti": kod}
+durumlar = [
+ ("üç hatırlatma tek etkinlik", 1, [ek("A", "ChEristmas programı", "15:00", "Kimya Binası", "Eğlence Gecesi"), ek("B", "ChEristmas etkinliği", gonderi="2026-12-21"), ek("C", "Bugün ChEristmas var!", gonderi="2026-12-24")]),
+ ("aynı tür ve yer", 1, [ek("A", "A Night of New Energy", "20:00", "Bani Pub"), ek("B", "Ödüllü turnuvalar", None, "Bani Pub")]),
+ ("saatleri farklı iki film", 2, [ek("A", "Cars 1", "17:00", tur="Film Gösterimi"), ek("B", "Cars 2", "19:00", tur="Film Gösterimi")]),
+ ("aynı gün stant ve film", 2, [ek("A", "Kitap standı", tur="Kermes & Stant"), ek("B", "Tenzing gösterimi", "19:00", tur="Film Gösterimi")]),
+ ("sadece genel sözcük ortak", 2, [ek("A", "Yılbaşı etkinliği", tur="Kermes & Stant"), ek("B", "Yılbaşı gecesi", "20:00")]),
+ ("farklı günler", 2, [ek("A", "Cars", "19:00"), ek("B", "Cars", "19:00", tarih="2026-12-25")]),
+ ("başvuru ile etkinlik ayrı", 2, [ek("A", "Roboleague"), ek("B", "Roboleague", cins="son-tarih")]),
+ ("iki topluluğun ortak etkinliği", 1, [ek("A", "Game Night", "20:00", "D-7"), ek("B", "Game Night", "20:00", "D-7", hesap="baska")]),
+ ("başka topluluk, başka yer", 2, [ek("A", "Game Night", "20:00", "D-7"), ek("B", "Game Night", "20:00", "Rite", hesap="baska")]),
+]
+for ad_, n_, l_ in durumlar:
+    c = birlestir(l_); iyi = len(c) == n_ and len(birlestir(l_[::-1])) == n_; ok += iyi; toplam += 1
+    print("✓" if iyi else "✗", "tekrar:", ad_, len(c))
+c = birlestir(durumlar[0][2])[0]
+iyi = c["id"].startswith("A") and c["saat"] == "15:00" and c["eklenme"] == "2026-12-20" and len(c["gonderiler"]) == 3; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "toplanan kayıt saatli gönderiyi esas alır, yeni sayılmaz")
+
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)
