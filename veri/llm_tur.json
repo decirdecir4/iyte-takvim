@@ -460,5 +460,29 @@
   "baslik": "Yılbaşı Partisi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
+ },
+ "DhSJh73xDF9-2026-12-29": {
+  "tur": "Film Gösterimi",
+  "baslik": "Yılbaşı Film Gösterimi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhSX3XLscFc-2026-12-24": {
+  "tur": "Parti",
+  "baslik": "Yılbaşı Partisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhSqoajNLHC-2027-01-08": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Yeni Ekip Arkadaşları Alımı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhTKOnRM7Ka-2026-12-24": {
+  "tur": "Parti",
+  "baslik": "Yılbaşı Partisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
  }
 }
