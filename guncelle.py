@@ -5,7 +5,7 @@ Hiçbir yapay zekâ modeli kullanılmaz. Her gece GitHub Actions bunu çalışt�
 
     python3 guncelle.py                      # APIFY_TOKEN ile gerçek tarama
     python3 guncelle.py --ornek dosya.json   # Apify yerine kayıtlı bir Apify çıktısıyla dene (ücretsiz)
-    python3 guncelle.py --cekme              # çekmeden, eldeki veriyle siteyi yeniden oluştur
+    python3 guncelle.py --cekme              # çekmeden, eldeki veriyle bütün siteyi yeniden oluştur
 
 Adımlar:
  1. veri/durum.json'daki son tarama zamanını oku (ilk seferde eldeki en yeni gönderiden bulunur).
@@ -13,10 +13,10 @@ Adımlar:
     Son 3 ayda paylaşım yapmamış topluluklara her gece değil, haftada bir bakılır.
  3. Daha önce görülmemiş gönderileri veri/gonderiler.json'a ekle (aynı kodlu gönderi tekrar eklenmez).
  4. ayristir.py: açıklamalardan tarih/saat/yer çıkar; etkinlik olmayanlar kenarda kalır.
- 5. takvim_olustur.py: site/index.html ve site/etkinlikler.ics'i yaz.
+ 5. takvim_olustur.py: ana sayfayı ve her üniversitenin sayfasını site/ içine yaz.
+Bu dosya yalnızca İYTE'yi tarar; öteki üniversiteleri cek_diger.py okur.
 """
 import json
-import shutil
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -24,7 +24,6 @@ from urllib.parse import urlparse
 
 KOK = Path(__file__).resolve().parent
 VERI = KOK / "veri"
-SITE = KOK / "site"
 TR = timezone(timedelta(hours=3))
 PAY = timedelta(hours=3)  # geç görünen gönderiler için küçük güvenlik payı
 # Apify, yeni gönderisi olmasa da taranan her profil için ücret alır (~0,0017 $).
@@ -129,6 +128,26 @@ def donustur(oge, takip, adlar):
     }
 
 
+def site_kur():
+    """Eldeki veriyle bütün üniversitelerin etkinliklerini ayıklar, türleri doldurur ve siteyi yazar."""
+    import ayristir
+    import llm_tur
+    import takvim_olustur
+    from universiteler import dizin
+    etk, havuz = [], {}
+    for u in takvim_olustur.hazir_universiteler():
+        d = dizin(u["slug"])
+        ayristir.main(d)
+        etk += oku(d / "etkinlikler.json", {})["etkinlikler"]
+        havuz.update(oku(d / "gonderiler.json", {})["gonderiler"])
+    # Gemini: yeni etkinliklere tür ve temiz başlık (çalışmazsa takvim yine oluşur).
+    # Gecelik istek hakkı yetmezse önce yaklaşan etkinlikler dolsun diye onlar başa alınır.
+    bugun = datetime.now(TR).strftime("%Y-%m-%d")
+    etk.sort(key=lambda e: (e["tarih"] < bugun, e["tarih"]))
+    print(llm_tur.zenginlestir(etk, havuz)[1], flush=True)
+    takvim_olustur.main()
+
+
 def main():
     from topluluk_adlari import adlar as adlari_yukle
     arg = sys.argv[1:]
@@ -205,28 +224,13 @@ def main():
         yaz(VERI / "son_tarama.json", {"tarih": simdi.strftime("%Y-%m-%d"), "profil": taranan, "kodlar": yeni_kodlar})
         print(f"{len(yeni_kodlar)} yeni gönderi eklendi, {degisen} açıklama güncellendi. Toplam {len(gonderiler)} gönderi.")
 
-    import ayristir
-    import takvim_olustur
-    sys.argv = sys.argv[:1]  # alt betikler kendi argümanlarını okumasın
-    ayristir.main()
-    # Gemini: kuralların bulduğu yeni etkinliklere tür ve temiz başlık (çalışmazsa takvim yine oluşur)
-    import llm_tur
-    etk = json.loads((VERI / "etkinlikler.json").read_text(encoding="utf-8"))["etkinlikler"]
-    havuz_son = oku(VERI / "gonderiler.json", {"gonderiler": {}})["gonderiler"]
-    print(llm_tur.zenginlestir(etk, havuz_son)[1], flush=True)
-    takvim_olustur.main()
-
-    SITE.mkdir(exist_ok=True)
-    shutil.copyfile(KOK / "takvim.html", SITE / "index.html")
-    shutil.copyfile(KOK / "etkinlikler.ics", SITE / "etkinlikler.ics")
-    (SITE / ".nojekyll").write_text("")
+    site_kur()
 
     if "--cekme" not in arg:
         durum["son_tarama"] = simdi.isoformat(timespec="seconds")
         if haftalik:
             durum["son_tam_tarama"] = durum["son_tarama"]
         yaz(VERI / "durum.json", durum)
-    print(f"Site hazır: {SITE / 'index.html'}")
 
 
 if __name__ == "__main__":

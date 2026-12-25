@@ -14,7 +14,6 @@ Tanınan biçimler (Türkçe ve İngilizce):
 """
 import json
 import re
-import sys
 import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -246,9 +245,9 @@ def ayristir(gonderi_kaydi):
     return sonuc
 
 
-def main():
-    girdi = Path(sys.argv[1]) if len(sys.argv) > 1 else KOK / "veri" / "gonderiler.json"
-    cikti = KOK / "veri" / "etkinlikler.json"
+def main(dizin=KOK / "veri"):
+    """dizin: üniversitenin veri klasörü (İYTE: veri/, ötekiler: veri/<kısa ad>/)."""
+    girdi, cikti = dizin / "gonderiler.json", dizin / "etkinlikler.json"
     veri = json.loads(girdi.read_text(encoding="utf-8"))
     etkinlikler = []
     for g in veri["gonderiler"].values():

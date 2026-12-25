@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 # Tarayıcı döneminden kalan ara dosyalar
 veri/kuyruk.txt
+diger_hata.txt

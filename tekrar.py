@@ -13,7 +13,7 @@ import re
 DUZ = str.maketrans("çğıöşüâîû", "cgiosuaiu")
 KELIME = re.compile(r"[^\W_]+")
 # Hemen her duyuruda geçen, iki etkinliği ayırt etmeyen sözcükler (ilk 5 harfleri)
-GENEL = {w[:5] for w in """etkinlik etkinligi topluluk toplulugu iyte iztech izmir yilbasi yeni gece gecesi parti partisi night event
+GENEL = {w[:5] for w in """etkinlik etkinligi topluluk toplulugu kulup kulubu iyte iztech dokuz eylul ekonomi izmir yilbasi yeni gece gecesi parti partisi night event
  bekliyoruz bekleriz hepinizi herkesi herkes sizleri sizlerle davetlisiniz bulusuyoruz birlikte beraber bugun yarin aksam haftaya saat gunu tarih
  pazartesi sali carsamba persembe cuma cumartesi pazar ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik
  basvuru basvurular basvurulari kayit kayitlar son devam ediyor basladi basliyor hazir hazirlik icin olan olarak ile var bizim bizimle

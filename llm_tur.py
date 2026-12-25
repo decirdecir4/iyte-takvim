@@ -21,7 +21,7 @@ TABAN = "https://generativelanguage.googleapis.com/v1beta"
 MODELLER = [m for m in os.environ.get(
     "LLM_MODELLER", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-4-hydrogen").split(",") if m]
 PAKET = 8            # bir istekte en fazla kaç gönderi
-MAKS_ISTEK = 15      # bir gecede en fazla istek (ilk doldurmada ~70 etkinlik ≈ 9 istek)
+MAKS_ISTEK = int(os.environ.get("LLM_MAKS_ISTEK", "15"))  # bir çalıştırmada en fazla istek (ilk doldurmada ~70 etkinlik ≈ 9 istek)
 ARA = 5              # istekler arası saniye
 
 # Tür, renk ve tanım tek yerde: site filtreleri ve takvim renkleri buradan gelir.
@@ -46,7 +46,7 @@ TUR_BILGI = [
 TURLER = [t for t, _, _ in TUR_BILGI]
 TUR_RENK = {t: r for t, r, _ in TUR_BILGI}
 
-SISTEM = """İYTE öğrenci topluluklarının Instagram duyurularındaki etkinliklere tür ve kısa başlık veriyorsun.
+SISTEM = """Üniversite öğrenci topluluklarının Instagram duyurularındaki etkinliklere tür ve kısa başlık veriyorsun.
 Her gönderide etkinliklerin kimliği (id) ve tarihi zaten belirlenmiş; sen yalnızca her id için tür ve başlık seç.
 Tarih, saat ya da yer değiştirme; yeni etkinlik ekleme; verilen her id için tam bir cevap döndür.
 

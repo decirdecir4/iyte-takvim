@@ -1,6 +1,6 @@
 """Instagram'ın resmî API'si (Business Discovery) ile toplulukların son gönderilerini okur. Ücretsizdir.
 
-Şu an DENEME aşamasında: siteyi ve gonderiler.json'u değiştirmez. Her gece Apify'ın bulduklarıyla
+İYTE için DENEME aşamasında: siteyi ve gonderiler.json'u değiştirmez. Her gece Apify'ın bulduklarıyla
 karşılaştırır, sonucu veri/karsilastirma.json'a yazar.
 
     python3 cek_instagram.py        # INSTAGRAM_TOKEN ortam değişkeni gerekir
@@ -9,6 +9,7 @@ Sınırlar (Meta'nın kuralları):
  - Yalnızca İşletme ve İçerik Üreticisi hesapları okunur; kişisel hesaplar "bulunamıyor" döner.
  - Ortak (collab) gönderi yalnızca asıl sahibinin hesabında görünür; bu yüzden ORTAK_SAHIPLER de sorulur.
  - Açıklamalarda @ işareti gelmez. Saatte yaklaşık 200 istek hakkı vardır; her hesap 1 istektir.
+Öteki üniversiteler (cek_diger.py) doğrudan bu modülle okunur.
 Anahtar koda, çıktıya ya da hata mesajına yazılmaz.
 """
 import json
@@ -30,6 +31,9 @@ IG_NO = "17841461039413684"  # @topluluktakvimi (gizli bilgi değildir)
 GONDERI_SAYISI = 12          # hesap başına en yeni kaç gönderi istenir
 PENCERE = timedelta(days=7)  # karşılaştırılan süre
 DUR_KODLARI = {4, 10, 17, 32, 190, 200, 613}  # sınır doldu / izin yok / anahtar geçersiz
+SINIR_KODLARI = {4, 17, 32, 613}              # yalnızca saatlik sınır: beklenince geçer
+DOLULUK = 88                 # saatlik hakkın yüzde kaçı dolunca beklenir
+BEKLEME = 10 * 60            # saniye
 ORTAK_SAHIPLER = ["ieeeiyte.ras", "ieeeiyte.wie", "ieeeiyte.ea", "iztechroboleague",
                   "createchiztech", "gsb_iytegencofis", "gradiakoro"]
 
@@ -78,29 +82,46 @@ def gonderi_cevir(hesap, m):
             "baglanti": m["permalink"]} if kod else None
 
 
-def topla(hesaplar, token, bekle=0.3):
-    """(gönderiler {kod: gönderi}, okunamayan [hesap], sorunlu {hesap: mesaj}, bilgi)"""
+def topla(hesaplar, token, bekle=0.3, bitis=None, uyu=time.sleep):
+    """(gönderiler {kod: gönderi}, okunamayan [hesap], sorunlu {hesap: mesaj}, bilgi)
+
+    bitis (time.time() değeri) verilirse saatlik sınır dolduğunda durmaz: hak yenilenene kadar bekler.
+    Süre yetmezse okunmayanlar bilgi["kalan"] içinde döner."""
     gonderiler, okunamayan, sorunlu, bilgi = {}, [], {}, {"okunan": 0, "en_yuksek_kullanim": 0, "yarida_kaldi": None}
-    for h in hesaplar:
+    sira = list(hesaplar)
+    while sira:
+        h = sira[0]
         alan = f"business_discovery.username({h}){{username,media.limit({GONDERI_SAYISI}){{caption,timestamp,permalink}}}}"
         try:
             veri, kullanim = _iste(IG_NO, {"fields": alan}, token)
         except InstagramHatasi as e:
+            if e.kod in SINIR_KODLARI and bitis and time.time() + BEKLEME < bitis:
+                uyu(BEKLEME)
+                continue
             if e.kod in DUR_KODLARI:
                 bilgi["yarida_kaldi"] = f"{h}: {e}"
+                if bitis:
+                    bilgi["kalan"] = sira
                 break
+            sira.pop(0)
             if e.kod == 110:
                 okunamayan.append(h)
             else:
                 sorunlu[h] = str(e)
             continue
+        sira.pop(0)
         bilgi["okunan"] += 1
         bilgi["en_yuksek_kullanim"] = max(bilgi["en_yuksek_kullanim"], kullanim)
         for m in (veri.get("business_discovery", {}).get("media") or {}).get("data", []):
             g = gonderi_cevir(h, m)
             if g:
                 gonderiler[g["kod"]] = g
-        time.sleep(bekle)
+        if bitis and kullanim >= DOLULUK and sira:  # sınıra çarpmadan önce hakkın bir kısmı yenilensin
+            if time.time() + BEKLEME >= bitis:
+                bilgi.update(yarida_kaldi="süre yetmedi", kalan=sira)
+                break
+            uyu(BEKLEME)
+        uyu(bekle)
     return gonderiler, okunamayan, sorunlu, bilgi
 
 

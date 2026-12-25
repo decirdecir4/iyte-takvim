@@ -1,12 +1,25 @@
-# İYTE Topluluk Etkinlik Takvimi
+# Topluluk Takvimi
 
-İYTE topluluklarının Instagram gönderi açıklamalarını okuyup, içindeki tarih, saat ve yer
+Üniversite topluluklarının Instagram gönderi açıklamalarını okuyup, içindeki tarih, saat ve yer
 bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
 
 - **Yapay zekâ yok:** tarih, saat ve yer kurallarla (düzenli ifadelerle) çıkarılır.
 - **Kimsenin bilgisayarında çalışmaz:** her gece 00.17'de GitHub Actions çalışır, site GitHub Pages'te durur.
 - **Yalnızca yeni gönderilere bakar:** Apify'dan sadece son taramadan sonra atılan gönderiler istenir.
 - **Maliyet ayda ~4,3 $:** Apify taranan her profil için ücret alır (~0,0017 $), yeni gönderi olmasa bile. Bu yüzden son 3 ayda paylaşım yapmamış topluluklara her gece değil, yalnızca pazar geceleri (pazartesi 00.17) bakılır. Günlük listedeki topluluk 3 ay paylaşım yapmazsa haftalığa düşer; haftalıktaki topluluk ancak art arda 3 pazar gecesi yeni gönderisi görülürse günlüğe çıkar (bir hafta boş geçerse sayaç sıfırlanır). Durum `veri/seviye.json` dosyasında tutulur. Aylık 5 $'lık ücretsiz hakkın içinde kalır.
+
+## Üniversiteler
+
+| Adres | İçerik |
+|---|---|
+| `/` | Bütün üniversitelerin etkinlikleri bir arada |
+| `/iyte`, `/deu`, `/ege`, `/ieu` | Tek üniversitenin takvimi, kendi renk temasıyla |
+| `/universiteler` | Üniversite arama sayfası |
+
+- Üniversiteler ve renkleri: `universiteler.py`. Yeni üniversite: listeye bir satır + `veri/<slug>/topluluklar.tsv`.
+- İYTE Apify ile okunur (aşağıda). Ötekiler `cek_diger.py` ile Instagram'ın ücretsiz resmî API'sinden okunur; Apify kullanılmaz.
+- Okunamayan kişisel hesaplar `veri/<slug>/durum.json` içinde `okunamayan` listesindedir; haftada bir yeniden denenir.
+- Yeni üniversitenin sayfası ilk başarılı taramadan sonra kendiliğinden açılır.
 
 ## Nasıl çalışır?
 
@@ -18,7 +31,7 @@ GitHub Actions (her gece 00.17)
                             (her gece günlük liste, pazar geceleri haftalık liste de)
        3. veri/gonderiler.json → daha önce görülmemiş gönderiler eklenir (aynı gönderi iki kez girmez)
        4. ayristir.py     → açıklamadan tarih/saat/yer; etkinlik olmayanlar kenarda kalır
-       5. takvim_olustur.py → site/index.html + site/etkinlikler.ics
+       5. takvim_olustur.py → site/ (ana sayfa + üniversite sayfaları)
   └─ veri/ ve site/ depoya kaydedilir, site GitHub Pages'e yayımlanır
 ```
 
@@ -58,7 +71,6 @@ python3 test_ayristir.py                  # ayrıştırıcı testleri
 - `topluluklar.txt`: izlenecek Instagram hesapları, satır başına bir tane.
 - `veri/topluluklar_sks.tsv`: SKS listesi; sitede görünen resmî adlar buradan gelir.
 - `topluluk_adlari.py`: kısaltmalar (ADT, TÜDAT, Caracals…). Arama bunlarla da çalışır.
-- `takvim_olustur.py` → `KATEGORILER`: hangi topluluk hangi renk/kategoride.
 
 ## Neyi tanır?
 
@@ -81,9 +93,12 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 | `guncelle.py` | Tüm akış (çek → ayıkla → site) |
 | `cek_apify.py` | Apify'dan artımlı çekme |
 | `cek_instagram.py` | Resmî API denemesi ve karşılaştırma |
+| `universiteler.py` | Üniversite listesi, renk temaları, topluluk adları |
+| `cek_diger.py` | İYTE dışındaki üniversiteleri resmî API'den okur |
 | `ayristir.py` | Kural tabanlı tarih/saat/yer çıkarımı |
 | `takvim_olustur.py` | Siteyi ve .ics dosyasını üretir |
-| `sablon.html` | Sitenin tasarımı |
+| `sablon.html` | Takvim sayfalarının tasarımı |
+| `sablon_universiteler.html` | Üniversite arama sayfası |
 | `.github/workflows/gunluk.yml` | Her gece 00.17 otomasyonu |
 | `veri/gonderiler.json` | Biriken tüm gönderiler |
 | `veri/durum.json` | Son tarama ve son haftalık tam tarama zamanı |

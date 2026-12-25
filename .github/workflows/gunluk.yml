@@ -1,5 +1,6 @@
-# Her gece 00.17'de (Türkiye saati) çalışır: yeni Instagram gönderilerini Apify'dan çeker,
-# kuralla ayrıştırır, siteyi GitHub Pages'e yayımlar. Son 3 ayda paylaşım yapmamış
+# Her gece 00.17'de (Türkiye saati) çalışır. Önce İYTE: yeni Instagram gönderilerini Apify'dan çeker,
+# kuralla ayrıştırır, siteyi GitHub Pages'e yayımlar. Sonra öteki üniversiteler (en alttaki "diger" işi):
+# Instagram'ın ücretsiz resmî API'siyle okunur, site ikinci kez yayımlanır; orada sorun olursa İYTE etkilenmez. Son 3 ayda paylaşım yapmamış
 # topluluklara her gece değil, yalnızca pazar geceleri bakılır (maliyeti düşük tutmak için).
 # Tarih/saat/yer kurallarla bulunur; yalnızca etkinlik türü ve temiz başlık için Google Gemini'nin
 # ücretsiz sürümü kullanılır (çalışmazsa atlanır). Kimsenin bilgisayarında çalışmaz.
@@ -21,11 +22,13 @@ permissions:
   id-token: write
 
 concurrency:
-  group: guncelle
+  group: guncelle-${{ github.ref_name }}
   cancel-in-progress: false
 
+# main dışındaki bir dalda çalıştırılırsa yalnızca "diger" işi koşar: tarar, veriyi o dala kaydeder, siteyi yayımlamaz.
 jobs:
   guncelle:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -75,3 +78,69 @@ jobs:
     steps:
       - id: dagit
         uses: actions/deploy-pages@v4
+
+  # Meta saatte ~200 isteğe izin verdiği için bu iş aralarda bekler, 2-4 saat sürebilir (açık depoda ücretsiz).
+  diger:
+    needs: yayinla
+    if: ${{ !cancelled() && (needs.yayinla.result == 'success' || github.ref != 'refs/heads/main') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    outputs:
+      hata: ${{ steps.tara.outputs.hata }}
+    env:
+      TZ: Europe/Istanbul
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # birinci işin kaydettiği son hâl
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Öteki üniversiteleri oku ve siteyi oluştur
+        id: tara
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_MAKS_ISTEK: "60"
+        run: |
+          python -u cek_diger.py
+          if [ -f diger_hata.txt ]; then cat diger_hata.txt; echo "hata=evet" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Güncellenen veriyi depoya kaydet
+        run: |
+          git config user.name "iyte-takvim-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri
+          if [ "$GITHUB_REF" = refs/heads/main ]; then git add site; fi
+          git diff --cached --quiet || git commit -m "Öteki üniversiteler: $(date '+%Y-%m-%d %H:%M')"
+          git stash -u -q || true
+          git pull --rebase
+          git push
+          git stash pop -q || true
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: site
+          name: github-pages-diger
+
+  yayinla_diger:
+    needs: diger
+    if: ${{ !cancelled() && needs.diger.result == 'success' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    steps:
+      - id: dagit
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-diger
+
+      - name: Okunamayan üniversite varsa haber ver
+        if: needs.diger.outputs.hata == 'evet'
+        run: |
+          echo "En az bir üniversite okunamadı; ayrıntı 'diger' işinin çıktısında."
+          exit 1

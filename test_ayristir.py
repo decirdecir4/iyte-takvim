@@ -1,4 +1,4 @@
-import sys, json
+import re, sys, json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent))
 from ayristir import ayristir
@@ -139,6 +139,48 @@ k = ci.karsilastir({x["kod"]: x for x in api_}, {x["kod"]: x for x in hav_}, {"k
 iyi = k == {"ikisinde_de": 1, "aciklamasi_farkli": [], "apify_kacirmis": ["a 3"], "apify_taramasindan_sonra": 1,
             "api_goremedi": {"hesap_okunamiyor": ["kisisel 4"], "ortak_gonderi": ["a 5"], "aciklanamayan": ["a 6"]}}; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "resmî API karşılaştırması:", k)
+
+# Öteki üniversiteler: saatlik sınırda bekleyip kaldığı yerden sürer, süre biterse kalanı bildirir
+import time
+cagri, uyku = [], []
+def sahte_iste(yol, sorgu, token):
+    h = sorgu["fields"].split("(")[1].split(")")[0]; cagri.append(h)
+    if h == "b" and cagri.count("b") == 1: raise ci.InstagramHatasi(4, "sınır")
+    if h == "c": raise ci.InstagramHatasi(110, "yok")
+    return {"business_discovery": {"media": {"data": [{"permalink": f"https://www.instagram.com/p/K{h}/", "timestamp": "2026-12-24T10:00:00+0000", "caption": "26 Aralık 18.00 film gecesi"}]}}}, 95 if h == "a" else 10
+ci._iste, gercek_iste = sahte_iste, ci._iste
+g_, okn, srn, blg = ci.topla(["a", "b", "c", "d"], "x", bitis=time.time() + 9999, uyu=uyku.append)
+iyi = cagri == ["a", "b", "b", "c", "d"] and sorted(g_) == ["Ka", "Kb", "Kd"] and okn == ["c"] and not blg.get("kalan") and uyku.count(ci.BEKLEME) == 2; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "sınırda bekler, kaldığı yerden sürer:", cagri)
+cagri.clear(); *_, blg = ci.topla(["a", "b"], "x", bitis=time.time() + 60, uyu=uyku.append)
+iyi = blg["kalan"] == ["b"] and blg["okunan"] == 1; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "süre yetmezse kalanı bildirir:", blg)
+ci._iste = gercek_iste
+
+# Bir üniversitenin taranması ve kaydı: sessiz ve okunamayanlar haftalık, eski gönderi alınmaz
+import cek_diger as cd
+gecici = Path(tempfile.mkdtemp())
+cd.dizin, cd.takip = (lambda s: gecici), (lambda s: ["a", "b", "c", "d"])
+cd.adlar, cd.bilinen_son_gonderi = (lambda s: {h: {"ad": h.upper(), "kisa": []} for h in "abcd"}), (lambda s: {"a": "2026-12-20", "b": "2026-12-20", "c": "2025-01-01"})
+sorulan_ = []
+def sahte_topla(hs):
+    sorulan_.append(list(hs))
+    return ({"K1": gg("K1", "a", "2026-12-24T10:00"), "K2": gg("K2", "a", "2026-10-01T10:00")}, ["b"], {}, {"okunan": 3, "yarida_kaldi": None})
+cd.isle("x", z("2026-12-25T02:00"), sahte_topla); cd.isle("x", z("2026-12-26T02:00"), sahte_topla); cd.isle("x", z("2026-12-28T02:00"), sahte_topla)
+kayit = json.loads((gecici / "gonderiler.json").read_text(encoding="utf-8"))
+iyi = sorulan_ == [["a", "b", "c", "d"], ["a"], ["a", "b", "c", "d"]] and list(kayit["gonderiler"]) == ["K1"] and kayit["gonderiler"]["K1"]["hesap_adi"] == "A"; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "günlük/haftalık ayrımı:", sorulan_)
+
+# Ana sayfa: üniversiteler birleşir, topluluk adında üniversite yazar
+import takvim_olustur as to, universiteler as un
+y_ = lambda slug, kod: {"site": {"slug": slug, "kisa": un.BY_SLUG[slug]["kisa"]}, "olusturulma": "2026-12-25", "bugun": "2026-12-25", "hesaplar": {kod: {"ad": "IEEE", "kisa": []}},
+                        "etkinlikler": [{**ek(kod, "Film", hesap=kod), "hesap_adi": "IEEE"}], "tarama": {"tarih": "2026-12-25", "profil": 2, "yeni_gonderi": 1, "kenara": []}}
+b_ = to.hepsini_birlestir([y_("iyte", "A"), y_("deu", "B")])
+iyi = [e["hesap_adi"] for e in b_["etkinlikler"]] == ["IEEE · İYTE", "IEEE · DEÜ"] and b_["tarama"]["profil"] == 4 and [e["uniler"] for e in b_["etkinlikler"]] == [["iyte"], ["deu"]] and len(b_["hesaplar"]) == 2; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "ana sayfa birleşimi")
+hs_ = [h for u in un.UNIVERSITELER for h in un.takip(u["slug"])]
+iyi = len(hs_) == len(set(hs_)) and all(re.fullmatch(r"[a-z0-9._]+", h) for h in hs_) and all(h in un.adlar(u["slug"]) for u in un.UNIVERSITELER[1:] for h in un.takip(u["slug"])); ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "topluluk listeleri tutarlı:", len(hs_), "hesap")
 
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Üniversiteler · Topluluk Takvimi</title>
+<meta name="description" content="Üniversiteni bul, topluluklarının etkinlik takvimini aç.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap">
+<style>/*__STIL__*/
+.uni-kap{max-width:760px;margin:0 auto;padding-top:clamp(12px,5vh,56px)}
+.uni-kap h1{margin:0 0 18px;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.uni-kap .ara{flex:none}
+.uni-kap .ara input{height:52px;font-size:17px;padding-left:46px;border-radius:11px}
+.uni-kap .ara>i{left:18px;top:18px;width:14px;height:14px}
+.uniler{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
+.uniler a{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:15px 18px;background:var(--panel);border:1.5px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
+.uniler a:hover,.uniler a.secili{border-color:var(--u);background:color-mix(in srgb,var(--u) 7%,var(--panel))}
+.uniler .logo{--c:var(--u);width:84px;height:58px;padding:3px;border-radius:9px}
+.uniler .logo.yazi{font-size:19px}
+.uniler b{display:block;font-size:17px;font-weight:600;line-height:1.25}
+.uniler small{color:var(--muted);font-size:13.5px}
+.uniler .yak{text-align:right;font-size:13.5px;color:var(--muted);line-height:1.25}
+.uniler .yak b{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+@media (max-width:640px){.uniler a{grid-template-columns:62px minmax(0,1fr) auto;gap:2px 12px;padding:12px}.uniler .logo{width:62px;height:50px}.uniler b{font-size:15.5px}}
+</style>
+</head>
+<body>
+<!--__EBRU__-->
+<div class="kap">
+<nav class="ust-cubuk" aria-label="Site"><a class="marka" href="/">Topluluk Takvimi</a><span class="sag"><a class="ilet" href="https://www.instagram.com/iytedocumentray/" target="_blank" rel="noopener" aria-label="İletişim: Instagram @iytedocumentray">İletişim<span>: @iytedocumentray</span></a><a class="uni-git" href="/universiteler/" aria-current="page">Üniversiteler</a></span></nav>
+<main class="uni-kap">
+  <h1>Üniversiteni seç</h1>
+  <div class="ara"><i></i><input id="ara" type="search" placeholder="Üniversite veya şehir ara…" autocomplete="off" aria-label="Üniversite ara" aria-controls="liste"></div>
+  <ul class="uniler" id="liste" aria-live="polite"></ul>
+</main>
+<footer class="iletisim">İletişim: <a href="https://www.instagram.com/iytedocumentray/" target="_blank" rel="noopener">@iytedocumentray</a></footer>
+</div>
+<script>
+{
+const LISTE = /*__LISTE__*/[];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => (s || "").replace(/I/g,"ı").replace(/İ/g,"i").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
+LISTE.forEach(u => { u._ara = norm([u.kisa, u.ad, u.sehir, u.slug, u.ara].join(" ")); });
+LISTE.sort((a, b) => a.ad.localeCompare(b.ad, "tr"));
+let secim = 0;
+function ciz() {
+  const ham = $("#ara").value.trim(), kelimeler = norm(ham).split(/\s+/).filter(Boolean);
+  const sonuc = LISTE.filter(u => kelimeler.every(k => u._ara.includes(k)));
+  secim = 0;
+  $("#liste").innerHTML = sonuc.map((u, i) => `<li><a href="/${esc(u.slug)}/" class="${ham && !i ? "secili" : ""}" style="--u:${esc(u.ornek)}">${u.logo ? `<span class="logo"><img src="${esc(u.logo)}" alt=""></span>` : `<span class="logo yazi">${esc(u.kisa)}</span>`}<span><b>${esc(u.ad)}</b><small>${esc(u.kisa)} · ${esc(u.sehir)} · ${u.topluluk} topluluk</small></span><span class="yak"><b>${u.yaklasan}</b>yaklaşan</span></a></li>`).join("") ||
+    `<li class="bos">“${esc(ham)}” henüz sistemde yok.</li>`;
+}
+$("#ara").oninput = ciz;
+$("#ara").onkeydown = ev => {
+  const as = [...document.querySelectorAll("#liste a")]; if (!as.length) return;
+  if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault();
+    secim = (secim + (ev.key === "ArrowDown" ? 1 : -1) + as.length) % as.length;
+    as.forEach((a, i) => a.classList.toggle("secili", i === secim)); as[secim].scrollIntoView({ block: "nearest" }); }
+  else if (ev.key === "Enter" && $("#ara").value.trim()) as[secim].click();
+};
+ciz();
+if (matchMedia("(hover:hover)").matches) $("#ara").focus();
+}
+</script>
+<!--__SAYAC__-->
+</body>
+</html>
