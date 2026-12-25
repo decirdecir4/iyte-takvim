@@ -52,7 +52,7 @@ KISA_INGILIZCE = {"jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep",
 GECMIS = re.compile(r"ger[çc]ekle[şs]tirdik|tamamlad[ıi]k|a[ğg][ıi]rlad[ıi]k|d[üu]zenledik|kat[ıi]ld[ıi]k|izledik|"
                     r"ya[şs]ad[ıi]k|imza att[ıi]k|nas[ıi]l ge[çc]ti|kareler|geride kald[ıi]|geriye kalanlar|"
                     r"te[şs]ekk[üu]r ederiz|te[şs]ekk[üu]rler|kutlu olsun", re.I)
-SON_TARIH = re.compile(r"kadar|son\s+ba[sş]vuru|son\s+kay[ıi]t|deadline|son\s+g[üu]n", re.I)
+SON_TARIH = re.compile(r"kadar|son\s+ba[sş]vuru|son\s+kay[ıi]t|deadline|son\s+g[üu]n(?!ler)", re.I)
 # "akşama kadar orada olacağız" gibi gün içi süre ifadeleri son tarih değildir
 GUN_ICI_KADAR = re.compile(r"(?:ak[sş]am|sabah|gece|[öo][gğ]len|ak[sş]amüstü)\w*\s+kadar|saat\s*\d{1,2}[:.]?\d{0,2}\s*'?\w*\s+kadar", re.I)
 
@@ -60,12 +60,26 @@ AY_DESEN = "|".join(sorted(AYLAR, key=len, reverse=True))
 GUN_DESEN = "|".join(sorted(GUNLER, key=len, reverse=True))
 EK = r"(?:['’]?\w{0,4})"  # Aralık'ta, aralıkta, 25'inde
 
-R_GUN_AY = re.compile(rf"\b(\d{{1,2}}){EK}\s*(?:-|–|ve|&)?\s*(?:(\d{{1,2}}){EK}\s+)?({AY_DESEN}){EK}\b(?:\s+(\d{{4}}))?", re.I)
+# Baştaki sayı "Summit’26, 16 Aralık"taki yıl ya da "20.00 – 26 Aralık"taki dakika olamaz
+R_GUN_AY = re.compile(rf"(?<!\w['’])(?<!\d[.:])\b(\d{{1,2}}){EK}\s*(?:(?:-|–|—|,|/|ve|and|&)\s*(\d{{1,2}}){EK}\s*)?({AY_DESEN}){EK}\b(?:\s+(\d{{4}}))?", re.I)
 R_AY_GUN = re.compile(rf"\b({AY_DESEN})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?\b(?![.:]\d)(?:,?\s+(\d{{4}}))?", re.I)
 R_SAYISAL = re.compile(r"(?<![\d:.])(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?(?![\d:])")
 R_SAAT = re.compile(r"(?:saat\s*|⏰|🕐|🕑|🕒|🕓|🕔|🕕|🕖|🕗|🕘|🕙|🕚|🕛|time:?\s*)?(?<![\d./])([01]?\d|2[0-3])[:.]([0-5]\d)(?![\d./])(?:\s*[-–]\s*([01]?\d|2[0-3])[:.]([0-5]\d))?", re.I)
+R_SAAT_BASI = re.compile(r"\bsaat\s*:?\s*([01]?\d|2[0-3])\s*['’]\s*[dt][ea]\b", re.I)  # "saat 14'te"
+R_SAAT_IPUCU = re.compile(r"saat|time|[⏰🕐-🕧]", re.I)
+# "25 Aralık Cuma, 20.00 – 26 Aralık Cumartesi, 08.00": gece yarısını geçen tek etkinlik
+R_GECE_ASAN = re.compile(rf"(?:{GUN_DESEN}|[\s,|'’]|g[üu]n[üu]|saat|\d{{4}})*\d{{1,2}}[.:]\d{{2}}\s*[-–—]\s*$", re.I)
 R_GORELI = re.compile(rf"\b(bug[üu]n|bu\s+ak[sş]am|yar[ıi]n|today|tonight|tomorrow|(?:bu|[öo]n[üu]m[üu]zdeki|this|next)?\s*({GUN_DESEN})(?:\s+g[üu]n[üu])?)\b", re.I)
-R_YER = re.compile(r"(?:📍|🏛️?|🏫|yer\s*:|konum\s*:|mekan\s*:|location\s*:|venue\s*:|where\s*:)\s*(.+)", re.I)
+R_YER = re.compile(r"(?:📍|🏛️?|🏫|yer\s*:|konum\s*:|mek[aâ]n\s*:|location\s*:|venue\s*:|where\s*:)\s*(.+)", re.I)
+R_YER_ETIKET = re.compile(r"^(?:yer|konum|mek[aâ]n|location|venue|where)\s*:\s*", re.I)
+# Yer satırında yer yerine tarih/saat ya da cümle yazılmışsa o satır yer değildir
+R_YER_DEGIL = re.compile(rf"^\W*\d{{1,2}}(?:\s*[-–/&]\s*\d{{1,2}})?\s+(?:{AY_DESEN})(?:\W|\d|{GUN_DESEN}|{AY_DESEN}|saat)*$|^\W*(?:saat\W*)?\d{{1,2}}[.:/]\d{{2}}|tarihi?\s*:|^etkinli[ğg]imiz", re.I)
+R_CEVRIMICI = re.compile(r"[çc]evrim\s?i[çc]i|\bonline\b|💻\s*(?:zoom|teams|google meet)", re.I)
+# Cümle içindeki yer: "Temet Nosce Kafe'de", "Kimya Mühendisliği Konferans Salonunda", "C-604'te"
+_BUYUK = r"(?:[A-ZÇĞİÖŞÜ][\w.&-]*|\d+\.)"
+_YER_ADI = r"(?:Kafe|Cafe|Café|Coffee|Pub|Salonu|Amfisi|Fakültesi|Merkezi|Müzesi|Kütüphanesi?|Laboratuvarı|Tiyatrosu|Sahnesi|Kampüsü|Stadı|Stadyumu)"
+R_YER_CUMLE = re.compile(rf"((?:{_BUYUK}(?:[ -]|\s*,\s*)){{1,8}}{_YER_ADI}(?:\s+{_BUYUK}){{0,2}})\s*['’]?n?[dt][ea]\b")
+R_YER_ODA = re.compile(r"\b([A-Z]{1,2}[-.]?\d{3})\s*['’](?:n?[dt][ea])\b")
 
 
 def kucuk(s):
@@ -106,7 +120,7 @@ def gecerli(yil, ay, gun):
 def tarihleri_bul(metin, gonderi):
     """(tarih, metindeki konum) listesi döndürür."""
     km = kucuk(metin)
-    bulunan = []
+    bulunan, onceki_son = [], 0
 
     for m in R_GUN_AY.finditer(km):
         # "10 marka", "1 maymun" gibi: İngilizce kısaltma + harf eki ise ay değildir
@@ -114,6 +128,10 @@ def tarihleri_bul(metin, gonderi):
             continue
         ay = AYLAR[m.group(3)]
         gunler = [int(m.group(1))] + ([int(m.group(2))] if m.group(2) else [])
+        if bulunan and R_GECE_ASAN.fullmatch(km[onceki_son:m.start()]) and len(gunler) == 1 \
+                and yil_tahmin(ay, gunler[0], gonderi) == bulunan[-1][0] + timedelta(days=1):
+            continue
+        onceki_son = m.end()
         for g in gunler:
             d = gecerli(int(m.group(4)), ay, g) if m.group(4) else yil_tahmin(ay, g, gonderi)
             if d:
@@ -169,24 +187,40 @@ def tarihleri_bul(metin, gonderi):
 
 
 def saat_bul(metin, konum=None):
+    """Tarihle aynı satırdaki saat önce gelir; yoksa ⏰/"saat" ipuçlu ya da aralık olan en yakın saat."""
+    bas = metin.rfind("\n", 0, konum) + 1 if konum is not None else -1
+    son = metin.find("\n", konum) if konum is not None else -1
+    son = len(metin) if son == -1 else son
     adaylar = []
-    for m in R_SAAT.finditer(metin):
-        baslangic = f"{int(m.group(1)):02d}:{m.group(2)}"
-        bitis = f"{int(m.group(3)):02d}:{m.group(4)}" if m.group(3) else None
-        guclu = bool(re.match(r"saat|⏰|🕐|time", m.group(0), re.I)) or bitis is not None
-        adaylar.append((not guclu, abs(m.start() - konum) if konum is not None else 0, baslangic, bitis))
+    for m in [*R_SAAT.finditer(metin), *R_SAAT_BASI.finditer(metin)]:
+        tam = m.re is R_SAAT_BASI
+        baslangic = f"{int(m.group(1)):02d}:{'00' if tam else m.group(2)}"
+        bitis = f"{int(m.group(3)):02d}:{m.group(4)}" if not tam and m.group(3) else None
+        ipucu = bool(R_SAAT_IPUCU.search(metin[max(0, m.start() - 3):m.start(1)]))
+        ayni_satir = konum is not None and bas <= m.start() < son
+        uzaklik = abs(m.start() - konum) if konum is not None else 0
+        adaylar.append((not ayni_satir, not (ipucu or bitis), not ipucu, uzaklik, baslangic, bitis))
     if not adaylar:
         return None, None
-    adaylar.sort()
-    return adaylar[0][2], adaylar[0][3]
+    en = min(adaylar, key=lambda x: x[:4])
+    return en[4], en[5]
 
 
 def yer_bul(metin):
-    m = R_YER.search(metin)
+    for m in R_YER.finditer(metin):
+        yer = re.sub(r"#\w+|\*", "", m.group(1))
+        yer = " | ".join(p for p in yer.split(" | ") if not R_YER_DEGIL.search(p)).strip(" -–:|")
+        yer = R_YER_ETIKET.sub("", yer).strip()
+        if yer and not R_YER_DEGIL.search(yer):
+            return "Online" if re.match(R_CEVRIMICI, yer) and len(yer) < 12 else yer[:80]
+    m = R_YER_CUMLE.search(metin) or R_YER_ODA.search(metin)
     if m:
-        yer = re.sub(r"#\w+", "", m.group(1)).strip(" -–:|")
-        yer = re.sub(r"^(?:yer|konum|mekan|location|venue|where)\s*:\s*", "", yer, flags=re.I)
-        return yer[:80] or None
+        return re.sub(r"^(?:\w+[iıuü]m[iıuü]z\w*\s+)+", "", m.group(1)).strip()[:80]
+    # "online başvuru/kayıt" yer bildirmez: satır çevrim içi oluşu söylüyorsa kabul et
+    for satir in metin.splitlines():
+        if R_CEVRIMICI.search(satir) and (satir.lstrip().startswith(("💻", "🌐", "📍")) or
+                                          re.search(r"(?:[çc]evrim\s?i[çc]i|online)\s+(?:olarak|ve\s+[üu]cretsiz|d[üu]zenlen|ger[çc]ekle[şs])", satir, re.I)):
+            return "Online"
     return None
 
 

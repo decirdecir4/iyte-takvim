@@ -8,7 +8,7 @@ cases = [
  ("Kış Konseri 🎶\n📅 25 Aralık Perşembe\n⏰ 19.30\n📍 Kültür Merkezi\nHerkesi bekliyoruz!", ("2026-12-25","19:30","Kültür Merkezi")),
  ("Python Workshop\nTarih: 05.01.2027\nSaat: 14:00-17:00\nYer: Bilgisayar Müh. B1", ("2027-01-05","14:00","Bilgisayar Müh. B1")),
  ("Join us on January 10th at 18:00 for our Hackathon kickoff!\nLocation: IZTECH Library", ("2027-01-10","18:00","IZTECH Library")),
- ("Film gösterimimiz yarın saat 20.00'de Sinema Salonunda!", ("2026-12-16","20:00",None)),
+ ("Film gösterimimiz yarın saat 20.00'de Sinema Salonunda!", ("2026-12-16","20:00","Sinema Salonu")),
  ("Bu Cuma satranç turnuvası var ♟️ saat 15:00", ("2026-12-18","15:00",None)),
  ("Yeni dönem kayıtlarımız başladı! Son başvuru 2 Ocak'ta.", ("2027-01-02",None,None)),
  ("Dün harika bir etkinlik oldu, katılan herkese teşekkürler! 📸", None),
@@ -181,6 +181,25 @@ print("✓" if iyi else "✗", "ana sayfa birleşimi")
 hs_ = [h for u in un.UNIVERSITELER for h in un.takip(u["slug"])]
 iyi = len(hs_) == len(set(hs_)) and all(re.fullmatch(r"[a-z0-9._]+", h) for h in hs_) and all(h in un.adlar(u["slug"]) for u in un.UNIVERSITELER[1:] for h in un.takip(u["slug"])); ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "topluluk listeleri tutarlı:", len(hs_), "hesap")
+
+# Öteki üniversitelerin gerçek gönderilerinden çıkan durumlar
+import ayristir as ay
+def oku(metin, gun="2026-12-20T12:00"):
+    g_ = {"kod": "T", "hesap": "t", "zaman": datetime.fromisoformat(gun + ":00+03:00").timestamp(), "aciklama": metin}
+    return [(e["tarih"][5:], e["saat"], e["yer"], e["tur"]) for e in ay.ayristir(g_)]
+for ad_, metin_, bek_ in [
+    ("addaki sayı gün değil", "ChemTalks'27 18 Aralık'ta Kimya Mühendisliği Konferans Salonunda!!!", [("12-18", None, "Kimya Mühendisliği Konferans Salonu", "etkinlik")]),
+    ("iki günlük etkinlik", "24-25 Aralık\n💻 Online\nWebinar", [("12-24", None, "Online", "etkinlik"), ("12-25", None, "Online", "etkinlik")]),
+    ("saat 14'te + cümle içi yer", "26 Aralık FRP etkinliği\nEtkinliğimiz Temet Nosce Kafe'de gerçekleşecek olup saat 14'te başlayacaktır.", [("12-26", "14:00", "Temet Nosce Kafe", "etkinlik")]),
+    ("aynı satırın saati", "Teknik gezi\n📅 29 Aralık Salı | 14.00 – 16.00\n⏳ Son Başvuru: 24 Aralık Perşembe | 21.00", [("12-24", "21:00", None, "son-tarih"), ("12-29", "14:00", None, "etkinlik")]),
+    ("gece yarısını geçen etkinlik", "Oyun gecesi\n📅 25 Aralık Cuma, 20.00 – 26 Aralık Cumartesi, 08.00\n📍 BAMBU", [("12-25", "20:00", "BAMBU", "etkinlik")]),
+    ("yılın son günleri son tarih değil", "25 Aralık Cuma saat 20:00’de yemek, yılın son günlerine yakışır\n📍 Mekan: Varuna", [("12-25", "20:00", "Varuna", "etkinlik")]),
+    ("yer satırında tarih", "Workshop\n📍 27 Aralık Pazar\nsaat 15.00", [("12-27", "15:00", None, "etkinlik")]),
+    ("tek satırda hepsi", "Süsleme\n📍 D315 | 🗓️ 27 Aralık | 🕔 17:00", [("12-27", "17:00", "D315", "etkinlik")]),
+    ("derslik", "24 Aralık 2026 Perşembe günü saat 13:05’te C-604’te gerçekleşecek oturum", [("12-24", "13:05", "C-604", "etkinlik")]),
+]:
+    cik_ = oku(metin_); iyi = cik_ == bek_; ok += iyi; toplam += 1
+    print("✓" if iyi else "✗", ad_, "" if iyi else cik_)
 
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)

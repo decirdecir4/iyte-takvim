@@ -87,6 +87,7 @@ def yuk_hazirla(u, turler, sozluk):
     # Her etkinliğin ilk görüldüğü gün: "Son eklenenler" sekmesi buna bakar
     bugun = (veri.get("olusturulma") or "")[:10]
     ilk = oku("ilk_gorulme.json", {})
+    ilk_tarama = not ilk  # üniversitenin ilk taramasında birikmiş bir aylık etkinlik "yeni eklendi" sayılmasın
     ad = adlar(u["slug"])
     for e in etkinlikler:
         t = turler.get(e["id"]) or {}
@@ -100,7 +101,7 @@ def yuk_hazirla(u, turler, sozluk):
             e["hesap_adi"] = ad[e["hesap"]]["ad"]
             e["kisa"] = ad[e["hesap"]]["kisa"]
         anahtar = f'{e["hesap"]}|{e["tarih"]}|{e["saat"] or ""}'
-        e["eklenme"] = ilk.get(e["id"]) or ilk.get(anahtar) or bugun
+        e["eklenme"] = ilk.get(e["id"]) or ilk.get(anahtar) or (e["gonderi_tarihi"] if ilk_tarama else bugun)
         ilk.setdefault(e["id"], e["eklenme"])
         ilk.setdefault(anahtar, e["eklenme"])
     # id'ler birleşmeden önce toplanır: hatırlatma gönderileri "etkinlik değil" diye kenara konmuş sayılmasın

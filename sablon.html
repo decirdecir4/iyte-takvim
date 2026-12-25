@@ -140,7 +140,8 @@ header{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-start;justify-
 .gun .ust{display:flex;align-items:center;justify-content:space-between;margin-bottom:2px}
 .gun .no{font-size:19px;font-weight:700;line-height:1.2;padding-left:2px}
 .gun .say{font-size:11px;color:var(--muted)}
-.gun .say.daha{color:var(--red);font-weight:600}
+.gun .say.daha{color:var(--red);font-weight:600}.gun .say i{font-style:normal}
+@media (max-width:900px){.gun .say i{display:none}.gun.bugun .say{display:none}}
 /* bulunduğumuz hafta: renkli ve daha geniş satır */
 .gun.buhafta{background:var(--hafta);border-color:color-mix(in srgb,var(--red) 35%,var(--line));min-height:212px;position:relative}
 .gun.hafta-bas::before,.gun.hafta-son::after{content:"";position:absolute;top:50%;width:5px;height:44px;margin-top:-22px;border-radius:3px;background:linear-gradient(180deg,var(--red2),var(--red))}
@@ -404,7 +405,7 @@ function ayCiz(liste) {
       html += `<div class="hafta-etiket${buHafta ? "" : " soluk"}">${ad}</div>`;
     }
     const ayAdi = d.getDate() === 1 || i === 0 ? ` <small class="ayk">${AYLAR[d.getMonth()].slice(0, 3)}</small>` : "";
-    const sag = buMu ? "BUGÜN" : ol.length > sinir ? `+${ol.length - sinir} daha` : ol.length || "";
+    const sag = buMu ? "BUGÜN" : ol.length > sinir ? `+${ol.length - sinir}<i> daha</i>` : ol.length || "";
     html += `<div class="gun${k < bugun ? " gecti" : ""}${buHafta ? " buhafta" : ""}${buHafta && sira === 0 ? " hafta-bas" : ""}${buHafta && sira === 6 ? " hafta-son" : ""}${buMu ? " bugun" : ""}" data-gun="${k}">
       <div class="ust"><span class="gun-no"><span class="no">${d.getDate()}</span>${ayAdi}</span><span class="say${!buMu && ol.length > sinir ? " daha" : ""}">${sag}</span></div>
       ${ol.slice(0, sinir).map(e => olayHTML(e, simdi)).join("")}</div>`;
