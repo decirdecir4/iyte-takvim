@@ -126,5 +126,19 @@ c = birlestir(durumlar[0][2])[0]
 iyi = c["id"].startswith("A") and c["saat"] == "15:00" and c["eklenme"] == "2026-12-20" and len(c["gonderiler"]) == 3; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "toplanan kayıt saatli gönderiyi esas alır, yeni sayılmaz")
 
+# Resmî Instagram API'si: kayıt çevirme ve Apify ile karşılaştırma
+import cek_instagram as ci
+g = ci.gonderi_cevir("iytex", {"permalink": "https://www.instagram.com/reel/AbC_-1/", "timestamp": "2026-12-24T16:30:36+0000", "caption": "Film"})
+iyi = g and (g["kod"], g["zaman"]) == ("AbC_-1", 1798129836) and ci.gonderi_cevir("x", {"permalink": "https://www.instagram.com/p/A/"}) is None; ok += bool(iyi); toplam += 1
+print("✓" if iyi else "✗", "resmî API dönüşümü:", g and (g["kod"], g["zaman"]))
+simdi_ = z("2026-12-25T12:00"); t_ = lambda s: z(s).timestamp()
+gg = lambda k, h, s, a="x", sahip=None: {"kod": k, "hesap": h, "zaman": t_(s), "aciklama": a, "baglanti": f"https://www.instagram.com/{sahip or h}/p/{k}/"}
+api_ = [gg("1", "a", "2026-12-24T10:00", "Gel ali ile"), gg("2", "a", "2026-12-25T10:00"), gg("3", "a", "2026-12-23T10:00"), gg("9", "a", "2026-12-01T10:00")]
+hav_ = [gg("1", "a", "2026-12-24T10:00", "Gel @ali ile"), gg("4", "kisisel", "2026-12-24T10:00"), gg("5", "a", "2026-12-24T10:00", sahip="yabanci"), gg("6", "a", "2026-12-24T10:00")]
+k = ci.karsilastir({x["kod"]: x for x in api_}, {x["kod"]: x for x in hav_}, {"kisisel"}, {"a", "kisisel"}, t_("2026-12-25T04:00"), simdi_)
+iyi = k == {"ikisinde_de": 1, "aciklamasi_farkli": [], "apify_kacirmis": ["a 3"], "apify_taramasindan_sonra": 1,
+            "api_goremedi": {"hesap_okunamiyor": ["kisisel 4"], "ortak_gonderi": ["a 5"], "aciklanamayan": ["a 6"]}}; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "resmî API karşılaştırması:", k)
+
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)

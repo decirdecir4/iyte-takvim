@@ -46,6 +46,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python guncelle.py ${{ inputs.apifysiz && '--cekme' || '' }}
 
+      # Deneme: Instagram'ın resmî API'si aynı gönderileri buluyor mu? Hata verse de siteyi etkilemez.
+      - name: Resmî Instagram API'siyle karşılaştır
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: python cek_instagram.py
+
       - name: Güncellenen veriyi depoya kaydet
         run: |
           git config user.name "iyte-takvim-bot"

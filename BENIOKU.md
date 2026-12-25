@@ -80,6 +80,7 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 |---|---|
 | `guncelle.py` | Tüm akış (çek → ayıkla → site) |
 | `cek_apify.py` | Apify'dan artımlı çekme |
+| `cek_instagram.py` | Resmî API denemesi ve karşılaştırma |
 | `ayristir.py` | Kural tabanlı tarih/saat/yer çıkarımı |
 | `takvim_olustur.py` | Siteyi ve .ics dosyasını üretir |
 | `sablon.html` | Sitenin tasarımı |
@@ -89,6 +90,14 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 | `veri/son_gonderi.json` | Her topluluğun son gönderi günü (aktif / sessiz ayrımı için) |
 | `veri/ilk_gorulme.json` | Her etkinliğin ilk görüldüğü gün ("Son eklenenler" için) |
 | `cek.py`, `veri/donustur.py`, `veri/ham*.`… | İlk, tarayıcıyla yapılan toplamadan kalan eski araçlar |
+
+## Resmî Instagram API'si (deneme aşamasında)
+
+`cek_instagram.py` her gece aynı toplulukları Instagram'ın ücretsiz resmî API'siyle de okur, Apify'ın bulduklarıyla karşılaştırıp `veri/karsilastirma.json` dosyasına yazar. **Siteyi değiştirmez**; hata verirse gece taraması etkilenmez.
+
+- Anahtar: GitHub'da `INSTAGRAM_TOKEN` (süresiz sayfa anahtarı). Meta'nın veri erişim izni yaklaşık 90 günde bir yenilenmeli; ilk bitiş **25 Mart 2027**.
+- Kişisel Instagram hesapları okunamaz, bunlar için Apify gerekir.
+- Ortak gönderiler yalnızca asıl sahibinin hesabında görünür; bilinen sahipler `ORTAK_SAHIPLER` listesindedir.
 
 ## LLM denemesi (isteğe bağlı, takvimi değiştirmez)
 
