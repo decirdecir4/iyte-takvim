@@ -484,5 +484,11 @@
   "baslik": "Yılbaşı Partisi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
+ },
+ "DhVJFufxwY3-2026-12-28": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Yılbaşı Süsü Tasarımı ve Vision Board Atölyesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
  }
 }
