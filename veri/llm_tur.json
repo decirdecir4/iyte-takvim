@@ -2729,6 +2729,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhXXShTNuvl-2026-12-25": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Yapay Zeka Mentör Olabilir mi Söyleşisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhXvWNTSqnr-2026-12-27": {
   "tur": "Başvuru & İlan",
   "baslik": "Winter Camp Başvurusu",
@@ -2750,6 +2756,12 @@
  "DhYCmB0xhrP-2026-12-26": {
   "tur": "Yarışma",
   "baslik": "Mini Game Jam New Year Edition",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhYKJ-Ejbon-2026-12-29": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Cyberpuzzle: Zero to Flag CTF Atölyesi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
