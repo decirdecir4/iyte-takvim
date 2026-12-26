@@ -201,5 +201,32 @@ for ad_, metin_, bek_ in [
     cik_ = oku(metin_); iyi = cik_ == bek_; ok += iyi; toplam += 1
     print("✓" if iyi else "✗", ad_, "" if iyi else cik_)
 
+# İzin uyarısı: iki hafta kala açılır, tekrar açılmaz, 7/3/1/0 günde hatırlatır, yenilenince kapanır
+import izin_uyarisi as iu
+from datetime import date
+B_ = date(2027, 3, 25)
+def ist_(veri=None, kod=None):
+    def f(*a):
+        if kod: raise ci.InstagramHatasi(kod, "x")
+        return {"data": veri}, 0
+    return f
+for ad_, cik_, bek_ in [
+    ("15 gün kala sessiz", iu.karar(date(2027, 3, 10), B_, True, False)[0], None),
+    ("14 gün kala uyarır", iu.karar(date(2027, 3, 11), B_, True, False)[0], "ac"),
+    ("aynı uyarı yinelenmez", iu.karar(date(2027, 3, 12), B_, True, True)[0], None),
+    ("hatırlatır", [iu.karar(date(2027, 3, g), B_, True, True)[0] for g in (18, 22, 24, 25)], ["hatirlat"] * 4),
+    ("yenilenince kapatır", iu.karar(date(2027, 3, 20), date(2027, 6, 18), True, True)[0], "kapat"),
+    ("geçersiz anahtarda hemen uyarır", iu.karar(date(2027, 1, 1), B_, False, False)[0], "ac"),
+    ("tarih Meta'dan", iu.bitis_bul("t", ist_({"is_valid": True, "expires_at": 0, "data_access_expires_at": 1805981662})), (B_, True, True)),
+    ("Meta'ya ulaşılamazsa yedek tarih", iu.bitis_bul("t", ist_(kod=2)), (iu.YEDEK_BITIS, True, False)),
+    ("anahtar geçersiz", iu.bitis_bul("t", ist_(kod=190))[1], False),
+]:
+    iyi = cik_ == bek_; ok += iyi; toplam += 1
+    print("✓" if iyi else "✗", "izin:", ad_, "" if iyi else cik_)
+cagri_ = []
+iu.uygula("ac", "m", None, "s", lambda *a: cagri_.append(a)); iu.uygula("kapat", "m", 5, "s", lambda *a: cagri_.append(a)); iu.uygula(None, "m", 5, "s", lambda *a: cagri_.append(a))
+iyi = [c[0] for c in cagri_] == ["issues", "issues/5/comments", "issues/5"] and cagri_[0][1]["assignees"] == ["s"]; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "izin: GitHub istekleri")
+
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)

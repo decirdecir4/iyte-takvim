@@ -1,0 +1,30 @@
+# Instagram izninin bitmesine iki hafta kala GitHub bildirimi gönderir. Tarama yapmaz, siteye dokunmaz.
+name: İzin uyarısı
+
+on:
+  schedule:
+    - cron: "23 9 * * *"  # 12.23 TR
+  workflow_dispatch:
+    inputs:
+      kuru:
+        description: "Yalnızca kontrol et, bildirim gönderme"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python izin_uyarisi.py ${{ inputs.kuru && '--kuru' || '' }}
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}

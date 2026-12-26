@@ -110,7 +110,7 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 
 `cek_instagram.py` her gece aynı toplulukları Instagram'ın ücretsiz resmî API'siyle de okur, Apify'ın bulduklarıyla karşılaştırıp `veri/karsilastirma.json` dosyasına yazar. **Siteyi değiştirmez**; hata verirse gece taraması etkilenmez.
 
-- Anahtar: GitHub'da `INSTAGRAM_TOKEN` (süresiz sayfa anahtarı). Meta'nın veri erişim izni yaklaşık 90 günde bir yenilenmeli; ilk bitiş **25 Mart 2027**.
+- Anahtar: GitHub'da `INSTAGRAM_TOKEN` (süresiz sayfa anahtarı). Meta'nın veri erişim izni yaklaşık 90 günde bir yenilenmeli; ilk bitiş **25 Mart 2027**. `izin_uyarisi.py` (iş akışı: "İzin uyarısı") bitişe iki hafta kala GitHub bildirimi gönderir; yenileme adımları o bildirimde yazar.
 - Kişisel Instagram hesapları okunamaz, bunlar için Apify gerekir.
 - Ortak gönderiler yalnızca asıl sahibinin hesabında görünür; bilinen sahipler `ORTAK_SAHIPLER` listesindedir.
 
