@@ -6,7 +6,7 @@ X-WR-CALNAME:DEÜ Topluluk Etkinlikleri
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VEVENT
 UID:DgNvsxQogCp-2026-11-27@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Tekstil Mühendisliği Öğrenci Topluluğu – VISION'26 Etkinliği
@@ -15,7 +15,7 @@ URL:https://www.instagram.com/reel/DgNvsxQogCp/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgNcLCgirYW-2026-11-29@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261129T190000
 DTEND;TZID=Europe/Istanbul:20261129T233000
 SUMMARY:Kalite Öğrenci Topluluğu – Shark and Beat Night
@@ -25,7 +25,7 @@ LOCATION:Barney Gastro
 END:VEVENT
 BEGIN:VEVENT
 UID:DgPLEeminO3-2026-11-30@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261130T123000
 DTEND;TZID=Europe/Istanbul:20261130T133000
 SUMMARY:Düşün Bilim Sanat Öğrenci Topluluğu – Masa Tenisi Turnuvası
@@ -35,7 +35,7 @@ LOCATION:Tıp Fakültesi Dekanlığı\, 4. Kat
 END:VEVENT
 BEGIN:VEVENT
 UID:DgU6lH0MUaC-2026-12-01@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261201T130000
 DTEND;TZID=Europe/Istanbul:20261201T150000
 SUMMARY:EMSA (Avrupa Tıp Öğrenci Birliği) Öğrenci Topluluğu – HIV Farkındalık Standı
@@ -45,7 +45,7 @@ LOCATION:Dekanlık Binası
 END:VEVENT
 BEGIN:VEVENT
 UID:DgaPMVOyec8-2026-12-01@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261201T200000
 DTEND;TZID=Europe/Istanbul:20261201T220000
 SUMMARY:Yapı Öğrenci Topluluğu – Şantiye Gezisi Kayıt Duyurusu
@@ -55,7 +55,7 @@ LOCATION:Kalkış: DEÜ Tınaztepe Yerleşkesi
 END:VEVENT
 BEGIN:VEVENT
 UID:DgNmBqbDQd3-2026-12-02@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261202T120000
 DTEND;TZID=Europe/Istanbul:20261202T140000
 SUMMARY:Psikolojik Danışmanlık ve Rehberlik Öğrenci Topluluğu – Role-Play Etkinliği
@@ -65,7 +65,7 @@ LOCATION:Cahit Arf Binası - Mavi Salon
 END:VEVENT
 BEGIN:VEVENT
 UID:DgR4lgAjhep-2026-12-02@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261202T160000
 DTEND;TZID=Europe/Istanbul:20261202T180000
 SUMMARY:Tahkim Hukuku ve Alternatif Uyuşmazlık Çözümü Öğrenci Topluluğu – İtalyan Dostluk ve Kültür Derneği Ziyareti
@@ -75,7 +75,7 @@ LOCATION:İtalyan Dostluk ve Kültür Derneği
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgamfr1M3F_-2026-12-02@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:⏳ Son tarih: İktisadi ve İdari Bilimler Sosyal Sorumluluk Öğrenci Topluluğu – Boyama ve Yaratıcılık Atölyesi
@@ -84,7 +84,7 @@ URL:https://www.instagram.com/reel/Dgamfr1M3F_/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgX1_irt3eM-2026-12-02@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Gastronomi ve Mutfak Sanatları Topluluğu – TTI İzmir Turizm Ticaret Fuarı Standı
@@ -93,7 +93,7 @@ URL:https://www.instagram.com/p/DgX1_irt3eM/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgXJq2iIoCx-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T133000
 DTEND;TZID=Europe/Istanbul:20261203T153000
 SUMMARY:Anatomik Bakış Öğrenci Topluluğu – Klinik İşletmeciliği ve Pet Hekimliği
@@ -103,7 +103,7 @@ LOCATION:Mehmet Akif Ersoy Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:DgXr8z9oVcL-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T150000
 DTEND;TZID=Europe/Istanbul:20261203T170000
 SUMMARY:Türk Devletleri Gençlik Öğrenci Topluluğu – Türk Yüzyılına Tarihten Bakış
@@ -113,7 +113,7 @@ LOCATION:DEÜ İİBF Mavi Salon
 END:VEVENT
 BEGIN:VEVENT
 UID:DgaUj5pN4EF-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T150000
 DTEND;TZID=Europe/Istanbul:20261203T170000
 SUMMARY:Genç Zihinler Öğrenci Topluluğu – Vitray Cam Boyama Atölyesi
@@ -123,7 +123,7 @@ LOCATION:Genç Ofis
 END:VEVENT
 BEGIN:VEVENT
 UID:DgXXr7dDvti-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T170000
 DTEND;TZID=Europe/Istanbul:20261203T190000
 SUMMARY:Hukuk Tiyatro Öğrenci Topluluğu – Kısa Oyun Festivali
@@ -133,7 +133,7 @@ LOCATION:Deü Hukuk Fakültesi Tiyatro Topluluğu odası
 END:VEVENT
 BEGIN:VEVENT
 UID:DgOGRrpNGvm-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T170000
 DTEND;TZID=Europe/Istanbul:20261203T183000
 SUMMARY:Kimya Teknolojileri Öğrenci Topluluğu – Kendin Yap Parfüm Workshop
@@ -143,7 +143,7 @@ LOCATION:La Vida İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:DgR3xB9sluC-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T180000
 DTEND;TZID=Europe/Istanbul:20261203T200000
 SUMMARY:İktisadi ve İdari Bilimler Sosyal Sorumluluk Öğrenci Topluluğu – Bez Çanta Boyama Workshop
@@ -153,7 +153,7 @@ LOCATION:Nora Cafe
 END:VEVENT
 BEGIN:VEVENT
 UID:DgVeQcoiCEi-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T180000
 DTEND;TZID=Europe/Istanbul:20261203T200000
 SUMMARY:Developer Student Clubs Öğrenci Topluluğu – Tech Talks: Görkem Yağcı Söyleşisi
@@ -163,7 +163,7 @@ LOCATION:Hublot Coffee Öğretmenevleri
 END:VEVENT
 BEGIN:VEVENT
 UID:DgdUsiWRK9Q-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T183000
 DTEND;TZID=Europe/Istanbul:20261203T203000
 SUMMARY:Atatürkçü Düşünce Öğrenci Topluluğu (ADT) – Kurtuluş Filmi Gösterimi
@@ -173,7 +173,7 @@ LOCATION:Eski Bahçe\, Buca
 END:VEVENT
 BEGIN:VEVENT
 UID:DgSX2D4uwp7-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261203T235900
 DTEND;TZID=Europe/Istanbul:20261204T015900
 SUMMARY:⏳ Son tarih: IEEE Öğrenci Topluluğu – Fotoğraf Yarışması Başvurusu
@@ -182,7 +182,7 @@ URL:https://www.instagram.com/p/DgSX2D4uwp7/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgPuQiEILCQ-2026-12-03@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Münazara Öğrenci Topluluğu – Münazara Maçı
@@ -191,7 +191,7 @@ URL:https://www.instagram.com/p/DgPuQiEILCQ/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgX7mLnteep-2026-12-04@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261204T140000
 DTEND;TZID=Europe/Istanbul:20261204T160000
 SUMMARY:Çizgi Film ve Animasyon Öğrenci Topluluğu – Motion Capture ve Blender Animasyon Eğitimi
@@ -201,7 +201,7 @@ LOCATION:GSF Amfi 1
 END:VEVENT
 BEGIN:VEVENT
 UID:DgQCWpMxzMr-2026-12-04@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261204T150000
 DTEND;TZID=Europe/Istanbul:20261204T180000
 SUMMARY:Yönetim Bilişim Sistemleri Öğrenci Topluluğu – Tigon Project Teknik Gezi ve Workshop
@@ -211,7 +211,7 @@ LOCATION:Tigon Project – Alsancak
 END:VEVENT
 BEGIN:VEVENT
 UID:DgXXr7dDvti-2026-12-04@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261204T170000
 DTEND;TZID=Europe/Istanbul:20261204T190000
 SUMMARY:Hukuk Tiyatro Öğrenci Topluluğu – Kısa Oyun Festivali
@@ -221,7 +221,7 @@ LOCATION:Deü Hukuk Fakültesi Tiyatro Topluluğu odası
 END:VEVENT
 BEGIN:VEVENT
 UID:DgUt-ZmIoWc-2026-12-04@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261204T170000
 DTEND;TZID=Europe/Istanbul:20261204T190000
 SUMMARY:⏳ Son tarih: Metalurji ve Malzeme Mühendisliği Öğrenci Topluluğu – Dergi İçin Yeni Yazar Alımı
@@ -230,7 +230,7 @@ URL:https://www.instagram.com/p/DgUt-ZmIoWc/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgZ9JhDirGX-2026-12-04@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261204T180000
 DTEND;TZID=Europe/Istanbul:20261204T200000
 SUMMARY:Uluslararası Sürdürülebilir Kalkınma Öğrenci Topluluğu – Quiz Night
@@ -240,7 +240,7 @@ LOCATION:J.No24
 END:VEVENT
 BEGIN:VEVENT
 UID:DgaPMVOyec8-2026-12-04@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261204T200000
 DTEND;TZID=Europe/Istanbul:20261204T220000
 SUMMARY:Yapı Öğrenci Topluluğu – Kuzu Grup Şantiye Gezisi
@@ -250,7 +250,7 @@ LOCATION:Kalkış: DEÜ Tınaztepe Yerleşkesi
 END:VEVENT
 BEGIN:VEVENT
 UID:DgX1_irt3eM-2026-12-04@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Gastronomi ve Mutfak Sanatları Topluluğu – TTI İzmir Turizm Ticaret Fuarı Standı
@@ -259,7 +259,7 @@ URL:https://www.instagram.com/p/DgX1_irt3eM/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgafh8tDerS-2026-12-05@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261205T140000
 DTEND;TZID=Europe/Istanbul:20261205T160000
 SUMMARY:Fotoğrafçılık Öğrenci Topluluğu – Kemeraltı Fotoğraf Gezisi
@@ -268,7 +268,7 @@ URL:https://www.instagram.com/p/Dgafh8tDerS/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgfv1xwOCuL-2026-12-05@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261205T170000
 DTEND;TZID=Europe/Istanbul:20261205T190000
 SUMMARY:Erozyonla Mücadele ve Doğal Varlıkları Koruma Öğrenci Topluluğu (GENÇ TEMA) – Sineklerin Tanrısı Film Gecesi
@@ -278,7 +278,7 @@ LOCATION:Hublot Coffee
 END:VEVENT
 BEGIN:VEVENT
 UID:DgiC9ujACWh-2026-12-05@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261205T190000
 DTEND;TZID=Europe/Istanbul:20261205T220000
 SUMMARY:Bilgisayar Bilimleri ve Yapay Zeka Öğrenci Topluluğu – Savunma Sanayide Mühendislik Söyleşisi
@@ -288,7 +288,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgcz9M9DTWC-2026-12-05@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261205T200000
 DTEND;TZID=Europe/Istanbul:20261205T220000
 SUMMARY:Doğa ve Kuş Gözlem Öğrenci Topluluğu – Yaban Hayatı Fotoğrafçılığı Söyleşisi
@@ -298,7 +298,7 @@ LOCATION:Etkinlik  Google Meet üzerinden online gerçekleştirilecektir.
 END:VEVENT
 BEGIN:VEVENT
 UID:DgNXvmSChik-2026-12-05@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Sualtı Sporları Öğrenci Topluluğu (DEUSAT) – Kış Kampı
@@ -308,7 +308,7 @@ LOCATION:Seferihisar\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:DgXb5byosEK-2026-12-06@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261206T190000
 DTEND;TZID=Europe/Istanbul:20261206T210000
 SUMMARY:Yelkencilik Öğrenci Topluluğu – Yılbaşı Konseptli Yelkenciler Buluşması
@@ -318,7 +318,7 @@ LOCATION:Studio House\, Alsancak
 END:VEVENT
 BEGIN:VEVENT
 UID:DgNXvmSChik-2026-12-06@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Sualtı Sporları Öğrenci Topluluğu (DEUSAT) – Kış Kampı
@@ -328,7 +328,7 @@ LOCATION:Seferihisar\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgkmr0PxIQ--2026-12-07@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261207T153000
 DTEND;TZID=Europe/Istanbul:20261207T173000
 SUMMARY:Ombudsmanlık Öğrenci Topluluğu – Kamuda Kariyer Konferansı
@@ -338,7 +338,7 @@ LOCATION:DEÜ Prof. Dr. Ömer Yiğitbaşı Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:DgajWapuJ_S-2026-12-07@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261207T180000
 DTEND;TZID=Europe/Istanbul:20261207T200000
 SUMMARY:IEEE Öğrenci Topluluğu – İçe Breaker Tanışma ve Eğlence Gecesi
@@ -348,7 +348,7 @@ LOCATION:Doha Coffee & Bakery
 END:VEVENT
 BEGIN:VEVENT
 UID:DgapsNqBy3P-2026-12-07@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261207T235900
 DTEND;TZID=Europe/Istanbul:20261208T015900
 SUMMARY:⏳ Son tarih: Cyber LEX Öğrenci Topluluğu – CyberRoute DETTO Eğitim ve Teknik Gezi Başvurusu
@@ -358,7 +358,7 @@ LOCATION:Toplanma Noktası :DEÜ Mühendislik Fakültesi
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgmp8-9tDLk-2026-12-07@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261207T235900
 DTEND;TZID=Europe/Istanbul:20261208T015900
 SUMMARY:⏳ Son tarih: Genç Plancılar Öğrenci Topluluğu – Kış Şehirleri Fotoğraf Yarışması Başvurusu
@@ -368,7 +368,7 @@ LOCATION:DEÜ Mimarlık Fakültesi – Şehir ve Bölge Planlama Bölümü (Giri
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgff05gtiOM-2026-12-07@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Mimarlık Öğrenci Topluluğu – Paralaks Etkinliği
@@ -378,7 +378,7 @@ LOCATION:PARALAKS 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgm9b6xAkHO-2026-12-07@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Genç Plancılar Öğrenci Topluluğu – Katman Açılış ve Dans Gösterisi
@@ -387,7 +387,7 @@ URL:https://www.instagram.com/p/Dgm9b6xAkHO/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnqGSjtDbY-2026-12-08@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261208T083000
 DTEND;TZID=Europe/Istanbul:20261208T103000
 SUMMARY:Mimarlık Öğrenci Topluluğu – Ege Gazbeton ve Efes Antik Kenti Gezisi
@@ -397,7 +397,7 @@ LOCATION:🏗️
 END:VEVENT
 BEGIN:VEVENT
 UID:DghYpS4Kn6I-2026-12-08@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261208T090000
 DTEND;TZID=Europe/Istanbul:20261208T130000
 SUMMARY:Metalurji ve Malzeme Mühendisliği Öğrenci Topluluğu – Rotamak Otomotiv Teknik Gezisi
@@ -406,7 +406,7 @@ URL:https://www.instagram.com/p/DghYpS4Kn6I/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgk4V68x7hH-2026-12-08@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261208T123000
 DTEND;TZID=Europe/Istanbul:20261208T143000
 SUMMARY:EMSA (Avrupa Tıp Öğrenci Birliği) Öğrenci Topluluğu – Sağlıklı İletişim ve Güvenli İlişkiler Semineri
@@ -416,7 +416,7 @@ LOCATION:Dekanlık Yeşil Amfi
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgmp8-9tDLk-2026-12-08@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261208T235900
 DTEND;TZID=Europe/Istanbul:20261209T015900
 SUMMARY:Genç Plancılar Öğrenci Topluluğu – Kış Şehirleri Fotoğraf Yarışması
@@ -426,7 +426,7 @@ LOCATION:DEÜ Mimarlık Fakültesi – Şehir ve Bölge Planlama Bölümü (Giri
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnG6nhKV7k-2026-12-08@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Uluslararası Sürdürülebilir Kalkınma Öğrenci Topluluğu – Sınırlar Aşan Kadınlar Buluşmaları
@@ -436,7 +436,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnqLvOtLJt-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T100000
 DTEND;TZID=Europe/Istanbul:20261209T120000
 SUMMARY:Mimarlık Öğrenci Topluluğu – Buca Levanten Mimarisi Gezisi
@@ -446,7 +446,7 @@ LOCATION:PARALAKS 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:DgrcTd4u1dc-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T113500
 DTEND;TZID=Europe/Istanbul:20261209T121500
 SUMMARY:Endüstri Mühendisliği Öğrenci Topluluğu – İnsan Kaynakları Deneyimleri Söyleşisi
@@ -455,7 +455,7 @@ URL:https://www.instagram.com/p/DgrcTd4u1dc/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgPLEeminO3-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T123000
 DTEND;TZID=Europe/Istanbul:20261209T133000
 SUMMARY:Düşün Bilim Sanat Öğrenci Topluluğu – Masa Tenisi Turnuvası
@@ -465,7 +465,7 @@ LOCATION:Tıp Fakültesi Dekanlığı\, 4. Kat
 END:VEVENT
 BEGIN:VEVENT
 UID:DgapsNqBy3P-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T130000
 DTEND;TZID=Europe/Istanbul:20261209T170000
 SUMMARY:Cyber LEX Öğrenci Topluluğu – CyberRoute DETTO Teknik Gezisi
@@ -475,7 +475,7 @@ LOCATION:Toplanma Noktası :DEÜ Mühendislik Fakültesi
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpfFmFgB1S-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T130000
 DTEND;TZID=Europe/Istanbul:20261209T150000
 SUMMARY:Denizcilik Öğrenci Topluluğu – Kariyer Planlama ve Etkili CV Hazırlama Atölyesi
@@ -485,7 +485,7 @@ LOCATION:Seminer Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:DgaFaJiN0qR-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T150000
 DTEND;TZID=Europe/Istanbul:20261209T170000
 SUMMARY:Deniz\, Kutup ve İklim Hukuku Öğrenci Topluluğu – Türk Deniz Hukukunun Değerlendirilmesi Paneli
@@ -495,7 +495,7 @@ LOCATION:DEÜ Hukuk Fakültesi Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:DgsRyu3Nm4a-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T173000
 DTEND;TZID=Europe/Istanbul:20261209T193000
 SUMMARY:Bilim Kurgu\, Fantezi ve Zeka Oyunları Öğrenci Topluluğu (DEUFBKT) – GM102 Eğitimi
@@ -504,7 +504,7 @@ URL:https://www.instagram.com/p/DgsRyu3Nm4a/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnbtD4x2JP-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T200000
 DTEND;TZID=Europe/Istanbul:20261209T220000
 SUMMARY:EMSA (Avrupa Tıp Öğrenci Birliği) Öğrenci Topluluğu – HIV/AIDS Farkındalık Webinarı
@@ -513,7 +513,7 @@ URL:https://www.instagram.com/p/DgnbtD4x2JP/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgmp8-9tDLk-2026-12-09@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261209T235900
 DTEND;TZID=Europe/Istanbul:20261210T015900
 SUMMARY:Genç Plancılar Öğrenci Topluluğu – Kış Şehirleri Fotoğraf Yarışması
@@ -523,7 +523,7 @@ LOCATION:DEÜ Mimarlık Fakültesi – Şehir ve Bölge Planlama Bölümü (Giri
 END:VEVENT
 BEGIN:VEVENT
 UID:DgppBBqjX9V-2026-12-10@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261210T110000
 DTEND;TZID=Europe/Istanbul:20261210T160000
 SUMMARY:Kimya Teknolojileri Öğrenci Topluluğu – Yılsonu Bilim ve Sosyal Etkileşim Festivali
@@ -533,7 +533,7 @@ LOCATION:DEÜ Fen Fakültesi Fuaye Alanı
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpBJ__u4md-2026-12-10@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261210T154500
 DTEND;TZID=Europe/Istanbul:20261210T162500
 SUMMARY:Endüstri Mühendisliği Öğrenci Topluluğu – Savunma Sanayisinde Mühendislik Perspektifi Söyleşisi
@@ -542,7 +542,7 @@ URL:https://www.instagram.com/p/DgpBJ__u4md/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgxNLN6CJd7-2026-12-10@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Çeviri Öğrenci Topluluğu – Conversation Club: Artificial Intelligence And The Future
@@ -551,7 +551,7 @@ URL:https://www.instagram.com/p/DgxNLN6CJd7/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnfKQYRbrP-2026-12-10@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Münazara Öğrenci Topluluğu – Çaylak Maçı
@@ -560,7 +560,7 @@ URL:https://www.instagram.com/p/DgnfKQYRbrP/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgvEvQvRRvo-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T123000
 DTEND;TZID=Europe/Istanbul:20261211T143000
 SUMMARY:Tekstil Mühendisliği Öğrenci Topluluğu – Vaka Analizi Oturumu
@@ -570,7 +570,7 @@ LOCATION:DEÜ Tekstil Mühendisliği Binası – T104
 END:VEVENT
 BEGIN:VEVENT
 UID:DgwxLjqRgLX-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T140000
 DTEND;TZID=Europe/Istanbul:20261211T160000
 SUMMARY:Genç Zihinler Öğrenci Topluluğu – Kil Atölyesi
@@ -579,7 +579,7 @@ URL:https://www.instagram.com/p/DgwxLjqRgLX/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgsu7lrIPbX-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T160000
 DTEND;TZID=Europe/Istanbul:20261211T180000
 SUMMARY:Çizgi Film ve Animasyon Öğrenci Topluluğu – Animasyon Egzersizleri ve Pratik Atölyesi
@@ -589,7 +589,7 @@ LOCATION:Haus Pera
 END:VEVENT
 BEGIN:VEVENT
 UID:DguMuhHioKo-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T180000
 DTEND;TZID=Europe/Istanbul:20261211T213000
 SUMMARY:İşletme Öğrenci Topluluğu – G.O.R.A. Quiz Night
@@ -599,7 +599,7 @@ LOCATION:The Roots
 END:VEVENT
 BEGIN:VEVENT
 UID:DgseyMxsWI3-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T183000
 DTEND;TZID=Europe/Istanbul:20261211T203000
 SUMMARY:Psikolojik Danışmanlık ve Rehberlik Öğrenci Topluluğu – Ödüllü Quiz Night
@@ -609,7 +609,7 @@ LOCATION:Buca New Mood Coffee
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgzh-bdCKKQ-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T190000
 DTEND;TZID=Europe/Istanbul:20261211T210000
 SUMMARY:Bilim Kurgu\, Fantezi ve Zeka Oyunları Öğrenci Topluluğu (DEUFBKT) – One-Shot Oturumu ve Next Generation
@@ -618,7 +618,7 @@ URL:https://www.instagram.com/p/Dgzh-bdCKKQ/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgfqSCpR9jg-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T200000
 DTEND;TZID=Europe/Istanbul:20261211T220000
 SUMMARY:Tekstil Mühendisliği Öğrenci Topluluğu – Eğlence Gecesi
@@ -628,7 +628,7 @@ LOCATION:Feriştah Social
 END:VEVENT
 BEGIN:VEVENT
 UID:DgqKG9VxDOl-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261211T210000
 DTEND;TZID=Europe/Istanbul:20261211T230000
 SUMMARY:⏳ Son tarih: Kalite Öğrenci Topluluğu – Teknik Gezi Başvurusu
@@ -637,7 +637,7 @@ URL:https://www.instagram.com/p/DgqKG9VxDOl/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgpYa62q67--2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Metalurji ve Malzeme Mühendisliği Öğrenci Topluluğu – Kil Workshop
@@ -647,7 +647,7 @@ LOCATION:Dessa Flow
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnG6nhKV7k-2026-12-11@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Uluslararası Sürdürülebilir Kalkınma Öğrenci Topluluğu – Sınırlar Aşan Kadınlar Buluşmaları
@@ -657,7 +657,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DghYU5Vt3HQ-2026-12-12@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261212T100000
 DTEND;TZID=Europe/Istanbul:20261212T173000
 SUMMARY:Toplum Gönüllüleri Öğrenci Topluluğu – DEUTOG – Anahtar Eğitimi
@@ -667,7 +667,7 @@ LOCATION:Bornova Belediyesi Gülşah Durbay Gençlik Merkezi
 END:VEVENT
 BEGIN:VEVENT
 UID:DguACIts-cV-2026-12-12@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261212T100000
 DTEND;TZID=Europe/Istanbul:20261212T120000
 SUMMARY:Yeşil Enerjili Tekne Öğrenci Topluluğu – İnciraltı Deniz Müzesi Gezisi
@@ -677,7 +677,7 @@ LOCATION:İnciraltı Deniz Müzesi (Buluşma: Müze Girişi)
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgz1yTMN7LB-2026-12-12@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261212T130000
 DTEND;TZID=Europe/Istanbul:20261212T150000
 SUMMARY:Korumalı Futbol Öğrenci Topluluğu – Anadolurangers Maçı
@@ -687,7 +687,7 @@ LOCATION:Dokuz eylül üniversitesi futbol sahası
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgzh-bdCKKQ-2026-12-12@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261212T130000
 DTEND;TZID=Europe/Istanbul:20261212T150000
 SUMMARY:Bilim Kurgu\, Fantezi ve Zeka Oyunları Öğrenci Topluluğu (DEUFBKT) – One-Shot Oturumu ve Next Generation
@@ -696,7 +696,7 @@ URL:https://www.instagram.com/p/Dgzh-bdCKKQ/
 END:VEVENT
 BEGIN:VEVENT
 UID:DguyTsaiwPy-2026-12-12@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261212T160000
 DTEND;TZID=Europe/Istanbul:20261212T180000
 SUMMARY:Lösemili Çocuklara Farkındalık ve Dayanışma Hareketi Öğrenci Topluluğu – Fayda Oyuncak Atölyesi
@@ -706,7 +706,7 @@ LOCATION:Sabatini Coffee & Bakery
 END:VEVENT
 BEGIN:VEVENT
 UID:Dghk3zVObyh-2026-12-12@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Arithmatic Öğrenci Topluluğu – Yılbaşı Partisi
@@ -715,7 +715,7 @@ URL:https://www.instagram.com/reel/Dghk3zVObyh/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg1_S-sgBhF-2026-12-12@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:EMSA (Avrupa Tıp Öğrenci Birliği) Öğrenci Topluluğu – Evrensel Sağlık Kapsayıcılığı Günü
@@ -724,7 +724,7 @@ URL:https://www.instagram.com/p/Dg1_S-sgBhF/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgzRUUxjtOe-2026-12-13@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261213T130000
 DTEND;TZID=Europe/Istanbul:20261213T150000
 SUMMARY:Tahkim Hukuku ve Alternatif Uyuşmazlık Çözümü Öğrenci Topluluğu – Arbitration Next Gen GTAY Söyleşisi
@@ -734,7 +734,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg7aa0KiJZq-2026-12-13@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Bisiklet\, Dans ve Rekreatif Etkinlikler Öğrenci Topluluğu (DEBİRET) – Üniversiteler Arası Dağ Bisikleti Yarışması
@@ -743,7 +743,7 @@ URL:https://www.instagram.com/p/Dg7aa0KiJZq/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgw7kYXo7MU-2026-12-14@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261214T120000
 DTEND;TZID=Europe/Istanbul:20261214T130000
 SUMMARY:Uluslararası Sürdürülebilir Kalkınma Öğrenci Topluluğu – Stresle Baş Etme Atölyesi
@@ -753,7 +753,7 @@ LOCATION:Dokuz Eylül Üniversitesi
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgr4RAIs2_7-2026-12-14@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261214T180000
 DTEND;TZID=Europe/Istanbul:20261214T200000
 SUMMARY:IEEE Öğrenci Topluluğu – Quiz Night
@@ -763,7 +763,7 @@ LOCATION:Doha Coffee&Bakery
 END:VEVENT
 BEGIN:VEVENT
 UID:DgvB1C8MLII-2026-12-14@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261214T190000
 DTEND;TZID=Europe/Istanbul:20261214T210000
 SUMMARY:Sinema Öğrenci Topluluğu – Dune Maratonu
@@ -773,7 +773,7 @@ LOCATION:Film ve Quiz Night: Paribu Cineverse Forum Bornova
 END:VEVENT
 BEGIN:VEVENT
 UID:DgqKG9VxDOl-2026-12-15@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261215T100000
 DTEND;TZID=Europe/Istanbul:20261215T150000
 SUMMARY:Kalite Öğrenci Topluluğu – Polibak Teknik Gezisi
@@ -782,7 +782,7 @@ URL:https://www.instagram.com/p/DgqKG9VxDOl/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgvB1C8MLII-2026-12-15@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261215T190000
 DTEND;TZID=Europe/Istanbul:20261215T210000
 SUMMARY:Sinema Öğrenci Topluluğu – Dune: Part Two Gösterimi ve Quiz Night
@@ -792,7 +792,7 @@ LOCATION:Film ve Quiz Night: Paribu Cineverse Forum Bornova
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnbtD4x2JP-2026-12-15@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261215T200000
 DTEND;TZID=Europe/Istanbul:20261215T220000
 SUMMARY:EMSA (Avrupa Tıp Öğrenci Birliği) Öğrenci Topluluğu – HIV/AIDS Farkındalık Standı
@@ -801,7 +801,7 @@ URL:https://www.instagram.com/p/DgnbtD4x2JP/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhAQXaONp1i-2026-12-16@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261216T110000
 DTEND;TZID=Europe/Istanbul:20261216T130000
 SUMMARY:Denizcilik Öğrenci Topluluğu – Netlog Lojistik Teknik Gezisi
@@ -811,7 +811,7 @@ LOCATION:Netlog Gaziemir Bölge Deposu
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg78FYMNIni-2026-12-16@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261216T121500
 DTEND;TZID=Europe/Istanbul:20261216T141500
 SUMMARY:Psikolojik Danışmanlık ve Rehberlik Öğrenci Topluluğu – Vaka Analizi Etkinliği
@@ -821,7 +821,7 @@ LOCATION:Cahit Arf Mavi Salon
 END:VEVENT
 BEGIN:VEVENT
 UID:DgR4zBpiF9L-2026-12-16@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:İktisadi ve İdari Bilimler İşletme Öğrenci Topluluğu – UniTour Blockchain ve Web3 Söyleşisi
@@ -831,7 +831,7 @@ LOCATION:Dokuz Eylül Üniversitesi Dokuz Çeşmeler Kampüsü Prof. Dr. Ömer Y
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg-spmJIx_3-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T130000
 DTEND;TZID=Europe/Istanbul:20261217T150000
 SUMMARY:Lojistik Öğrenci Topluluğu – Taşıma Modları Günleri: Deniz Modu
@@ -841,7 +841,7 @@ LOCATION:DEÜ Denizcilik Fakültesi Çaka Bey Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg7H5FItySc-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T130000
 DTEND;TZID=Europe/Istanbul:20261217T150000
 SUMMARY:Maliye Öğrenci Topluluğu – İzmir SMMMO Teknik Gezisi
@@ -851,7 +851,7 @@ LOCATION:İzmir SMMMO Hizmet Binası (Konak\, İzmir)
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg4m45OM56U-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T133000
 DTEND;TZID=Europe/Istanbul:20261217T153000
 SUMMARY:Lojistik Öğrenci Topluluğu – Deniz Modu Etkinliği
@@ -861,7 +861,7 @@ LOCATION:Dokuz Eylül Üniversitesi Çakabey Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgzvp9EgXIe-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T133000
 DTEND;TZID=Europe/Istanbul:20261217T150000
 SUMMARY:İşletme Öğrenci Topluluğu – The Wall Street Challenge Yarışması
@@ -871,7 +871,7 @@ LOCATION:DEÜ İşletme Fakültesi\, Mavi Salon A Blok Z-2
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg8EKZzox93-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T170000
 DTEND;TZID=Europe/Istanbul:20261217T190000
 SUMMARY:Developer Student Clubs Öğrenci Topluluğu – Game Design Workshop
@@ -881,7 +881,7 @@ LOCATION:Deü Bilgisayar  Mühendisliği D6 Sınıfı
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg8Kaz-o4a--2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T173000
 DTEND;TZID=Europe/Istanbul:20261217T193000
 SUMMARY:Matematik ve Eğitim Öğrenci Topluluğu – Sürprizli Quiz Night
@@ -891,7 +891,7 @@ LOCATION:Eski Bahçe
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg-b_vStftB-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T200000
 DTEND;TZID=Europe/Istanbul:20261217T220000
 SUMMARY:Coğrafya Öğrenci Topluluğu – MEB-AGS ve Coğrafya ÖABT Sınav Deneyimleri Söyleşisi
@@ -901,7 +901,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DhBQEdNofAy-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261217T213000
 DTEND;TZID=Europe/Istanbul:20261217T233000
 SUMMARY:Developer Student Clubs Öğrenci Topluluğu – DevFest İstanbul Bilet Çekilişi
@@ -910,7 +910,7 @@ URL:https://www.instagram.com/p/DhBQEdNofAy/
 END:VEVENT
 BEGIN:VEVENT
 UID:DgcjM1ROLgS-2026-12-17@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:IEEE Öğrenci Topluluğu – Nordex Enerji Teknik Gezisi
@@ -920,7 +920,7 @@ LOCATION:Nordex Enerji
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg7oyTttMTU-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T110000
 DTEND;TZID=Europe/Istanbul:20261218T130000
 SUMMARY:Denizcilik Öğrenci Topluluğu – DEÖTalks: Serhan Ulga Söyleşisi
@@ -930,7 +930,7 @@ LOCATION:Denizcilik Fakültesi – Çaka Bey Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg7pGjvNtGV-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T133000
 DTEND;TZID=Europe/Istanbul:20261218T153000
 SUMMARY:Denizcilik Öğrenci Topluluğu – DEÖTalks: Doğan Bozdoğan Söyleşisi
@@ -940,7 +940,7 @@ LOCATION:Denizcilik Fakültesi – Çaka Bey Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:DhA0lywRWBX-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T140000
 DTEND;TZID=Europe/Istanbul:20261218T160000
 SUMMARY:Genç Zihinler Öğrenci Topluluğu – Kanaviçe Atölyesi
@@ -950,7 +950,7 @@ LOCATION:YDY Genç Ofis
 END:VEVENT
 BEGIN:VEVENT
 UID:DgPKHLOqUOy-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T170000
 DTEND;TZID=Europe/Istanbul:20261218T190000
 SUMMARY:Tahkim Hukuku ve Alternatif Uyuşmazlık Çözümü Öğrenci Topluluğu – Building a Career in Arbitration in Italy Söyleşisi
@@ -960,7 +960,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DgsU4ZUIadW-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T180000
 DTEND;TZID=Europe/Istanbul:20261218T200000
 SUMMARY:İktisadi ve İdari Bilimler Sosyal Sorumluluk Öğrenci Topluluğu – Yılbaşı Karaoke ve Eğlence Gecesi
@@ -970,7 +970,7 @@ LOCATION:Alsancak Kaos Bar
 END:VEVENT
 BEGIN:VEVENT
 UID:DhAYFNTNXSx-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T180000
 DTEND;TZID=Europe/Istanbul:20261218T220000
 SUMMARY:İlkadım Öğrenci Topluluğu – Sürpriz Film Gecesi ve Quiz
@@ -980,7 +980,7 @@ LOCATION:Bonnie Clyde’s Coffee Co.
 END:VEVENT
 BEGIN:VEVENT
 UID:DhAW7pooJBW-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T183000
 DTEND;TZID=Europe/Istanbul:20261218T203000
 SUMMARY:Münazara Öğrenci Topluluğu – Yılın Son Münazara Maçı
@@ -990,7 +990,7 @@ LOCATION:Hublot Kafe
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg9_NRJqqUz-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T190000
 DTEND;TZID=Europe/Istanbul:20261218T210000
 SUMMARY:Mühendislik Oyuncuları Öğrenci Topluluğu (DEMO) – Gemilerde Talim Var Tiyatro Gösterimi
@@ -1000,7 +1000,7 @@ LOCATION:MÜHENDİSLİK DEKANLIK
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg5nBM_oyZZ-2026-12-18@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261218T190000
 DTEND;TZID=Europe/Istanbul:20261218T210000
 SUMMARY:Metalurji ve Malzeme Mühendisliği Öğrenci Topluluğu – Quiz & Cheers Party
@@ -1010,7 +1010,7 @@ LOCATION:Hungry Dog
 END:VEVENT
 BEGIN:VEVENT
 UID:DhAke44Nylc-2026-12-19@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261219T140000
 DTEND;TZID=Europe/Istanbul:20261219T160000
 SUMMARY:Fotoğrafçılık Öğrenci Topluluğu – Üçyol Fotoğraf Gezisi
@@ -1020,7 +1020,7 @@ LOCATION:Üçyol Metro
 END:VEVENT
 BEGIN:VEVENT
 UID:DhDPi66ouoD-2026-12-19@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261219T140000
 DTEND;TZID=Europe/Istanbul:20261219T170000
 SUMMARY:Toplum Gönüllüleri Öğrenci Topluluğu – DEUTOG – Vision Board Atölyesi
@@ -1030,7 +1030,7 @@ LOCATION:Eski Bahçe Cafe – Buca
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg-oGCCJ4gk-2026-12-19@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261219T153000
 DTEND;TZID=Europe/Istanbul:20261219T173000
 SUMMARY:Çizgi Film ve Animasyon Öğrenci Topluluğu – Yılbaşı Süsü Tasarım Atölyesi
@@ -1040,7 +1040,7 @@ LOCATION:Coffee-in Munchies
 END:VEVENT
 BEGIN:VEVENT
 UID:DhF2nbHoAb3-2026-12-19@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261219T180000
 DTEND;TZID=Europe/Istanbul:20261219T200000
 SUMMARY:Kariyer Öğrenci Topluluğu – Oslo\, 31. August Film Analizi
@@ -1050,7 +1050,7 @@ LOCATION:Hublot Coffee – Öğretmenevleri
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgc6XgCIPK9-2026-12-20@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261220T110000
 DTEND;TZID=Europe/Istanbul:20261220T130000
 SUMMARY:Developer Student Clubs Öğrenci Topluluğu – Virtual DevFest Türkiye Atölye ve Yarışması
@@ -1059,7 +1059,7 @@ URL:https://www.instagram.com/p/Dgc6XgCIPK9/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg7p1jPtT7m-2026-12-20@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261220T140000
 DTEND;TZID=Europe/Istanbul:20261220T160000
 SUMMARY:Denizcilik Öğrenci Topluluğu – İZDENİZ Körfez Turu
@@ -1069,7 +1069,7 @@ LOCATION:Konak İskelesi
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg5X53HNuZo-2026-12-20@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261220T190000
 DTEND;TZID=Europe/Istanbul:20261220T210000
 SUMMARY:Çalışma Ekonomisi ve Endüstri İlişkileri Öğrenci Topluluğu – Christmas Night Yılbaşı Partisi
@@ -1079,7 +1079,7 @@ LOCATION:Freed Gastro & Performance Hall
 END:VEVENT
 BEGIN:VEVENT
 UID:DhKgARsN_z7-2026-12-21@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261221T133000
 DTEND;TZID=Europe/Istanbul:20261221T153000
 SUMMARY:Tıp Öğrenci Birliği Öğrenci Topluluğu – Çocuk Hastanesi Ziyareti
@@ -1089,7 +1089,7 @@ LOCATION:Dokuz Eylül Çocuk Hastanesi
 END:VEVENT
 BEGIN:VEVENT
 UID:DhKgLj_tTo3-2026-12-21@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261221T173000
 DTEND;TZID=Europe/Istanbul:20261221T193000
 SUMMARY:Tıp Öğrenci Birliği Öğrenci Topluluğu – Home Alone Film Gösterimi
@@ -1099,7 +1099,7 @@ LOCATION:15 Temmuz Derslikler Binası- Amfi 1
 END:VEVENT
 BEGIN:VEVENT
 UID:DhNGxlUueLu-2026-12-22@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261222T140000
 DTEND;TZID=Europe/Istanbul:20261222T160000
 SUMMARY:Yeşil Teknolojiler ve Enerji Öğrenci Topluluğu – Dark Waters Film Gösterimi ve Sohbet
@@ -1108,7 +1108,7 @@ URL:https://www.instagram.com/p/DhNGxlUueLu/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhBFOykNBN4-2026-12-22@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261222T150000
 DTEND;TZID=Europe/Istanbul:20261222T170000
 SUMMARY:Gastronomi ve Mutfak Sanatları Topluluğu – Bir Şefin Michelin'e Giden Yolculuğu Söyleşisi
@@ -1118,7 +1118,7 @@ LOCATION:Yabancı Diller Yüksekokulu — Öğr. Gör. Nihal ÜÇER Konferans Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:DgnPCmLt8GD-2026-12-22@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261222T193000
 DTEND;TZID=Europe/Istanbul:20261222T213000
 SUMMARY:EMSA (Avrupa Tıp Öğrenci Birliği) Öğrenci Topluluğu – EMSA Dokuz Eylül New Year Party
@@ -1128,7 +1128,7 @@ LOCATION:The Classic car & Life style
 END:VEVENT
 BEGIN:VEVENT
 UID:DhIfpCoIFJl-2026-12-22@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261222T235900
 DTEND;TZID=Europe/Istanbul:20261223T015900
 SUMMARY:⏳ Son tarih: Veterinerlik Müzik ve Tiyatro Öğrenci Topluluğu (DEÜ-MUTAT) – Gitar Dersi Son Başvuru
@@ -1137,7 +1137,7 @@ URL:https://www.instagram.com/p/DhIfpCoIFJl/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhP_r8iNzhT-2026-12-23@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261223T144500
 DTEND;TZID=Europe/Istanbul:20261223T164500
 SUMMARY:Yeşil Enerjili Tekne Öğrenci Topluluğu – Hidrojen Enerji Sistemleri Söyleşisi
@@ -1147,7 +1147,7 @@ LOCATION:DEÜ Denizcilik Fakültesi – Çaka Bey Konferans Salonu
 END:VEVENT
 BEGIN:VEVENT
 UID:DhPeWLuI226-2026-12-23@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261223T150000
 DTEND;TZID=Europe/Istanbul:20261223T170000
 SUMMARY:Çeviri Öğrenci Topluluğu – Çeviri Yarışması Ödül Töreni
@@ -1157,7 +1157,7 @@ LOCATION:https://maps.app.goo.gl/2gPAuBjTMG5iqdig7
 END:VEVENT
 BEGIN:VEVENT
 UID:DhNn5sLtNxh-2026-12-23@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261223T163000
 DTEND;TZID=Europe/Istanbul:20261223T183000
 SUMMARY:Sinema Öğrenci Topluluğu – Kedi Belgeseli Gösterimi ve Mama Bağışı
@@ -1167,7 +1167,7 @@ LOCATION:DEÜ Güzel Sanatlar Fakültesi – Amfi 1
 END:VEVENT
 BEGIN:VEVENT
 UID:DhIfpCoIFJl-2026-12-23@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261223T235900
 DTEND;TZID=Europe/Istanbul:20261224T015900
 SUMMARY:Veterinerlik Müzik ve Tiyatro Öğrenci Topluluğu (DEÜ-MUTAT) – Gitar Dersi Bilgilendirme
@@ -1176,7 +1176,7 @@ URL:https://www.instagram.com/p/DhIfpCoIFJl/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhIfpCoIFJl-2026-12-24@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261224T130000
 DTEND;TZID=Europe/Istanbul:20261224T140000
 SUMMARY:Veterinerlik Müzik ve Tiyatro Öğrenci Topluluğu (DEÜ-MUTAT) – Gitar Dersi
@@ -1185,7 +1185,7 @@ URL:https://www.instagram.com/p/DhIfpCoIFJl/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhGSbp3Aar5-2026-12-24@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261224T172000
 DTEND;TZID=Europe/Istanbul:20261224T175000
 SUMMARY:Kalite Öğrenci Topluluğu – Kalite 101 Webinar Serisi
@@ -1195,7 +1195,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DhNJgtMS97N-2026-12-24@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261224T200000
 DTEND;TZID=Europe/Istanbul:20261224T220000
 SUMMARY:Genç Girişimciler Öğrenci Topluluğu – Yılbaşı Partisi
@@ -1205,7 +1205,7 @@ LOCATION:The Roots / Buca
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg5WF4LiZgA-2026-12-24@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261224T210000
 DTEND;TZID=Europe/Istanbul:20261224T230000
 SUMMARY:⏳ Son tarih: Kalite Öğrenci Topluluğu – Teknik Gezi Son Başvurusu
@@ -1214,7 +1214,7 @@ URL:https://www.instagram.com/p/Dg5WF4LiZgA/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhQopntDZfa-2026-12-24@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Deneysel Arkeoloji Öğrenci Topluluğu – Deneysel Arkeoloji Çalıştayı
@@ -1224,7 +1224,7 @@ LOCATION:Yaşar Müzesi
 END:VEVENT
 BEGIN:VEVENT
 UID:DhIfpCoIFJl-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T130000
 DTEND;TZID=Europe/Istanbul:20261225T140000
 SUMMARY:Veterinerlik Müzik ve Tiyatro Öğrenci Topluluğu (DEÜ-MUTAT) – Gitar Dersi
@@ -1233,7 +1233,7 @@ URL:https://www.instagram.com/p/DhIfpCoIFJl/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhSk1m-OSKT-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T160000
 DTEND;TZID=Europe/Istanbul:20261225T180000
 SUMMARY:Yönetim Bilişim Sistemleri Öğrenci Topluluğu – Veri Analizi ve Stratejik Karar Alma Söyleşisi
@@ -1243,7 +1243,7 @@ LOCATION:Mavi Salon
 END:VEVENT
 BEGIN:VEVENT
 UID:DhPlBUKRRrc-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T170000
 DTEND;TZID=Europe/Istanbul:20261225T190000
 SUMMARY:Geleceğin Diş Hekimleri Öğrenci Topluluğu – Visionboard Hazırlama Etkinliği
@@ -1253,7 +1253,7 @@ LOCATION:De Lapaz Coffee Balçova
 END:VEVENT
 BEGIN:VEVENT
 UID:DhVLR8rojVx-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T170000
 DTEND;TZID=Europe/Istanbul:20261225T190000
 SUMMARY:Bilim Kurgu\, Fantezi ve Zeka Oyunları Öğrenci Topluluğu (DEUFBKT) – Blood on the Clocktower Oyunu
@@ -1263,7 +1263,7 @@ LOCATION:DEÜ İİBF D Blok 1. Kat\, 102. Derslik Karşısı
 END:VEVENT
 BEGIN:VEVENT
 UID:DhGSbp3Aar5-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T172000
 DTEND;TZID=Europe/Istanbul:20261225T175000
 SUMMARY:Kalite Öğrenci Topluluğu – Kalite 101 Webinar Serisi
@@ -1273,7 +1273,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DhSQXtwh57P-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T180000
 DTEND;TZID=Europe/Istanbul:20261225T200000
 SUMMARY:Kariyer Öğrenci Topluluğu – Yılbaşı Bingosu ve Partisi
@@ -1283,7 +1283,7 @@ LOCATION:Raja Coffee Company
 END:VEVENT
 BEGIN:VEVENT
 UID:DhIQfL5tcZv-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T193000
 DTEND;TZID=Europe/Istanbul:20261225T213000
 SUMMARY:Deniz\, Kutup ve İklim Hukuku Öğrenci Topluluğu – Yeni Yıl Konseri ve Parti
@@ -1293,7 +1293,7 @@ LOCATION:Freed
 END:VEVENT
 BEGIN:VEVENT
 UID:DhQtyqvx8Lw-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T193000
 DTEND;TZID=Europe/Istanbul:20261225T213000
 SUMMARY:Tıp Öğrenci Birliği Öğrenci Topluluğu – Yılbaşı Çekilişi ve Oyun Gecesi
@@ -1303,7 +1303,7 @@ LOCATION:Pavo Coffee
 END:VEVENT
 BEGIN:VEVENT
 UID:DhNUAEnqIWj-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261225T200000
 DTEND;TZID=Europe/Istanbul:20261225T220000
 SUMMARY:Bilgisayar Bilimleri ve Yapay Zeka Öğrenci Topluluğu – Yılsonu Eğlencesi ve Oyun Gecesi
@@ -1313,7 +1313,7 @@ LOCATION:DEÜ DEPARK BAMBU Girişim Ofisi\, Tınaztepe / Buca
 END:VEVENT
 BEGIN:VEVENT
 UID:DhNei3wMYi2-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Hemşirelik Öğrenci Topluluğu – Yeni Yıl Partisi ve Eğlence
@@ -1322,7 +1322,7 @@ URL:https://www.instagram.com/reel/DhNei3wMYi2/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhVGhh9lzRh-2026-12-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Hukuk Ezgi Öğrenci Topluluğu (HET) – Zeki Arkun Konseri
@@ -1331,7 +1331,7 @@ URL:https://www.instagram.com/p/DhVGhh9lzRh/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhX9X2atByV-2026-12-26@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261226T140000
 DTEND;TZID=Europe/Istanbul:20261226T160000
 SUMMARY:Korumalı Futbol Öğrenci Topluluğu – Üniversiteler Süper Lig Maçı
@@ -1341,7 +1341,7 @@ LOCATION:Muğla Sıtkı Koçman Üniversitesi futbol sahası
 END:VEVENT
 BEGIN:VEVENT
 UID:DhTG5slhLB0-2026-12-26@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261226T143000
 DTEND;TZID=Europe/Istanbul:20261226T163000
 SUMMARY:Psikolojik Danışmanlık ve Rehberlik Öğrenci Topluluğu – Lego Atölyesi
@@ -1351,7 +1351,7 @@ LOCATION:Buca Nora Coffee and More
 END:VEVENT
 BEGIN:VEVENT
 UID:DhS_3T3ql5v-2026-12-26@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261226T160000
 DTEND;TZID=Europe/Istanbul:20261226T180000
 SUMMARY:Lösemili Çocuklara Farkındalık ve Dayanışma Hareketi Öğrenci Topluluğu – Kurabiye Süsleme ve Visionboard Atölyesi
@@ -1361,7 +1361,7 @@ LOCATION:FaMe Flowers Cafe\, Buca
 END:VEVENT
 BEGIN:VEVENT
 UID:DhSRptvBOVw-2026-12-26@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261226T170000
 DTEND;TZID=Europe/Istanbul:20261226T190000
 SUMMARY:Erozyonla Mücadele ve Doğal Varlıkları Koruma Öğrenci Topluluğu (GENÇ TEMA) – Quiz Night
@@ -1370,7 +1370,7 @@ URL:https://www.instagram.com/p/DhSRptvBOVw/
 END:VEVENT
 BEGIN:VEVENT
 UID:Dgz1sejtqPk-2026-12-26@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261226T200000
 DTEND;TZID=Europe/Istanbul:20261226T220000
 SUMMARY:Sinema Öğrenci Topluluğu – Yılbaşı Partisi
@@ -1380,7 +1380,7 @@ LOCATION:Freed
 END:VEVENT
 BEGIN:VEVENT
 UID:DhQopntDZfa-2026-12-26@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Deneysel Arkeoloji Öğrenci Topluluğu – Yeşilova Höyüğü Gezisi
@@ -1390,7 +1390,7 @@ LOCATION:Yaşar Müzesi
 END:VEVENT
 BEGIN:VEVENT
 UID:DhX-okFiJD2-2026-12-27@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261227T130000
 DTEND;TZID=Europe/Istanbul:20261227T150000
 SUMMARY:Bilim Kurgu\, Fantezi ve Zeka Oyunları Öğrenci Topluluğu (DEUFBKT) – FRP Oturumu
@@ -1399,7 +1399,7 @@ URL:https://www.instagram.com/p/DhX-okFiJD2/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhXvWNTSqnr-2026-12-27@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:⏳ Son tarih: Genç Girişimciler Öğrenci Topluluğu – Winter Camp Başvurusu
@@ -1409,7 +1409,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg3f9X7oc1L-2026-12-28@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261228T180000
 DTEND;TZID=Europe/Istanbul:20261228T200000
 SUMMARY:Bilim Kurgu\, Fantezi ve Zeka Oyunları Öğrenci Topluluğu (DEUFBKT) – Kitap Kulübü Söyleşisi
@@ -1418,7 +1418,7 @@ URL:https://www.instagram.com/p/Dg3f9X7oc1L/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhTcIEitNDW-2026-12-28@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261228T190000
 DTEND;TZID=Europe/Istanbul:20261228T210000
 SUMMARY:Doğa ve Kuş Gözlem Öğrenci Topluluğu – Workshop ve Quiz Night
@@ -1427,7 +1427,7 @@ URL:https://www.instagram.com/p/DhTcIEitNDW/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhVUhOxAYaN-2026-12-29@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261229T120000
 DTEND;TZID=Europe/Istanbul:20261229T130000
 SUMMARY:İşletme Öğrenci Topluluğu – New Year Bazaar
@@ -1437,7 +1437,7 @@ LOCATION:İşletme Fakültesi Havuz Başı
 END:VEVENT
 BEGIN:VEVENT
 UID:Dg5WF4LiZgA-2026-12-29@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261229T140000
 DTEND;TZID=Europe/Istanbul:20261229T160000
 SUMMARY:Kalite Öğrenci Topluluğu – Coca-Cola İçecek Teknik Gezisi
@@ -1446,7 +1446,7 @@ URL:https://www.instagram.com/p/Dg5WF4LiZgA/
 END:VEVENT
 BEGIN:VEVENT
 UID:DhQkW7KNuD4-2026-12-29@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20261229T170000
 DTEND;TZID=Europe/Istanbul:20261229T190000
 SUMMARY:Çizgi Film ve Animasyon Öğrenci Topluluğu – Drink & Draw Etkinliği
@@ -1456,7 +1456,7 @@ LOCATION:Hungry Dog
 END:VEVENT
 BEGIN:VEVENT
 UID:DgZ9JhDirGX-2027-01-24@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;TZID=Europe/Istanbul:20270124T180000
 DTEND;TZID=Europe/Istanbul:20270124T200000
 SUMMARY:Uluslararası Sürdürülebilir Kalkınma Öğrenci Topluluğu – Quiz Night
@@ -1466,7 +1466,7 @@ LOCATION:J.No24
 END:VEVENT
 BEGIN:VEVENT
 UID:DhXvWNTSqnr-2027-01-25@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Genç Girişimciler Öğrenci Topluluğu – Winter Camp Eğitim Programı
@@ -1476,7 +1476,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DhXvWNTSqnr-2027-02-05@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Genç Girişimciler Öğrenci Topluluğu – Winter Camp Eğitim Programı
@@ -1486,7 +1486,7 @@ LOCATION:Online
 END:VEVENT
 BEGIN:VEVENT
 UID:DhYMHaUgcUw-2027-02-14@iyte-takvim
-DTSTAMP:20261226T011323Z
+DTSTAMP:20261226T022911Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:⏳ Son tarih: Kalite Öğrenci Topluluğu – Unilever Future Leaders Programme Başvurusu
