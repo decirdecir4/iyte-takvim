@@ -19,6 +19,8 @@ from universiteler import ANA_RENK, BY_SLUG, UNIVERSITELER, adlar, dizin, tema_c
 
 KOK = Path(__file__).resolve().parent
 SITE = KOK / "site"
+# Türkçe harf, benzediği harfin hemen ardından gelir ("Özyeğin", "Orta Doğu"dan sonra)
+TR_SIRA = {ord(k): v + "~" for k, v in zip("ÇĞİÖŞÜçğıöşü", "CGIOSUcghosu")}
 
 # Açıklamalardaki telefon numaraları sitede yayımlanmaz
 TELEFON = re.compile(r"(?<!\d)(?:\+?90[\s.-]*)?\(?0?\s*5\d{2}\)?[\s.-]*\d{3}[\s.-]*\d{2}[\s.-]*\d{2}(?!\d)")
@@ -155,7 +157,7 @@ def hepsini_birlestir(yukler):
         "turler": TUR_RENK,
         "hesaplar": hesaplar,
         "universiteler": sorted(({"slug": u["slug"], "kisa": u["kisa"], "ad": u["ad"], "renk": u["ornek"], "rozet": u.get("rozet"), "logo": logo_yolu(u["slug"])}
-                                 for u in (BY_SLUG[y["site"]["slug"]] for y in yukler)), key=lambda u: u["ad"].replace("İ", "I")),
+                                 for u in (BY_SLUG[y["site"]["slug"]] for y in yukler)), key=lambda u: u["ad"].translate(TR_SIRA)),
         "etkinlikler": sorted(etkinlikler.values(), key=lambda e: (e["tarih"], e.get("saat") or "99")),
         "bugun": max((y["bugun"] for y in yukler), default=None),
         "tarama": {"tarih": son, "profil": sum(t["profil"] for t in guncel), "yeni_gonderi": sum(t["yeni_gonderi"] for t in guncel),
