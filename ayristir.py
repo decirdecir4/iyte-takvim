@@ -51,8 +51,10 @@ KISA_INGILIZCE = {"jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep",
 # Geçmişe dönük anlatım: "gerçekleştirdik", "kareler", "teşekkür ederiz" ...
 GECMIS = re.compile(r"ger[çc]ekle[şs]tirdik|tamamlad[ıi]k|a[ğg][ıi]rlad[ıi]k|d[üu]zenledik|kat[ıi]ld[ıi]k|izledik|"
                     r"ya[şs]ad[ıi]k|imza att[ıi]k|nas[ıi]l ge[çc]ti|kareler|geride kald[ıi]|geriye kalanlar|"
-                    r"te[şs]ekk[üu]r ederiz|te[şs]ekk[üu]rler|kutlu olsun", re.I)
-SON_TARIH = re.compile(r"kadar|son\s+ba[sş]vuru|son\s+kay[ıi]t|deadline|son\s+g[üu]n(?!ler)", re.I)
+                    r"te[şs]ekk[üu]r ederiz|te[şs]ekk[üu]rler|kutlu olsun|"
+                    r"thank(?:s| you)[^.!\n]{0,30} for (?:joining|coming|attending|being|your participation)|"
+                    r"\bwe had (?:so|such|a)\b|\brecap\b|throwback|came together|\bwe hosted\b", re.I)
+SON_TARIH = re.compile(r"kadar|son\s+ba[sş]vuru|son\s+kay[ıi]t|deadline|son\s+g[üu]n(?!ler)|\buntil\b|\bdue\b|last\s+day|apply\s+by", re.I)
 # "akşama kadar orada olacağız" gibi gün içi süre ifadeleri son tarih değildir
 GUN_ICI_KADAR = re.compile(r"(?:ak[sş]am|sabah|gece|[öo][gğ]len|ak[sş]amüstü)\w*\s+kadar|saat\s*\d{1,2}[:.]?\d{0,2}\s*'?\w*\s+kadar", re.I)
 
@@ -61,11 +63,13 @@ GUN_DESEN = "|".join(sorted(GUNLER, key=len, reverse=True))
 EK = r"(?:['’]?\w{0,4})"  # Aralık'ta, aralıkta, 25'inde
 
 # Baştaki sayı "Summit’26, 16 Aralık"taki yıl ya da "20.00 – 26 Aralık"taki dakika olamaz
-R_GUN_AY = re.compile(rf"(?<!\w['’])(?<!\d[.:])\b(\d{{1,2}}){EK}\s*(?:(?:-|–|—|,|/|ve|and|&)\s*(\d{{1,2}}){EK}\s*)?({AY_DESEN}){EK}\b(?:\s+(\d{{4}}))?", re.I)
+R_GUN_AY = re.compile(rf"(?<!\w['’])(?<!\d[.:])\b(\d{{1,2}}){EK}\s*(?:(?:-|–|—|,|/|ve|and|&)\s*(\d{{1,2}}){EK}\s*)?(?:of\s+)?({AY_DESEN}){EK}\b(?:\s+(\d{{4}}))?", re.I)
 R_AY_GUN = re.compile(rf"\b({AY_DESEN})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?\b(?![.:]\d)(?:,?\s+(\d{{4}}))?", re.I)
 R_SAYISAL = re.compile(r"(?<![\d:.])(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?(?![\d:])")
-R_SAAT = re.compile(r"(?:saat\s*|⏰|🕐|🕑|🕒|🕓|🕔|🕕|🕖|🕗|🕘|🕙|🕚|🕛|time:?\s*)?(?<![\d./])([01]?\d|2[0-3])[:.]([0-5]\d)(?![\d./])(?:\s*[-–]\s*([01]?\d|2[0-3])[:.]([0-5]\d))?", re.I)
+R_SAAT = re.compile(r"(?:saat\s*|⏰|🕐|🕑|🕒|🕓|🕔|🕕|🕖|🕗|🕘|🕙|🕚|🕛|time:?\s*)?(?<![\d./])([01]?\d|2[0-3])[:.]([0-5]\d)(?!\d|[./]\d)(?:\s*[-–]\s*([01]?\d|2[0-3])[:.]([0-5]\d))?", re.I)
 R_SAAT_BASI = re.compile(r"\bsaat\s*:?\s*([01]?\d|2[0-3])\s*['’]\s*[dt][ea]\b", re.I)  # "saat 14'te"
+R_OGLEDEN_SONRA = re.compile(r"\s*([ap])\.?m\b", re.I)  # "7:30 PM"
+R_SAAT_AMPM = re.compile(r"(?<![\d.:/])(1[0-2]|0?[1-9])(?:\s*[-–]\s*(1[0-2]|0?[1-9]))?\s*([ap])\.?m\b", re.I)  # "8pm", "7-9 PM"
 R_SAAT_IPUCU = re.compile(r"saat|time|[⏰🕐-🕧]", re.I)
 # "25 Aralık Cuma, 20.00 – 26 Aralık Cumartesi, 08.00": gece yarısını geçen tek etkinlik
 R_GECE_ASAN = re.compile(rf"(?:{GUN_DESEN}|[\s,|'’]|g[üu]n[üu]|saat|\d{{4}})*\d{{1,2}}[.:]\d{{2}}\s*[-–—]\s*$", re.I)
@@ -186,6 +190,12 @@ def tarihleri_bul(metin, gonderi):
     return bulunan
 
 
+def _24(saat, ap):
+    """12'lik saati 24'lüğe çevirir. ap: "a", "p" ya da None (zaten 24'lük)"""
+    s = int(saat)
+    return s if not ap or s > 12 else s % 12 + (12 if ap.lower() == "p" else 0)
+
+
 def saat_bul(metin, konum=None):
     """Tarihle aynı satırdaki saat önce gelir; yoksa ⏰/"saat" ipuçlu ya da aralık olan en yakın saat."""
     bas = metin.rfind("\n", 0, konum) + 1 if konum is not None else -1
@@ -194,12 +204,23 @@ def saat_bul(metin, konum=None):
     adaylar = []
     for m in [*R_SAAT.finditer(metin), *R_SAAT_BASI.finditer(metin)]:
         tam = m.re is R_SAAT_BASI
-        baslangic = f"{int(m.group(1)):02d}:{'00' if tam else m.group(2)}"
-        bitis = f"{int(m.group(3)):02d}:{m.group(4)}" if not tam and m.group(3) else None
+        ek = None if tam else R_OGLEDEN_SONRA.match(metin, m.end())
+        ap = ek and ek.group(1)
+        baslangic = f"{_24(m.group(1), ap):02d}:{'00' if tam else m.group(2)}"
+        bitis = f"{_24(m.group(3), ap):02d}:{m.group(4)}" if not tam and m.group(3) else None
+        if bitis and ap and bitis < baslangic:  # "11:00-1:30 PM" öğleden önce başlar
+            baslangic = f"{_24(m.group(1), 'a'):02d}:{m.group(2)}"
         ipucu = bool(R_SAAT_IPUCU.search(metin[max(0, m.start() - 3):m.start(1)]))
         ayni_satir = konum is not None and bas <= m.start() < son
         uzaklik = abs(m.start() - konum) if konum is not None else 0
         adaylar.append((not ayni_satir, not (ipucu or bitis), not ipucu, uzaklik, baslangic, bitis))
+    for m in R_SAAT_AMPM.finditer(metin):
+        ap = m.group(3)
+        baslangic, bitis = f"{_24(m.group(1), ap):02d}:00", f"{_24(m.group(2), ap):02d}:00" if m.group(2) else None
+        if bitis and bitis < baslangic:
+            baslangic = f"{_24(m.group(1), 'a'):02d}:00"
+        ayni_satir = konum is not None and bas <= m.start() < son
+        adaylar.append((not ayni_satir, False, False, abs(m.start() - konum) if konum is not None else 0, baslangic, bitis))
     if not adaylar:
         return None, None
     en = min(adaylar, key=lambda x: x[:4])

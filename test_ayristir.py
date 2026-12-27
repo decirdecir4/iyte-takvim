@@ -170,6 +170,13 @@ cd.isle("x", z("2026-12-25T02:00"), sahte_topla); cd.isle("x", z("2026-12-26T02:
 kayit = json.loads((gecici / "gonderiler.json").read_text(encoding="utf-8"))
 iyi = sorulan_ == [["a", "b", "c", "d"], ["a"], ["a", "b", "c", "d"]] and list(kayit["gonderiler"]) == ["K1"] and kayit["gonderiler"]["K1"]["hesap_adi"] == "A"; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "günlük/haftalık ayrımı:", sorulan_)
+eski_dizin, cd.dizin = cd.dizin, lambda s: gecici / s
+for s_, t_z in (("a1", "2026-12-26T05:00"), ("a2", "2026-12-25T05:00")):
+    (gecici / s_).mkdir(); (gecici / s_ / "durum.json").write_text(json.dumps({"son_tarama": t_z}), encoding="utf-8")
+cik_ = [u["slug"] for u in cd.bu_gece([{"slug": s_} for s_ in ("a1", "a2", "y1", "y2", "y3")])]
+cd.dizin = eski_dizin
+iyi = cik_ == ["a2", "a1", "y1", "y2"]; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "en çok bekleyen önce, yeni üniversiteler gecede iki:", cik_)
 
 # Ana sayfa: üniversiteler birleşir, topluluk adında üniversite yazar
 import takvim_olustur as to, universiteler as un
@@ -196,6 +203,11 @@ for ad_, metin_, bek_ in [
     ("yılın son günleri son tarih değil", "25 Aralık Cuma saat 20:00’de yemek, yılın son günlerine yakışır\n📍 Mekan: Varuna", [("12-25", "20:00", "Varuna", "etkinlik")]),
     ("yer satırında tarih", "Workshop\n📍 27 Aralık Pazar\nsaat 15.00", [("12-27", "15:00", None, "etkinlik")]),
     ("tek satırda hepsi", "Süsleme\n📍 D315 | 🗓️ 27 Aralık | 🕔 17:00", [("12-27", "17:00", "D315", "etkinlik")]),
+    ("İngilizce öğleden sonra", "Workshop\n29 December Tuesday\n⏰ 7:30 PM\n📍 AB1 Room 105", [("12-29", "19:30", "AB1 Room 105", "etkinlik")]),
+    ("İngilizce 8pm", "Concert on 30th of December, 8pm\nVenue: Garden", [("12-30", "20:00", "Garden", "etkinlik")]),
+    ("öğlen aralığı", "Brunch event December 30 11-1 pm", [("12-30", "11:00", None, "etkinlik")]),
+    ("noktayla biten saat + son tarih", "Deadline: January 3, 23:59. Apply now!", [("01-03", "23:59", None, "son-tarih")]),
+    ("İngilizce geçmiş anlatım", "We had so much fun at our December 19 movie night, thank you for joining!", []),
     ("derslik", "24 Aralık 2026 Perşembe günü saat 13:05’te C-604’te gerçekleşecek oturum", [("12-24", "13:05", "C-604", "etkinlik")]),
 ]:
     cik_ = oku(metin_); iyi = cik_ == bek_; ok += iyi; toplam += 1

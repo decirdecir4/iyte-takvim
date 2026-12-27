@@ -19,7 +19,7 @@ bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
 - Üniversiteler ve renkleri: `universiteler.py`. Yeni üniversite: listeye bir satır + `veri/<slug>/topluluklar.tsv`.
 - İYTE Apify ile okunur (aşağıda). Ötekiler `cek_diger.py` ile Instagram'ın ücretsiz resmî API'sinden okunur; Apify kullanılmaz.
 - Okunamayan kişisel hesaplar `veri/<slug>/durum.json` içinde `okunamayan` listesindedir; haftada bir yeniden denenir.
-- Yeni üniversitenin sayfası ilk başarılı taramadan sonra kendiliğinden açılır.
+- Yeni üniversitenin sayfası ilk başarılı taramadan sonra kendiliğinden açılır. Hesaba bir anda yük binmesin diye gecede en fazla iki yeni üniversite, listedeki sırayla katılır (`cek_diger.py`: `YENI_UNI`).
 
 ## Nasıl çalışır?
 

@@ -154,7 +154,7 @@ def hepsini_birlestir(yukler):
         "olusturulma": max((y["olusturulma"] or "" for y in yukler), default=None),
         "turler": TUR_RENK,
         "hesaplar": hesaplar,
-        "universiteler": sorted(({"slug": u["slug"], "kisa": u["kisa"], "ad": u["ad"], "renk": u["ornek"], "logo": logo_yolu(u["slug"])}
+        "universiteler": sorted(({"slug": u["slug"], "kisa": u["kisa"], "ad": u["ad"], "renk": u["ornek"], "rozet": u.get("rozet"), "logo": logo_yolu(u["slug"])}
                                  for u in (BY_SLUG[y["site"]["slug"]] for y in yukler)), key=lambda u: u["ad"].replace("İ", "I")),
         "etkinlikler": sorted(etkinlikler.values(), key=lambda e: (e["tarih"], e.get("saat") or "99")),
         "bugun": max((y["bugun"] for y in yukler), default=None),
@@ -196,7 +196,7 @@ def universiteler_sayfasi(yukler, klasor):
     takvim = (KOK / "sablon.html").read_text(encoding="utf-8")
     bugun = max((y["bugun"] or "" for y in yukler), default="")
     liste = [{**{k: BY_SLUG[y["site"]["slug"]][k] for k in ("slug", "kisa", "ad", "sehir", "ara", "ornek")},
-              "logo": logo_yolu(y["site"]["slug"]), "topluluk": len(y["hesaplar"]), "yaklasan": sum(e["tarih"] >= bugun for e in y["etkinlikler"])} for y in yukler]
+              "rozet": BY_SLUG[y["site"]["slug"]].get("rozet"), "logo": logo_yolu(y["site"]["slug"]), "topluluk": len(y["hesaplar"]), "yaklasan": sum(e["tarih"] >= bugun for e in y["etkinlikler"])} for y in yukler]
     klasor.mkdir(parents=True, exist_ok=True)
     (klasor / "index.html").write_text(doldur((KOK / "sablon_universiteler.html").read_text(encoding="utf-8"), {
         "/*__STIL__*/": re.search(r"<style>(.*?)</style>", takvim, re.S).group(1).replace("/*__TEMA__*/", tema_css(ANA_RENK)),

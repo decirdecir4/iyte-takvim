@@ -6,6 +6,7 @@
  - Meta saatte yaklaşık 200 isteğe izin verir. Sınıra yaklaşınca beklenir, süre dolarsa kalanlar ertesi gece okunur.
    API her hesabın en yeni 12 gönderisini verdiği için atlanan bir gece kayıp yaratmaz.
  - Meta erişimi engellerse (hesap onayı, geçersiz anahtar) ilk cevapta durulur, kalan üniversiteler sorulmaz.
+ - Listeye eklenen yeni üniversiteler gecede en fazla YENI_UNI kadar katılır; sayfaları o tarama bitince açılır.
  - Yalnızca işletme/içerik üreticisi hesapları okunabilir; kişisel hesaplar durum.json'da "okunamayan" olarak durur.
 Veri: veri/<slug>/gonderiler.json, durum.json, son_tarama.json
 """
@@ -20,6 +21,7 @@ from universiteler import UNIVERSITELER, adlar, bilinen_son_gonderi, dizin, taki
 
 ILK_PENCERE = timedelta(days=30)   # bundan eski gönderiler alınmaz
 HATA = KOK / "diger_hata.txt"      # depoya girmez (.gitignore)
+YENI_UNI = 2                        # hesap birden yüklenmesin diye bir gecede ilk kez taranacak üniversite sayısı
 SURE = 4 * 3600                    # bütün üniversiteler için toplam bekleme sınırı (saniye)
 
 
@@ -45,6 +47,13 @@ def siradaki_hesaplar(hesaplar, durum, simdi):
     once = {h: i for i, h in enumerate(durum.get("yetismeyen", []))}
     sira = gunluk + kalan if haftalik else gunluk
     return sorted(sira, key=lambda h: once.get(h, len(once))), haftalik
+
+
+def bu_gece(uniler):
+    """Taranmış olanlar en uzun süredir bekleyenden başlar (süre yetmezse hep aynıları kalmasın), sonra sıradaki yeni üniversiteler."""
+    son = {u["slug"]: oku(dizin(u["slug"]) / "durum.json", {}).get("son_tarama", "") for u in uniler}
+    eski = sorted((u for u in uniler if son[u["slug"]]), key=lambda u: son[u["slug"]])
+    return eski + [u for u in uniler if not son[u["slug"]]][:YENI_UNI]
 
 
 def isle(slug, simdi, topla):
@@ -105,8 +114,12 @@ def main():
     if engel:
         hatalar.append(f"Meta erişimi engelledi, tarama yapılmadı: {engel}")
         print(hatalar[-1], flush=True)
-    for u in UNIVERSITELER:
-        if u["slug"] == "iyte" or engel or (tek and u["slug"] != tek):
+    uniler = [u for u in UNIVERSITELER if u["slug"] != "iyte"]
+    for u in [u for u in uniler if u["slug"] == tek] if tek else bu_gece(uniler):
+        if engel:
+            break
+        if time.time() + ci.BEKLEME >= bitis:
+            print(f"{u['slug']}: gecelik süre doldu, yarın önce bu okunacak", flush=True)
             continue
         try:
             isle(u["slug"], datetime.now(TR), lambda hs: ci.topla(hs, token, bitis=bitis))

@@ -49,7 +49,7 @@ function ciz() {
   const ham = $("#ara").value.trim(), kelimeler = norm(ham).split(/\s+/).filter(Boolean);
   const sonuc = LISTE.filter(u => kelimeler.every(k => u._ara.includes(k)));
   secim = 0;
-  $("#liste").innerHTML = sonuc.map((u, i) => `<li><a href="/${esc(u.slug)}/" class="${ham && !i ? "secili" : ""}" style="--u:${esc(u.ornek)}">${u.logo ? `<span class="logo"><img src="${esc(u.logo)}" alt=""></span>` : `<span class="logo yazi">${esc(u.kisa)}</span>`}<span><b>${esc(u.ad)}</b><small>${esc(u.kisa)} · ${esc(u.sehir)} · ${u.topluluk} topluluk</small></span><span class="yak"><b>${u.yaklasan}</b>yaklaşan</span></a></li>`).join("") ||
+  $("#liste").innerHTML = sonuc.map((u, i) => `<li><a href="/${esc(u.slug)}/" class="${ham && !i ? "secili" : ""}" style="--u:${esc(u.ornek)}">${u.logo ? `<span class="logo"><img src="${esc(u.logo)}" alt=""></span>` : `<span class="logo yazi">${esc(u.rozet || u.kisa)}</span>`}<span><b>${esc(u.ad)}</b><small>${esc(u.kisa)} · ${esc(u.sehir)} · ${u.topluluk} topluluk</small></span><span class="yak"><b>${u.yaklasan}</b>yaklaşan</span></a></li>`).join("") ||
     `<li class="bos">“${esc(ham)}” henüz sistemde yok.</li>`;
 }
 $("#ara").oninput = ciz;

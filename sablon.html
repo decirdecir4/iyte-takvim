@@ -552,7 +552,7 @@ function turPanelCiz() {
 }
 // Ana sayfada bir de üniversite kutusu var; ikisi de aynı biçimde açılıp kapanır
 const uniler = VERI.universiteler || [];
-const logo = u => u.logo ? `<span class="logo"><img src="${esc(u.logo)}" alt=""></span>` : `<span class="logo yazi">${esc(u.kisa)}</span>`;
+const logo = u => u.logo ? `<span class="logo"><img src="${esc(u.logo)}" alt=""></span>` : `<span class="logo yazi">${esc(u.rozet || u.kisa)}</span>`;
 function uniPanelCiz() {
   const bugun = iso(new Date());
   $("#uniPanel").innerHTML = uniler.map(u =>
