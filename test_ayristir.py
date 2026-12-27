@@ -250,9 +250,10 @@ import os
 gercek_son, eski_anahtar = cd.son_engel, os.environ.get("INSTAGRAM_TOKEN")
 ci._iste, gu.site_kur, cd.HATA, os.environ["INSTAGRAM_TOKEN"] = engelli_iste, (lambda: None), gecici / "hata.txt", "x"
 cik_ = [engel_gecesi(False), engel_gecesi(True)]
+os.environ["UNIVERSITE"] = "ege"; engel_gecesi(False); tek_ = [s["fields"].split("(")[1].split(")")[0] for s in istekler]; del os.environ["UNIVERSITE"]
 ci._iste = gercek_iste
 os.environ.pop("INSTAGRAM_TOKEN") if eski_anahtar is None else os.environ.update(INSTAGRAM_TOKEN=eski_anahtar)
-iyi = cik_ == [(1, 1), (0, 1)]; ok += iyi; toplam += 1
+iyi = cik_ == [(1, 1), (0, 1)] and tek_ == ["a"]; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "engelde tek istekle durur, karşılaştırma engellendiyse hiç sormaz:", cik_)
 
 print(f"{ok}/{toplam}")

@@ -98,12 +98,15 @@ def main():
     if not token:
         sys.exit("INSTAGRAM_TOKEN yok.")
     bitis, hatalar = time.time() + SURE, []
+    tek = os.environ.get("UNIVERSITE", "").strip()  # elle denemede yalnızca bu üniversite okunur
+    if tek and tek not in {u["slug"] for u in UNIVERSITELER[1:]}:
+        sys.exit(f"Bilinmeyen üniversite: {tek}")
     engel = son_engel(datetime.now(TR))
     if engel:
         hatalar.append(f"Meta erişimi engelledi, tarama yapılmadı: {engel}")
         print(hatalar[-1], flush=True)
     for u in UNIVERSITELER:
-        if u["slug"] == "iyte" or engel:
+        if u["slug"] == "iyte" or engel or (tek and u["slug"] != tek):
             continue
         try:
             isle(u["slug"], datetime.now(TR), lambda hs: ci.topla(hs, token, bitis=bitis))

@@ -15,6 +15,10 @@ on:
         description: "Apify'a sorma (ücretsiz): yalnızca türleri doldur ve siteyi yeniden oluştur"
         type: boolean
         default: false
+      universite:
+        description: "Deneme: yalnızca bu üniversiteyi oku (deu, ege, ieu). Boşsa hepsi"
+        type: string
+        default: ""
 
 permissions:
   contents: write   # güncellenen veriyi depoya kaydetmek için
@@ -51,6 +55,7 @@ jobs:
 
       # Deneme: Instagram'ın resmî API'si aynı gönderileri buluyor mu? Hata verse de siteyi etkilemez.
       - name: Resmî Instagram API'siyle karşılaştır
+        if: ${{ !inputs.universite }}   # küçük denemede Meta'ya fazladan istek gitmesin
         continue-on-error: true
         timeout-minutes: 10
         env:
@@ -104,6 +109,7 @@ jobs:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LLM_MAKS_ISTEK: "60"
+          UNIVERSITE: ${{ inputs.universite }}
         run: |
           python -u cek_diger.py
           if [ -f diger_hata.txt ]; then cat diger_hata.txt; echo "hata=evet" >> "$GITHUB_OUTPUT"; fi
