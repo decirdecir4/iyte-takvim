@@ -194,5 +194,14 @@
     ]
    }
   }
+ },
+ {
+  "zaman": "2026-12-27T03:53+03:00",
+  "sorulan": 116,
+  "okunan": 0,
+  "en_yuksek_kullanim": 0,
+  "yarida_kaldi": "iyte_inovasyon: [200] API access blocked.",
+  "okunamayan": [],
+  "sorunlu": {}
  }
 ]

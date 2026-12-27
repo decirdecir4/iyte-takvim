@@ -2770,5 +2770,23 @@
   "baslik": "Unilever Future Leaders Programme Başvurusu",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
+ },
+ "DhZ9vf9RumW-2027-01-06": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Kartpostal Atölyesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhaHo-8oGS4-2026-12-28": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "IZTECH Inspiring Talks",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhapcxfqsdZ-2026-12-30": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Journal Club Makale Okumaları",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
  }
 }
