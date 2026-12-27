@@ -14,15 +14,17 @@
 .uni-kap .ara input{height:52px;font-size:17px;padding-left:46px;border-radius:11px}
 .uni-kap .ara>i{left:18px;top:18px;width:14px;height:14px}
 .uniler{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
-.uniler a{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:15px 18px;background:var(--panel);border:1.5px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
+.uniler a,.uniler .bekle{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:15px 18px;background:var(--panel);border:1.5px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
 .uniler a:hover,.uniler a.secili{border-color:var(--u);background:color-mix(in srgb,var(--u) 7%,var(--panel))}
+.uniler .bekle{background:color-mix(in srgb,var(--panel) 78%,transparent);border-style:dashed}.uniler .bekle .logo{opacity:.55}.uniler .bekle b{color:var(--muted)}
+.uniler .bekle .yak{padding:5px 11px;border:1.5px solid var(--line);border-radius:99px;font-weight:500}
 .uniler .logo{--c:var(--u);width:84px;height:58px;padding:3px;border-radius:9px}
 .uniler .logo.yazi{font-size:19px}
 .uniler b{display:block;font-size:17px;font-weight:600;line-height:1.25}
 .uniler small{color:var(--muted);font-size:13.5px}
 .uniler .yak{text-align:right;font-size:13.5px;color:var(--muted);line-height:1.25}
 .uniler .yak b{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
-@media (max-width:640px){.uniler a{grid-template-columns:62px minmax(0,1fr) auto;gap:2px 12px;padding:12px}.uniler .logo{width:62px;height:50px}.uniler b{font-size:15.5px}}
+@media (max-width:640px){.uniler a,.uniler .bekle{grid-template-columns:62px minmax(0,1fr) auto;gap:2px 12px;padding:12px}.uniler .logo{width:62px;height:50px}.uniler b{font-size:15.5px}}
 </style>
 </head>
 <body>
@@ -43,13 +45,13 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => (s || "").replace(/I/g,"ı").replace(/İ/g,"i").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i");
 LISTE.forEach(u => { u._ara = norm([u.kisa, u.ad, u.sehir, u.slug, u.ara].join(" ")); });
-LISTE.sort((a, b) => a.ad.localeCompare(b.ad, "tr"));
+LISTE.sort((a, b) => !!a.bekliyor - !!b.bekliyor || a.ad.localeCompare(b.ad, "tr"));
 let secim = 0;
 function ciz() {
   const ham = $("#ara").value.trim(), kelimeler = norm(ham).split(/\s+/).filter(Boolean);
   const sonuc = LISTE.filter(u => kelimeler.every(k => u._ara.includes(k)));
   secim = 0;
-  $("#liste").innerHTML = sonuc.map((u, i) => `<li><a href="/${esc(u.slug)}/" class="${ham && !i ? "secili" : ""}" style="--u:${esc(u.ornek)}">${u.logo ? `<span class="logo"><img src="${esc(u.logo)}" alt=""></span>` : `<span class="logo yazi">${esc(u.rozet || u.kisa)}</span>`}<span><b>${esc(u.ad)}</b><small>${esc(u.kisa)} · ${esc(u.sehir)} · ${u.topluluk} topluluk</small></span><span class="yak"><b>${u.yaklasan}</b>yaklaşan</span></a></li>`).join("") ||
+  $("#liste").innerHTML = sonuc.map((u, i) => `<li><${u.bekliyor ? "div" : "a"} ${u.bekliyor ? `class="bekle"` : `href="/${esc(u.slug)}/" class="${ham && !i ? "secili" : ""}"`} style="--u:${esc(u.ornek)}">${u.logo ? `<span class="logo"><img src="${esc(u.logo)}" alt=""></span>` : `<span class="logo yazi">${esc(u.rozet || u.kisa)}</span>`}<span><b>${esc(u.ad)}</b><small>${esc(u.kisa)} · ${esc(u.sehir)} · ${u.topluluk} topluluk</small></span>${u.bekliyor ? `<span class="yak">Yakında</span></div>` : `<span class="yak"><b>${u.yaklasan}</b>yaklaşan</span></a>`}</li>`).join("") ||
     `<li class="bos">“${esc(ham)}” henüz sistemde yok.</li>`;
 }
 $("#ara").oninput = ciz;

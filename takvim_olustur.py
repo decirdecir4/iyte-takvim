@@ -15,7 +15,7 @@ from datetime import datetime, timedelta
 from html import escape
 from pathlib import Path
 
-from universiteler import ANA_RENK, BY_SLUG, UNIVERSITELER, adlar, dizin, tema_css
+from universiteler import ANA_RENK, BY_SLUG, UNIVERSITELER, adlar, dizin, takip, tema_css
 
 KOK = Path(__file__).resolve().parent
 SITE = KOK / "site"
@@ -199,6 +199,10 @@ def universiteler_sayfasi(yukler, klasor):
     bugun = max((y["bugun"] or "" for y in yukler), default="")
     liste = [{**{k: BY_SLUG[y["site"]["slug"]][k] for k in ("slug", "kisa", "ad", "sehir", "ara", "ornek")},
               "rozet": BY_SLUG[y["site"]["slug"]].get("rozet"), "logo": logo_yolu(y["site"]["slug"]), "topluluk": len(y["hesaplar"]), "yaklasan": sum(e["tarih"] >= bugun for e in y["etkinlikler"])} for y in yukler]
+    # Listeye eklenmiş ama ilk taraması bitmemiş üniversiteler "Yakında" diye görünür, tıklanmaz
+    hazir = {x["slug"] for x in liste}
+    liste += [{**{k: u[k] for k in ("slug", "kisa", "ad", "sehir", "ara", "ornek")}, "rozet": u.get("rozet"), "logo": logo_yolu(u["slug"]),
+               "topluluk": len(takip(u["slug"])), "bekliyor": True} for u in UNIVERSITELER if u["slug"] not in hazir]
     klasor.mkdir(parents=True, exist_ok=True)
     (klasor / "index.html").write_text(doldur((KOK / "sablon_universiteler.html").read_text(encoding="utf-8"), {
         "/*__STIL__*/": re.search(r"<style>(.*?)</style>", takvim, re.S).group(1).replace("/*__TEMA__*/", tema_css(ANA_RENK)),

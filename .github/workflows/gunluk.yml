@@ -16,7 +16,7 @@ on:
         type: boolean
         default: false
       universite:
-        description: "Deneme: yalnızca bu üniversiteyi oku (deu, ege, ieu). Boşsa hepsi"
+        description: "Deneme: yalnızca bu üniversiteyi oku (deu, ege, ...). hicbiri: Instagram'a sorma, yalnızca siteyi yayımla. Boşsa hepsi"
         type: string
         default: ""
 
@@ -87,7 +87,7 @@ jobs:
   # Meta saatte ~200 isteğe izin verdiği için bu iş aralarda bekler, 2-4 saat sürebilir (açık depoda ücretsiz).
   diger:
     needs: yayinla
-    if: ${{ !cancelled() && (needs.yayinla.result == 'success' || github.ref != 'refs/heads/main') }}
+    if: ${{ !cancelled() && inputs.universite != 'hicbiri' && (needs.yayinla.result == 'success' || github.ref != 'refs/heads/main') }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     outputs:
