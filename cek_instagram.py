@@ -33,6 +33,7 @@ PENCERE = timedelta(days=7)  # karşılaştırılan süre
 DUR_KODLARI = {4, 10, 17, 32, 190, 200, 613}  # sınır doldu / izin yok / anahtar geçersiz
 SINIR_KODLARI = {4, 17, 32, 613}              # yalnızca saatlik sınır: beklenince geçer
 DOLULUK = 88                 # saatlik hakkın yüzde kaçı dolunca beklenir
+ENGEL_KODLARI = DUR_KODLARI - SINIR_KODLARI   # beklemekle geçmez; istek göndermeyi bırakmak gerekir
 BEKLEME = 10 * 60            # saniye
 ORTAK_SAHIPLER = ["ieeeiyte.ras", "ieeeiyte.wie", "ieeeiyte.ea", "iztechroboleague",
                   "createchiztech", "gsb_iytegencofis", "gradiakoro"]
@@ -100,6 +101,8 @@ def topla(hesaplar, token, bekle=0.3, bitis=None, uyu=time.sleep):
                 continue
             if e.kod in DUR_KODLARI:
                 bilgi["yarida_kaldi"] = f"{h}: {e}"
+                if e.kod in ENGEL_KODLARI:
+                    bilgi["engel"] = str(e)
                 if bitis:
                     bilgi["kalan"] = sira
                 break

@@ -1,4 +1,4 @@
-# Instagram izninin bitmesine iki hafta kala GitHub bildirimi gönderir. Tarama yapmaz, siteye dokunmaz.
+# Instagram izninin bitmesine iki hafta kala ya da Meta erişimi engelleyince GitHub bildirimi gönderir. Tarama yapmaz, siteye dokunmaz.
 name: İzin uyarısı
 
 on:

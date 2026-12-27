@@ -5,6 +5,7 @@
  - Son 3 ayda paylaşım yapanlar her gece; sessizler ve okunamayanlar yalnızca pazar gecesi sorulur.
  - Meta saatte yaklaşık 200 isteğe izin verir. Sınıra yaklaşınca beklenir, süre dolarsa kalanlar ertesi gece okunur.
    API her hesabın en yeni 12 gönderisini verdiği için atlanan bir gece kayıp yaratmaz.
+ - Meta erişimi engellerse (hesap onayı, geçersiz anahtar) ilk cevapta durulur, kalan üniversiteler sorulmaz.
  - Yalnızca işletme/içerik üreticisi hesapları okunabilir; kişisel hesaplar durum.json'da "okunamayan" olarak durur.
 Veri: veri/<slug>/gonderiler.json, durum.json, son_tarama.json
 """
@@ -20,6 +21,17 @@ from universiteler import UNIVERSITELER, adlar, bilinen_son_gonderi, dizin, taki
 ILK_PENCERE = timedelta(days=30)   # bundan eski gönderiler alınmaz
 HATA = KOK / "diger_hata.txt"      # depoya girmez (.gitignore)
 SURE = 4 * 3600                    # bütün üniversiteler için toplam bekleme sınırı (saniye)
+
+
+class Engel(RuntimeError):
+    """Meta erişimi kapattı: bu gece başka istek gönderilmez."""
+
+
+def son_engel(simdi, yol=KOK / "veri" / "karsilastirma.json"):
+    """Aynı gece biraz önce çalışan İYTE karşılaştırması engele takıldıysa engelin mesajı, yoksa None"""
+    son = (oku(yol, []) or [{}])[-1]
+    if son.get("engel") and simdi - datetime.fromisoformat(son["zaman"]) < timedelta(hours=1):
+        return son["engel"]
 
 
 def siradaki_hesaplar(hesaplar, durum, simdi):
@@ -43,6 +55,8 @@ def isle(slug, simdi, topla):
     hesaplar, ad = takip(slug), adlar(slug)
     sorulacak, haftalik = siradaki_hesaplar(hesaplar, durum, simdi)
     yeni_api, okunamayan, sorunlu, bilgi = topla(sorulacak)
+    if not bilgi["okunan"] and bilgi.get("engel"):
+        raise Engel(f"{slug}: {bilgi['engel']}")
     if not bilgi["okunan"]:
         raise RuntimeError(f"{slug}: hiçbir hesap okunamadı ({bilgi['yarida_kaldi'] or list(sorunlu.items())[:2]})")
 
@@ -75,6 +89,8 @@ def isle(slug, simdi, topla):
           f"{len(sorunlu)} sorunlu, {len(yetismeyen)} sonraki geceye kaldı; {len(yeni)} yeni gönderi", flush=True)
     for h, m in sorunlu.items():
         print(f"  {h}: {m}")
+    if bilgi.get("engel"):  # okunabilenler yukarıda kaydedildi
+        raise Engel(f"{slug}: {bilgi['engel']}")
 
 
 def main():
@@ -82,11 +98,19 @@ def main():
     if not token:
         sys.exit("INSTAGRAM_TOKEN yok.")
     bitis, hatalar = time.time() + SURE, []
+    engel = son_engel(datetime.now(TR))
+    if engel:
+        hatalar.append(f"Meta erişimi engelledi, tarama yapılmadı: {engel}")
+        print(hatalar[-1], flush=True)
     for u in UNIVERSITELER:
-        if u["slug"] == "iyte":
+        if u["slug"] == "iyte" or engel:
             continue
         try:
             isle(u["slug"], datetime.now(TR), lambda hs: ci.topla(hs, token, bitis=bitis))
+        except Engel as h:
+            engel = str(h)
+            hatalar.append(f"Meta erişimi engelledi, tarama durduruldu: {engel}")
+            print(hatalar[-1], flush=True)
         except RuntimeError as h:
             hatalar.append(str(h))
             print(h, flush=True)

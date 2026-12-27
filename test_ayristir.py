@@ -228,5 +228,32 @@ iu.uygula("ac", "m", None, "s", lambda *a: cagri_.append(a)); iu.uygula("kapat",
 iyi = [c[0] for c in cagri_] == ["issues", "issues/5/comments", "issues/5"] and cagri_[0][1]["assignees"] == ["s"]; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "izin: GitHub istekleri")
 
+# Meta engeli: ilk cevapta durulur, öteki üniversiteler sorulmaz; uyarı "geçerli" demez
+for ad_, cik_, bek_ in [
+    ("engel", iu.erisim("t", ist_(kod=200))[0], "engel"), ("geçersiz", iu.erisim("t", ist_(kod=190))[0], "gecersiz"),
+    ("bilinmeyen hata", iu.erisim("t", ist_(kod=2))[0], "bilinmiyor"), ("saatlik sınır engel değil", iu.erisim("t", ist_(kod=4))[0], "bilinmiyor"),
+    ("erişim açık", iu.erisim("t", ist_({}))[0], "acik")]:
+    iyi = cik_ == bek_; ok += iyi; toplam += 1
+    print("✓" if iyi else "✗", "erişim:", ad_, "" if iyi else cik_)
+import guncelle as gu
+istekler = []
+def engelli_iste(yol, sorgu, token):
+    istekler.append(sorgu); raise ci.InstagramHatasi(200, "API access blocked.")
+def engel_gecesi(engel_var):
+    istekler.clear()
+    yol_ = gecici / "karsilastirma.json"
+    yol_.write_text(json.dumps([{"zaman": datetime.now(TR_).isoformat(timespec="minutes"), **({"engel": "[200] x"} if engel_var else {})}]), encoding="utf-8")
+    cd.son_engel = lambda simdi: gercek_son(simdi, yol_)
+    cd.main()
+    return len(istekler), cd.HATA.read_text(encoding="utf-8").count("Meta erişimi engelledi")
+import os
+gercek_son, eski_anahtar = cd.son_engel, os.environ.get("INSTAGRAM_TOKEN")
+ci._iste, gu.site_kur, cd.HATA, os.environ["INSTAGRAM_TOKEN"] = engelli_iste, (lambda: None), gecici / "hata.txt", "x"
+cik_ = [engel_gecesi(False), engel_gecesi(True)]
+ci._iste = gercek_iste
+os.environ.pop("INSTAGRAM_TOKEN") if eski_anahtar is None else os.environ.update(INSTAGRAM_TOKEN=eski_anahtar)
+iyi = cik_ == [(1, 1), (0, 1)]; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "engelde tek istekle durur, karşılaştırma engellendiyse hiç sormaz:", cik_)
+
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)
