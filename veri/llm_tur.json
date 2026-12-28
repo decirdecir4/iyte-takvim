@@ -2794,5 +2794,11 @@
   "baslik": "Journal Club Makale Okumaları",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
+ },
+ "DhdVnYsovcz-2026-12-29": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Yılbaşı Hediye Kartı Atölyesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
  }
 }
