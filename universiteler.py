@@ -3,8 +3,8 @@
  1. Aşağıdaki listeye bir satır ekle.
  2. veri/<slug>/topluluklar.tsv dosyasını oluştur (hesap, ad, son_gonderi; sekmeyle ayrılmış).
  3. İsteğe bağlı: logolar/<slug>.svg (yoksa kısaltması görünür).
- Sayfası ilk taramasından sonra topluluktakvimi.com/<slug> adresinde kendiliğinden açılır. Her gece en fazla
- iki yeni üniversite, listedeki sırayla katılır (cek_diger.py: YENI_UNI).
+ Sayfası ilk taramasından sonra topluluktakvimi.com/<slug> adresinde kendiliğinden açılır. Yeni üniversiteler
+ listedeki sırayla, günde en fazla 150 hesap olacak kadar katılır (cek_diger.py: YENI_HESAP).
 
 rozet: logo yokken küçük kutuda görünen kısaltma (yoksa kisa).
 renk: sayfanın teması, (açık tema, koyu tema). ana = yazı/çerçeve/düğme, acik ve koyu = geçişin iki ucu.

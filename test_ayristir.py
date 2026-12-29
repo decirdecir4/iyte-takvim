@@ -157,26 +157,52 @@ iyi = blg["kalan"] == ["b"] and blg["okunan"] == 1; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "süre yetmezse kalanı bildirir:", blg)
 ci._iste = gercek_iste
 
-# Bir üniversitenin taranması ve kaydı: sessiz ve okunamayanlar haftalık, eski gönderi alınmaz
+# Öteki üniversitelerin taranması: sık/seyrek/sessiz ayrımı, gece-öğlen bölüşümü, günlük yeni hesap sınırı
 import cek_diger as cd
+from datetime import timedelta
 gecici = Path(tempfile.mkdtemp())
-cd.dizin, cd.takip = (lambda s: gecici), (lambda s: ["a", "b", "c", "d"])
-cd.adlar, cd.bilinen_son_gonderi = (lambda s: {h: {"ad": h.upper(), "kisa": []} for h in "abcd"}), (lambda s: {"a": "2026-12-20", "b": "2026-12-20", "c": "2025-01-01"})
-sorulan_ = []
+listeler = {"x": ["a", "b", "c", "d"]}
+cd.dizin, cd.takip = (lambda s: gecici / s), (lambda s: listeler[s])
+cd.adlar = lambda s: {h: {"ad": h.upper(), "kisa": []} for h in listeler[s]}
+bilinen_ = {"a": "2026-12-20", "b": "2026-12-20", "c": "2025-01-01", "d": "2026-11-20"}  # sık, okunamayan, sessiz, seyrek
+cd.bilinen_son_gonderi = lambda s: bilinen_ if s == "x" else {h: "2026-12-24" for h in listeler[s]}
 def sahte_topla(hs):
-    sorulan_.append(list(hs))
-    return ({"K1": gg("K1", "a", "2026-12-24T10:00"), "K2": gg("K2", "a", "2026-10-01T10:00")}, ["b"], {}, {"okunan": 3, "yarida_kaldi": None})
-cd.isle("x", z("2026-12-25T02:00"), sahte_topla); cd.isle("x", z("2026-12-26T02:00"), sahte_topla); cd.isle("x", z("2026-12-28T02:00"), sahte_topla)
-kayit = json.loads((gecici / "gonderiler.json").read_text(encoding="utf-8"))
-iyi = sorulan_ == [["a", "b", "c", "d"], ["a"], ["a", "b", "c", "d"]] and list(kayit["gonderiler"]) == ["K1"] and kayit["gonderiler"]["K1"]["hesap_adi"] == "A"; ok += iyi; toplam += 1
-print("✓" if iyi else "✗", "günlük/haftalık ayrımı:", sorulan_)
-eski_dizin, cd.dizin = cd.dizin, lambda s: gecici / s
-for s_, t_z in (("a1", "2026-12-26T05:00"), ("a2", "2026-12-25T05:00")):
-    (gecici / s_).mkdir(); (gecici / s_ / "durum.json").write_text(json.dumps({"son_tarama": t_z}), encoding="utf-8")
-cik_ = [u["slug"] for u in cd.bu_gece([{"slug": s_} for s_ in ("a1", "a2", "y1", "y2", "y3")])]
-cd.dizin = eski_dizin
-iyi = cik_ == ["a2", "a1", "y1", "y2"]; ok += iyi; toplam += 1
-print("✓" if iyi else "✗", "en çok bekleyen önce, yeni üniversiteler gecede iki:", cik_)
+    return ({"K1": gg("K1", "a", "2026-12-24T10:00"), "K2": gg("K2", "a", "2026-10-01T10:00")}, [h for h in hs if h == "b"], {}, {"okunan": len(hs), "yarida_kaldi": None})
+(gecici / "x").mkdir(); sorulan_ = {}
+for i_ in range(15):
+    s_ = z("2026-12-25T02:00") + timedelta(days=i_)
+    for ogle_ in (False, True):
+        for slug_, hs_ in cd.plan([{"slug": "x"}], s_, ogle_):
+            cd.isle(slug_, hs_, s_, sahte_topla)
+            for h in hs_: sorulan_.setdefault(h, []).append(i_)
+ara_ = {h: {b_ - a_ for a_, b_ in zip(g[1:], g[2:])} for h, g in sorulan_.items()}  # ilk aralık sabit güne oturana kadar kısa olabilir
+kayit = json.loads((gecici / "x" / "gonderiler.json").read_text(encoding="utf-8"))
+iyi = all(g[0] == 0 for g in sorulan_.values()) and sorulan_["a"][:14] == list(range(14)) and ara_["b"] == ara_["c"] == {7} and ara_["d"] == {3} \
+    and list(kayit["gonderiler"]) == ["K1"] and kayit["gonderiler"]["K1"]["hesap_adi"] == "A"; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "sık her gün, seyrek 3 günde, sessiz ve okunamayan haftada bir:", sorulan_)
+# Eski durum.json (hesap başına gün yok): son taramalardan çıkarılır, kimse boşuna yeniden sorulmaz
+(gecici / "x" / "durum.json").write_text(json.dumps({"son_tarama": "2026-12-29T07:00:00+03:00", "son_tam_tarama": "2026-12-27T13:00:00+03:00", "okunamayan": ["b"], "yetismeyen": ["d"]}), encoding="utf-8")
+cik_ = cd.durum_oku("x")["son_sorulan"]
+iyi = cik_ == {"a": "2026-12-29", "b": "2026-12-27", "c": "2026-12-27", "d": "2026-12-27"}; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "eski tarama kaydı çevrilir:", cik_)
+s_ = z("2026-12-30T04:00")
+for ad_, n_, t_z in (("a1", 40, "2026-12-29T05:00:00+03:00"), ("a2", 30, "2026-12-29T04:00:00+03:00"), ("a3", 30, "2026-12-29T06:00:00+03:00"), ("y1", 100, None), ("y2", 50, None), ("y3", 20, None)):
+    listeler[ad_] = [f"{ad_}.{i}" for i in range(n_)]; (gecici / ad_).mkdir()
+    if t_z: (gecici / ad_ / "durum.json").write_text(json.dumps({"son_tarama": t_z, "son_tam_tarama": t_z}), encoding="utf-8")
+un_ = [{"slug": k} for k in ("a1", "a2", "a3", "y1", "y2", "y3")]
+bos_topla = lambda hs: ({}, [], {}, {"okunan": len(hs), "yarida_kaldi": None})
+turlar_ = []
+for saat_, ogle_ in ((0, False), (9, True), (10, True), (24, False), (33, True)):
+    p_ = cd.plan(un_, s_ + timedelta(hours=saat_), ogle_); turlar_.append([(k, len(hs)) for k, hs in p_])
+    for k, hs in p_: cd.isle(k, hs, s_ + timedelta(hours=saat_), bos_topla)
+iyi = turlar_[:3] == [[("a2", 30), ("a1", 40), ("a3", 30), ("y1", 100)], [("y2", 50)], []] and sorted(turlar_[3] + turlar_[4]) == [("a1", 40), ("a2", 30), ("a3", 30), ("y1", 100), ("y2", 50), ("y3", 20)]; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "gece yarısı, öğlen kalanı; günde en çok 150 yeni hesap:", turlar_)
+cd.isle("a1", ["a1.0", "a1.1"], s_, lambda hs: ({}, ["a1.0"], {"a1.1": "geçici"}, {"okunan": 0, "yarida_kaldi": None}))
+d_ = cd.durum_oku("a1"); iyi = d_["okunamayan"] == ["a1.0"] and d_["son_sorulan"]["a1.0"] == "2026-12-30"; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "yalnızca okunamayan hesap çıkan küçük grup hata sayılmaz")
+akis_ = (Path(__file__).parent / ".github" / "workflows" / "gunluk.yml").read_text(encoding="utf-8")
+iyi = akis_.count('cron: "17 9 * * *"') == 1 and akis_.count("github.event.schedule != '17 9 * * *'") == 1 and akis_.count("github.event.schedule == '17 9 * * *'") == 2; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "öğlen saati iş akışında tutarlı (Apify öğlen çalışmaz)")
 
 # Ana sayfa: üniversiteler birleşir, topluluk adında üniversite yazar
 import takvim_olustur as to, universiteler as un
@@ -251,22 +277,29 @@ import guncelle as gu
 istekler = []
 def engelli_iste(yol, sorgu, token):
     istekler.append(sorgu); raise ci.InstagramHatasi(200, "API access blocked.")
-def engel_gecesi(engel_var):
-    istekler.clear()
-    yol_ = gecici / "karsilastirma.json"
-    yol_.write_text(json.dumps([{"zaman": datetime.now(TR_).isoformat(timespec="minutes"), **({"engel": "[200] x"} if engel_var else {})}]), encoding="utf-8")
-    cd.son_engel = lambda simdi: gercek_son(simdi, yol_)
+def engel_gecesi(karsilastirma, tarama="gece", temiz=True):
+    istekler.clear(); os.environ["TARAMA"] = tarama
+    if temiz: cd.ENGEL.unlink(missing_ok=True)
+    (gecici / "veri" / "karsilastirma.json").write_text(json.dumps([karsilastirma]), encoding="utf-8")
     cd.main()
-    return len(istekler), cd.HATA.read_text(encoding="utf-8").count("Meta erişimi engelledi")
+    return len(istekler), cd.HATA.read_text(encoding="utf-8").count("Meta erişimi engelledi") if cd.HATA.exists() else 0
 import os
-gercek_son, eski_anahtar = cd.son_engel, os.environ.get("INSTAGRAM_TOKEN")
-ci._iste, gu.site_kur, cd.HATA, os.environ["INSTAGRAM_TOKEN"] = engelli_iste, (lambda: None), gecici / "hata.txt", "x"
-cik_ = [engel_gecesi(False), engel_gecesi(True)]
-os.environ["UNIVERSITE"] = "ege"; engel_gecesi(False); tek_ = [s["fields"].split("(")[1].split(")")[0] for s in istekler]; del os.environ["UNIVERSITE"]
+eski_ortam = {k: os.environ.get(k) for k in ("INSTAGRAM_TOKEN", "TARAMA", "UNIVERSITE")}
+(gecici / "veri").mkdir()
+for u_ in un.UNIVERSITELER: listeler[u_["slug"]] = ["a"]; (gecici / u_["slug"]).mkdir(exist_ok=True)
+ci._iste, gu.site_kur, cd.HATA, cd.KOK, cd.ENGEL = engelli_iste, (lambda: None), gecici / "hata.txt", gecici, gecici / "veri" / "engel.json"
+os.environ["INSTAGRAM_TOKEN"] = "x"; os.environ.pop("UNIVERSITE", None)
+bu_an = datetime.now(TR_); k_ = lambda t: {"zaman": t.isoformat(timespec="minutes"), "engel": "[200] x"}
+cik_ = [engel_gecesi({"zaman": bu_an.isoformat(timespec="minutes")}), engel_gecesi({}, "ogle", temiz=False), engel_gecesi(k_(bu_an))]
+os.environ["UNIVERSITE"] = "ege"; engel_gecesi({}); tek_ = [s["fields"].split("(")[1].split(")")[0] for s in istekler]
 ci._iste = gercek_iste
-os.environ.pop("INSTAGRAM_TOKEN") if eski_anahtar is None else os.environ.update(INSTAGRAM_TOKEN=eski_anahtar)
-iyi = cik_ == [(1, 1), (0, 1)] and tek_ == ["a"]; ok += iyi; toplam += 1
-print("✓" if iyi else "✗", "engelde tek istekle durur, karşılaştırma engellendiyse hiç sormaz:", cik_)
+for k, v in eski_ortam.items(): os.environ.pop(k, None) if v is None else os.environ.update({k: v})
+iyi = cik_ == [(1, 1), (0, 0), (0, 1)] and tek_ == ["a"]; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "engelde tek istekle durur, öğlen hiç sormaz:", cik_)
+cd.ENGEL.unlink(missing_ok=True); (gecici / "veri" / "karsilastirma.json").write_text(json.dumps([k_(z("2026-12-30T04:10"))]), encoding="utf-8")
+cik_ = [bool(cd.son_engel(z(t), o)) for t, o in (("2026-12-30T13:00", True), ("2026-12-30T13:00", False), ("2026-12-31T04:00", False), ("2026-12-31T13:00", True))]
+iyi = cik_ == [True, False, False, False]; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "engel yalnızca o günü kapatır:", cik_)
 
 print(f"{ok}/{toplam}")
 sys.exit(0 if ok == toplam else 1)

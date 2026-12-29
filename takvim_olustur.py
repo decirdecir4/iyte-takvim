@@ -182,7 +182,7 @@ def sayfa_yaz(yuk, renk, klasor):
     logo = logo_yolu(s["slug"])
     metin = doldur((KOK / "sablon.html").read_text(encoding="utf-8"), {
         "__BASLIK__": escape(f"{s['kisa']} Topluluk Etkinlik Takvimi"),
-        "__OZET__": escape(f"{s['ad']} topluluklarının etkinlikleri tek takvimde: konser, atölye, söyleşi, film gösterimi ve daha fazlası. Her gece güncellenir."),
+        "__OZET__": escape(f"{s['ad']} topluluklarının etkinlikleri tek takvimde: konser, atölye, söyleşi, film gösterimi ve daha fazlası. Her gün güncellenir."),
         "__LOGO__": f'<span class="logo"><img src="{logo}" alt="{escape(s["ad"])} logosu"></span>' if logo else "",
         "__KISA__": escape(s["kisa"]),
         "/*__TEMA__*/": tema_css(renk),

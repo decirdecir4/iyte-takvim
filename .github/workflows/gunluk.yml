@@ -1,7 +1,8 @@
 # Her gece 00.17'de (Türkiye saati) çalışır. Önce İYTE: yeni Instagram gönderilerini Apify'dan çeker,
 # kuralla ayrıştırır, siteyi GitHub Pages'e yayımlar. Sonra öteki üniversiteler (en alttaki "diger" işi):
-# Instagram'ın ücretsiz resmî API'siyle okunur, site ikinci kez yayımlanır; orada sorun olursa İYTE etkilenmez. Son 3 ayda paylaşım yapmamış
-# topluluklara her gece değil, yalnızca pazar geceleri bakılır (maliyeti düşük tutmak için).
+# Instagram'ın ücretsiz resmî API'siyle okunur, site ikinci kez yayımlanır; orada sorun olursa İYTE etkilenmez.
+# Öteki üniversiteler günde iki kez okunur: yaklaşık yarısı gece, kalanı öğlen (öğlen İYTE'ye ve Apify'a dokunulmaz).
+# Son 3 ayda paylaşım yapmamış İYTE topluluklarına her gece değil, yalnızca pazar geceleri bakılır (maliyeti düşük tutmak için).
 # Tarih/saat/yer kurallarla bulunur; yalnızca etkinlik türü ve temiz başlık için Google Gemini'nin
 # ücretsiz sürümü kullanılır (çalışmazsa atlanır). Kimsenin bilgisayarında çalışmaz.
 name: Günlük güncelleme
@@ -9,6 +10,7 @@ name: Günlük güncelleme
 on:
   schedule:
     - cron: "17 21 * * *"  # 21:17 UTC = 00:17 TR (tam saat başı GitHub'da yoğun, gecikiyor)
+    - cron: "17 9 * * *"   # 12:17 TR: yalnızca öteki üniversitelerin kalanı. Saat değişirse aşağıdaki github.event.schedule koşulları da değişmeli
   workflow_dispatch:        # Actions sekmesinden elle de çalıştırılabilir
     inputs:
       apifysiz:
@@ -32,7 +34,7 @@ concurrency:
 # main dışındaki bir dalda çalıştırılırsa yalnızca "diger" işi koşar: tarar, veriyi o dala kaydeder, siteyi yayımlamaz.
 jobs:
   guncelle:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event.schedule != '17 9 * * *'   # öğlen Apify çalışmaz
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -84,10 +86,10 @@ jobs:
       - id: dagit
         uses: actions/deploy-pages@v4
 
-  # Meta saatte ~200 isteğe izin verdiği için bu iş aralarda bekler, 2-4 saat sürebilir (açık depoda ücretsiz).
+  # Meta saatte ~200 isteğe izin verdiği için bu iş aralarda bekler, 1-4 saat sürebilir (açık depoda ücretsiz).
   diger:
     needs: yayinla
-    if: ${{ !cancelled() && inputs.universite != 'hicbiri' && (needs.yayinla.result == 'success' || github.ref != 'refs/heads/main') }}
+    if: ${{ !cancelled() && inputs.universite != 'hicbiri' && (needs.yayinla.result == 'success' || github.event.schedule == '17 9 * * *' || github.ref != 'refs/heads/main') }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     outputs:
@@ -103,6 +105,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Testler
+        run: python test_ayristir.py
+
       - name: Öteki üniversiteleri oku ve siteyi oluştur
         id: tara
         env:
@@ -110,6 +115,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LLM_MAKS_ISTEK: "60"
           UNIVERSITE: ${{ inputs.universite }}
+          TARAMA: ${{ github.event.schedule == '17 9 * * *' && 'ogle' || 'gece' }}
         run: |
           python -u cek_diger.py
           if [ -f diger_hata.txt ]; then cat diger_hata.txt; echo "hata=evet" >> "$GITHUB_OUTPUT"; fi

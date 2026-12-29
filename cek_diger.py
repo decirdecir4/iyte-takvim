@@ -2,71 +2,126 @@
 
     python3 cek_diger.py        # INSTAGRAM_TOKEN gerekir; GEMINI_API_KEY varsa türler de doldurulur
 
- - Son 3 ayda paylaşım yapanlar her gece; sessizler ve okunamayanlar yalnızca pazar gecesi sorulur.
- - Meta saatte yaklaşık 200 isteğe izin verir. Sınıra yaklaşınca beklenir, süre dolarsa kalanlar ertesi gece okunur.
-   API her hesabın en yeni 12 gönderisini verdiği için atlanan bir gece kayıp yaratmaz.
- - Meta erişimi engellerse (hesap onayı, geçersiz anahtar) ilk cevapta durulur, kalan üniversiteler sorulmaz.
- - Listeye eklenen yeni üniversiteler gecede en fazla YENI_UNI kadar katılır; sayfaları o tarama bitince açılır.
+ - Günde iki tarama: gece, o gün sırası gelen hesapların yaklaşık yarısı; öğlen (TARAMA=ogle) kalanların hepsi.
+   Bir üniversite bölünmez. Gece çalışmazsa ya da süresi yetmezse kalanı öğlen kendiliğinden alır.
+ - Son 2 haftada paylaşım yapanlar her gün, son 3 ayda yapanlar 3 günde bir, sessizler ve okunamayanlar haftada bir sorulur.
+ - Meta saatte yaklaşık 200 isteğe izin verir. Sınıra yaklaşınca beklenir, süre dolarsa kalanlar sonraki taramada okunur.
+   API her hesabın en yeni 12 gönderisini verdiği için atlanan bir gün kayıp yaratmaz.
+ - Meta erişimi engellerse (hesap onayı, geçersiz anahtar) ilk cevapta durulur; o günün öğlen taraması da yapılmaz.
+ - Yeni üniversiteler listedeki sırayla, günde en fazla YENI_HESAP hesap olacak kadar katılır; sayfaları o tarama bitince açılır.
  - Yalnızca işletme/içerik üreticisi hesapları okunabilir; kişisel hesaplar durum.json'da "okunamayan" olarak durur.
-Veri: veri/<slug>/gonderiler.json, durum.json, son_tarama.json
+Veri: veri/<slug>/gonderiler.json, durum.json, son_tarama.json; engel olursa veri/engel.json
 """
 import os
 import sys
 import time
-from datetime import datetime, timedelta
+import zlib
+from datetime import date, datetime, timedelta
 
 import cek_instagram as ci
-from guncelle import AKTIF_SURE, KOK, TR, haftalik_mi, oku, yaz
+from guncelle import AKTIF_SURE, KOK, TR, oku, yaz
 from universiteler import UNIVERSITELER, adlar, bilinen_son_gonderi, dizin, takip
 
 ILK_PENCERE = timedelta(days=30)   # bundan eski gönderiler alınmaz
 HATA = KOK / "diger_hata.txt"      # depoya girmez (.gitignore)
-YENI_UNI = 2                        # hesap birden yüklenmesin diye bir gecede ilk kez taranacak üniversite sayısı
-SURE = 4 * 3600                    # bütün üniversiteler için toplam bekleme sınırı (saniye)
+ENGEL = KOK / "veri" / "engel.json"  # son Meta engeli; aynı günün öğlen taraması buna bakar
+YENI_HESAP = 150                    # hesap birden yüklenmesin diye bir günde ilk kez taranacak hesap sayısı
+SIK_SURE = timedelta(days=14)       # son 2 haftada paylaşım yapan hesap her gün sorulur
+SEYREK_GUN, SESSIZ_GUN = 3, 7       # ötekiler kaç günde bir sorulur
+SURE = 4 * 3600                    # bir taramanın toplam süre sınırı (saniye)
 
 
 class Engel(RuntimeError):
     """Meta erişimi kapattı: bu gece başka istek gönderilmez."""
 
 
-def son_engel(simdi, yol=KOK / "veri" / "karsilastirma.json"):
-    """Aynı gece biraz önce çalışan İYTE karşılaştırması engele takıldıysa engelin mesajı, yoksa None"""
-    son = (oku(yol, []) or [{}])[-1]
-    if son.get("engel") and simdi - datetime.fromisoformat(son["zaman"]) < timedelta(hours=1):
-        return son["engel"]
+def son_engel(simdi, ogle=False):
+    """Meta engeli biraz önce (öğlen taraması için: bugün) görüldüyse mesajı, yoksa None"""
+    karsilastirma = (oku(KOK / "veri" / "karsilastirma.json", []) or [{}])[-1]  # aynı gece İYTE karşılaştırması
+    for kayit in (karsilastirma, oku(ENGEL, {})):
+        if kayit.get("engel"):
+            zaman = datetime.fromisoformat(kayit["zaman"])
+            if simdi - zaman < timedelta(hours=1) or ogle and zaman.date() == simdi.date():
+                return kayit["engel"]
+
+
+def durum_oku(slug):
+    """durum.json; hesap başına son sorulma günü yoksa (eski kayıt) son taramalardan çıkarılır"""
+    durum = oku(dizin(slug) / "durum.json", {})
+    durum["son_gonderi"] = {**bilinen_son_gonderi(slug), **durum.get("son_gonderi", {})}
+    if "son_sorulan" not in durum:
+        gun, tam = durum.get("son_tarama", "")[:10], durum.pop("son_tam_tarama", "")[:10]
+        sinir, atla = _gun_once(gun, AKTIF_SURE), set(durum.get("okunamayan", [])) | set(durum.pop("yetismeyen", []))
+        sorulan = {h: gun if durum["son_gonderi"].get(h, "") >= sinir and h not in atla else tam for h in takip(slug)} if gun else {}
+        durum["son_sorulan"] = {h: g for h, g in sorulan.items() if g}
+    return durum
+
+
+def _gun_once(gun, sure):
+    return (date.fromisoformat(gun) - sure).isoformat() if gun else ""
+
+
+def aralik(hesap, durum, bugun):
+    """Bu hesap kaç günde bir sorulur?"""
+    son = durum["son_gonderi"].get(hesap, "")
+    if hesap in durum.get("okunamayan", []) or son < _gun_once(bugun, AKTIF_SURE):
+        return SESSIZ_GUN
+    return 1 if son >= _gun_once(bugun, SIK_SURE) else SEYREK_GUN
 
 
 def siradaki_hesaplar(hesaplar, durum, simdi):
-    """(bu gece sorulacaklar, haftalık tarama mı)"""
-    haftalik = not durum.get("son_tam_tarama") or haftalik_mi(simdi, datetime.fromisoformat(durum["son_tam_tarama"]))
-    sinir = (simdi - AKTIF_SURE).strftime("%Y-%m-%d")
-    okunamayan, son = set(durum.get("okunamayan", [])), durum["son_gonderi"]
-    gunluk = [h for h in hesaplar if son.get(h, "") >= sinir and h not in okunamayan]
-    kalan = [h for h in hesaplar if h not in set(gunluk)]
-    # Geçen gece süre yetmediği için okunamayanlar öne alınır
-    once = {h: i for i, h in enumerate(durum.get("yetismeyen", []))}
-    sira = gunluk + kalan if haftalik else gunluk
-    return sorted(sira, key=lambda h: once.get(h, len(once))), haftalik
+    """Bugün sorulması gerekip henüz sorulmamış hesaplar, en uzun süredir bekleyen önce"""
+    bugun, sorulan = simdi.strftime("%Y-%m-%d"), durum["son_sorulan"]
+
+    def sirasi_mi(h):
+        if h not in sorulan:
+            return True
+        gecen = (date.fromisoformat(bugun) - date.fromisoformat(sorulan[h])).days
+        n = aralik(h, durum, bugun)
+        # Seyrek sorulanlar aynı güne yığılmasın: her hesabın sabit bir günü vardır (kaçarsa n gün dolunca yine sorulur)
+        return gecen >= n or gecen >= 1 and (date.fromisoformat(bugun).toordinal() + zlib.crc32(h.encode())) % n == 0
+    return sorted((h for h in hesaplar if sirasi_mi(h)), key=lambda h: sorulan.get(h, ""))
 
 
-def bu_gece(uniler):
-    """Taranmış olanlar en uzun süredir bekleyenden başlar (süre yetmezse hep aynıları kalmasın), sonra sıradaki yeni üniversiteler."""
-    son = {u["slug"]: oku(dizin(u["slug"]) / "durum.json", {}).get("son_tarama", "") for u in uniler}
-    eski = sorted((u for u in uniler if son[u["slug"]]), key=lambda u: son[u["slug"]])
-    return eski + [u for u in uniler if not son[u["slug"]]][:YENI_UNI]
+def plan(uniler, simdi, ogle=False):
+    """[(slug, sorulacak hesaplar)]: en uzun süredir bekleyen üniversite önce, yeniler sonda. Gece toplamın yarısında durur."""
+    bugun, eski, yeni, yeni_sayi = simdi.strftime("%Y-%m-%d"), [], [], 0
+    bekleyen = []
+    for u in uniler:
+        durum = durum_oku(u["slug"])
+        if durum.get("son_tarama"):
+            eski.append((durum["son_tarama"], u["slug"], siradaki_hesaplar(takip(u["slug"]), durum, simdi)))
+            if durum.get("ilk_tarama") == bugun:
+                yeni_sayi += len(takip(u["slug"]))
+        else:
+            bekleyen.append((u["slug"], takip(u["slug"])))
+    for slug, hesaplar in bekleyen:
+        if yeni_sayi and yeni_sayi + len(hesaplar) > YENI_HESAP:
+            break
+        yeni_sayi += len(hesaplar)
+        yeni.append((slug, hesaplar))
+    hepsi = [(slug, hs) for _, slug, hs in sorted(eski, key=lambda x: x[0]) if hs] + yeni
+    if ogle:
+        return hepsi
+    toplam, secilen, sayi = sum(len(hs) for _, hs in hepsi), [], 0
+    for slug, hs in hepsi:
+        if sayi >= toplam / 2:
+            break
+        secilen.append((slug, hs))
+        sayi += len(hs)
+    return secilen
 
 
-def isle(slug, simdi, topla):
-    """Bir üniversiteyi tarar ve kaydeder. topla: hesap listesi → ci.topla çıktısı (testte sahtesi verilir)."""
+def isle(slug, sorulacak, simdi, topla):
+    """Bir üniversitenin verilen hesaplarını tarar ve kaydeder. topla: hesap listesi → ci.topla çıktısı (testte sahtesi verilir)."""
     d = dizin(slug)
-    durum = oku(d / "durum.json", {})
-    durum["son_gonderi"] = {**bilinen_son_gonderi(slug), **durum.get("son_gonderi", {})}
+    durum, bugun = durum_oku(slug), simdi.strftime("%Y-%m-%d")
     hesaplar, ad = takip(slug), adlar(slug)
-    sorulacak, haftalik = siradaki_hesaplar(hesaplar, durum, simdi)
     yeni_api, okunamayan, sorunlu, bilgi = topla(sorulacak)
     if not bilgi["okunan"] and bilgi.get("engel"):
         raise Engel(f"{slug}: {bilgi['engel']}")
-    if not bilgi["okunan"]:
+    # Küçük grupta yalnızca okunamayan ya da tek tük sorunlu hesap olabilir; bu, tarama hatası değildir
+    if not bilgi["okunan"] and (bilgi["yarida_kaldi"] or len(sorunlu) >= 5):
         raise RuntimeError(f"{slug}: hiçbir hesap okunamadı ({bilgi['yarida_kaldi'] or list(sorunlu.items())[:2]})")
 
     havuz = oku(d / "gonderiler.json", {"gonderiler": {}})
@@ -84,18 +139,20 @@ def isle(slug, simdi, topla):
     havuz["hesaplar"] = {h: ad[h]["ad"] for h in hesaplar}
 
     yetismeyen = sorulacak[sorulacak.index(bilgi["kalan"][0]):] if bilgi.get("kalan") else []
-    sorulan = set(sorulacak) - set(yetismeyen)
+    sorulan = set(sorulacak) - set(yetismeyen) - set(sorunlu)  # geçici hata verenler sonraki taramada yeniden sorulur
     durum["okunamayan"] = sorted((set(durum.get("okunamayan", [])) - sorulan) & set(hesaplar) | set(okunamayan))
-    durum["yetismeyen"] = yetismeyen
+    durum["son_sorulan"] = {h: bugun if h in sorulan else g for h in hesaplar if (g := durum["son_sorulan"].get(h, "")) or h in sorulan}
+    durum.setdefault("ilk_tarama", durum["son_tarama"][:10] if durum.get("son_tarama") else bugun)
     durum["son_tarama"] = simdi.isoformat(timespec="seconds")
-    if haftalik and not yetismeyen:
-        durum["son_tam_tarama"] = durum["son_tarama"]
     durum["son_gonderi"] = dict(sorted(durum["son_gonderi"].items()))
     yaz(d / "gonderiler.json", havuz)
     yaz(d / "durum.json", durum)
-    yaz(d / "son_tarama.json", {"tarih": simdi.strftime("%Y-%m-%d"), "profil": bilgi["okunan"], "kodlar": yeni})
+    onceki = oku(d / "son_tarama.json", {})
+    if onceki.get("tarih") != bugun:  # aynı gün ikinci kez okunduysa sayılar toplanır
+        onceki = {"profil": 0, "kodlar": []}
+    yaz(d / "son_tarama.json", {"tarih": bugun, "profil": onceki["profil"] + bilgi["okunan"], "kodlar": onceki["kodlar"] + yeni})
     print(f"{slug}: {len(sorulacak)} hesap soruldu, {bilgi['okunan']} okundu, {len(okunamayan)} okunamıyor, "
-          f"{len(sorunlu)} sorunlu, {len(yetismeyen)} sonraki geceye kaldı; {len(yeni)} yeni gönderi", flush=True)
+          f"{len(sorunlu)} sorunlu, {len(yetismeyen)} sonraki taramaya kaldı; {len(yeni)} yeni gönderi", flush=True)
     for h, m in sorunlu.items():
         print(f"  {h}: {m}")
     if bilgi.get("engel"):  # okunabilenler yukarıda kaydedildi
@@ -110,23 +167,29 @@ def main():
     tek = os.environ.get("UNIVERSITE", "").strip()  # elle denemede yalnızca bu üniversite okunur
     if tek and tek not in {u["slug"] for u in UNIVERSITELER[1:]}:
         sys.exit(f"Bilinmeyen üniversite: {tek}")
-    engel = son_engel(datetime.now(TR))
+    ogle = os.environ.get("TARAMA", "").strip() == "ogle"
+    simdi = datetime.now(TR)
+    engel = son_engel(simdi, ogle)
     if engel:
-        hatalar.append(f"Meta erişimi engelledi, tarama yapılmadı: {engel}")
-        print(hatalar[-1], flush=True)
+        mesaj = f"Meta erişimi engelledi, tarama yapılmadı: {engel}"
+        print(mesaj, flush=True)
+        if not ogle:  # gece zaten haber verildi, öğlen ikinci kez hata sayılmaz
+            hatalar.append(mesaj)
     uniler = [u for u in UNIVERSITELER if u["slug"] != "iyte"]
-    for u in [u for u in uniler if u["slug"] == tek] if tek else bu_gece(uniler):
-        if engel:
-            break
+    # Elle denemede o üniversitenin bütün hesapları okunur
+    is_listesi = [] if engel else [(tek, takip(tek))] if tek else plan(uniler, simdi, ogle)
+    print("Bu tarama:", ", ".join(f"{slug} {len(hs)}" for slug, hs in is_listesi) or "sırası gelen hesap yok", flush=True)
+    for slug, hs in is_listesi:
         if time.time() + ci.BEKLEME >= bitis:
-            print(f"{u['slug']}: gecelik süre doldu, yarın önce bu okunacak", flush=True)
+            print(f"{slug}: süre doldu, sonraki taramada önce bu okunacak", flush=True)
             continue
         try:
-            isle(u["slug"], datetime.now(TR), lambda hs: ci.topla(hs, token, bitis=bitis))
+            isle(slug, hs, datetime.now(TR), lambda hs: ci.topla(hs, token, bitis=bitis))
         except Engel as h:
-            engel = str(h)
-            hatalar.append(f"Meta erişimi engelledi, tarama durduruldu: {engel}")
+            yaz(ENGEL, {"zaman": datetime.now(TR).isoformat(timespec="seconds"), "engel": str(h)})
+            hatalar.append(f"Meta erişimi engelledi, tarama durduruldu: {h}")
             print(hatalar[-1], flush=True)
+            break
         except RuntimeError as h:
             hatalar.append(str(h))
             print(h, flush=True)

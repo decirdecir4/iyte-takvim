@@ -19,7 +19,8 @@ bilgilerinden kendi kendine güncellenen bir etkinlik takvimi sitesi oluşturur.
 - Üniversiteler ve renkleri: `universiteler.py`. Yeni üniversite: listeye bir satır + `veri/<slug>/topluluklar.tsv`.
 - İYTE Apify ile okunur (aşağıda). Ötekiler `cek_diger.py` ile Instagram'ın ücretsiz resmî API'sinden okunur; Apify kullanılmaz.
 - Okunamayan kişisel hesaplar `veri/<slug>/durum.json` içinde `okunamayan` listesindedir; haftada bir yeniden denenir.
-- Yeni üniversitenin sayfası ilk başarılı taramadan sonra kendiliğinden açılır. Hesaba bir anda yük binmesin diye gecede en fazla iki yeni üniversite, listedeki sırayla katılır (`cek_diger.py`: `YENI_UNI`).
+- Yeni üniversitenin sayfası ilk başarılı taramadan sonra kendiliğinden açılır. Hesaba bir anda yük binmesin diye yeni üniversiteler listedeki sırayla, günde en fazla 150 hesap olacak kadar katılır (`cek_diger.py`: `YENI_HESAP`).
+- Öteki üniversiteler günde iki kez okunur: o gün sırası gelen hesapların yaklaşık yarısı gece (00.17), kalanı öğlen (12.17); GitHub birkaç saat geciktirebilir. Son 2 haftada paylaşım yapanlar her gün, son 3 ayda yapanlar 3 günde bir, sessizler ve okunamayanlar haftada bir sorulur. Öğlen Apify çalışmaz. Meta engellerse o günün öğlen taraması da yapılmaz.
 
 ## Nasıl çalışır?
 
@@ -99,7 +100,7 @@ Tarihi yalnızca görselde yazan gönderiler kaçar; açıklamada tarih yoksa si
 | `takvim_olustur.py` | Siteyi ve .ics dosyasını üretir |
 | `sablon.html` | Takvim sayfalarının tasarımı |
 | `sablon_universiteler.html` | Üniversite arama sayfası |
-| `.github/workflows/gunluk.yml` | Her gece 00.17 otomasyonu |
+| `.github/workflows/gunluk.yml` | Gece 00.17 (hepsi) ve öğlen 12.17 (öteki üniversitelerin kalanı) otomasyonu |
 | `veri/gonderiler.json` | Biriken tüm gönderiler |
 | `veri/durum.json` | Son tarama ve son haftalık tam tarama zamanı |
 | `veri/son_gonderi.json` | Her topluluğun son gönderi günü (aktif / sessiz ayrımı için) |
