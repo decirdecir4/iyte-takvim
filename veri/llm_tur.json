@@ -575,6 +575,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg7v6ySiFn8-2026-12-20": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "İnorganik Kimya Konferansı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "Dg7xo95ImRP-2026-12-16": {
   "tur": "Atölye & Eğitim",
   "baslik": "Long Live the New Flesh Atölyesi",
@@ -3119,9 +3125,21 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhFpFHqoKwn-2026-12-20": {
+  "tur": "Kermes & Stant",
+  "baslik": "Doğa Filozofu Tanıtım Stantı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhFpX3fjex1-2026-12-20": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Yapay Zeka Günü Programı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhFpXPjIy1h-2026-12-20": {
+  "tur": "Kermes & Stant",
+  "baslik": "Bebar Bilim Topluluğu Tanıtım Stantı",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
@@ -4004,6 +4022,48 @@
  "DheWadtRQLa-2026-12-29": {
   "tur": "Atölye & Eğitim",
   "baslik": "Puzzle Workshop",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhf92cYRNNJ-2027-01-03": {
+  "tur": "Spor",
+  "baslik": "Korumalı Futbol Maçı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhfVtTXNEZ9-2026-12-29": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Mezunlar Buluşması ve Kariyer Söyleşisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhfZ38ToJ-P-2026-12-29": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "CyberPuzzle Etkinliği",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhfu-P0RiGQ-2027-02-14": {
+  "tur": "Başvuru & İlan",
+  "baslik": "IZTECH Quantum Days Bildiri Gönderimi Son Başvuru",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhfu-P0RiGQ-2027-02-27": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "IZTECH Quantum Days 1. Gün",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhfu-P0RiGQ-2027-02-28": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "IZTECH Quantum Days 2. Gün",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhgWgm7yj4v-2026-12-30": {
+  "tur": "Film Gösterimi",
+  "baslik": "How the Grinch Stole Christmas Film ve Quiz Gecesi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  }
