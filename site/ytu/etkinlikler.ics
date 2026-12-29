@@ -1,0 +1,766 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//iyte-takvim//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:YTÜ Topluluk Etkinlikleri
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:DgauCcetL4A-2026-12-02@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261202T160000
+DTEND;TZID=Europe/Istanbul:20261202T180000
+SUMMARY:Müzik Kulübü – Akustik Konserler ve Söyleşi
+DESCRIPTION:En sevilen etkinliklerimizden Akustik Konserleri sizlere sunmaktan gurur duyuyoruz. Sevdiğimiz sanatçılarla hem söyleşi hem de akustik performansların tadını çıkaracağınız bu keyifli buluşmada Mert Çodur\, Melis Karaduman\, Batuhan Kordel ve Grup Destan sahne alacak. 2 Aralık Çarşamba günü yani yarın saat 16.00’da Davutpaşa Kongre Merkezi’nde görüşmek üzere! 💛🍁\n\nhttps://www.instagram.com/p/DgauCcetL4A/
+URL:https://www.instagram.com/p/DgauCcetL4A/
+LOCATION:Davutpaşa Kongre Merkezi
+END:VEVENT
+BEGIN:VEVENT
+UID:DgdHkqcK7Zf-2026-12-02@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Veri Bilimi Kulübü – Kulüp Buluşması
+DESCRIPTION:Organizasyon sağ olsun\, ekip bugün 37 kilo almış olabilir #ytüvbk #yıldıztekniküniversitesi #kulüp #etkinlik #veribilimikulübü\n\nhttps://www.instagram.com/reel/DgdHkqcK7Zf/
+URL:https://www.instagram.com/reel/DgdHkqcK7Zf/
+END:VEVENT
+BEGIN:VEVENT
+UID:DgazzlvoyI8-2026-12-03@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261203T150000
+DTEND;TZID=Europe/Istanbul:20261203T153000
+SUMMARY:Satranç Kulübü – Satranç Turnuvası
+DESCRIPTION:♟️ Yıldız Satranç Kulübü Satranç Turnuvası\n\n📅 3 Aralık Perşembe\n📍 Yıldız Cafe\n🕒 Kayıt: 15.00 – 15.30 | Başlangıç: 15.30\n⏱️ Tempo: 5+3\n\n🏆 Turnuva birincisine ve en iyi kadın oyuncuya sürpriz ödül!\n\n📝 Kayıt formu linki bio’da!\n\nhttps://www.instagram.com/p/DgazzlvoyI8/
+URL:https://www.instagram.com/p/DgazzlvoyI8/
+LOCATION:Yıldız Cafe
+END:VEVENT
+BEGIN:VEVENT
+UID:DgcPmgLs6jc-2026-12-03@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Malzeme Bilimleri Kulübü – ChemSem Konferansı ve Oturumları
+DESCRIPTION:3 Aralık 2026 tarihinde YTÜ KMF Konferans Salonu’nda gerçekleşecek ChemSem’de\; alanında öncü değerli katılımcılarımız\, keyifli atölyeler ve ilham veren oturumlarla dopdolu bir gün bizi bekliyor. 🔬🚀\n\nEtkinliğimiz herkesin katılımına açık\, katılım belgeli ve ücretsizdir.\n\nKayıt linki bio’da! ✨\n\nhttps://www.instagram.com/reel/DgcPmgLs6jc/
+URL:https://www.instagram.com/reel/DgcPmgLs6jc/
+LOCATION:YTÜ KMF Konferans Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DgYMxZYM_Ma-2026-12-03@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:⏳ Son tarih: Malzeme Bilimleri Kulübü – ChemSem Atölyeleri ve Oturumları
+DESCRIPTION:ChemSem etkinliğimizin akışı sizlerle 🌟\n\n3 Aralık Perşembe günü\, ambalaj geliştirme süreçlerinden küresel sürdürülebilirlik perspektifine\, cam endüstrisinden endüstriyel reçine üretimine kadar alanında uzman isimleri ağırlıyoruz.\n\nÖğleden sonra allotropcreative ile “Polimer Döküm Atölyesi: Kendi Charmını Yap” ve gün boyu alevdecamatolyesi ile etkinlik süresince çeşitli atölyeler ile uygulamalı bir deneyim bizleri bekliyor!🎉\n\nDetaylı akış için görseli inceleyebilirsiniz. Hepinizi bilim dolu bu güne bekliyoruz! ✨\n\nhttps://www.instagram.com/p/DgYMxZYM_Ma/
+URL:https://www.instagram.com/p/DgYMxZYM_Ma/
+END:VEVENT
+BEGIN:VEVENT
+UID:DgZ-lK2ttza-2026-12-04@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261204T100000
+DTEND;TZID=Europe/Istanbul:20261204T120000
+SUMMARY:Jeoenformatik Kulübü – Metro Hattı Şantiye Gezisi
+DESCRIPTION:🚇 METRONUN YER ALTINDAKİ HİKÂYESİNİ KEŞFEDİYORUZ!\n\nHer gün kullandığımız metroların\, yerin metrelerce altında nasıl inşa edildiğini hiç merak ettiniz mi?\n\nJeoenformatik Kulübü olarak bu kez rotamızı Altunizade – Bosna Bulvarı Metro Hattı Şantiyesi’ne çeviriyoruz!\n\n4 Aralık Cuma günü gerçekleştireceğimiz teknik gezimizde\, metro inşaatının perde arkasını yerinde görme ve mühendislik çalışmalarını sahada gözlemleme fırsatı bulacağız. 🤩\n\n📅 Tarih: 4 Aralık Cuma\n🕙 Saat: 10.00\n📍 Buluşma: Davutpaşa Kampüsü\n\n⚠️ Şantiye güvenliği nedeniyle kontenjan sınırlıdır. Başvurular arasından seçilen katılımcılara dönüş sağlanacaktır.\n\n🔗 Başvuru linki: Bio’daki bağlantı\n\nhttps://www.instagram.com/p/DgZ-lK2ttza/
+URL:https://www.instagram.com/p/DgZ-lK2ttza/
+LOCATION:Buluşma: Davutpaşa Kampüsü
+END:VEVENT
+BEGIN:VEVENT
+UID:Dgm3VA4EYy1-2026-12-04@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Biyoteknoloji ve Genetik Kulübü – BioVision Ziyareti
+DESCRIPTION:BioVision’da Önemli Ziyaret!\n\n3–4 Aralık tarihlerinde Yıldız Teknik Üniversitesi Kongre Merkezinde gerçekleştirdiğimiz BioVission etkinliğimiz kapsamında\, Sanayi ve Teknoloji Bakanımız Sayın Mehmet Fatih Kacır ve Sayın rektörümüz Prof. Dr. Eyüp Debik’in etkinliğimizi ziyaret etmesinden büyük memnuniyet duyduk.\n\nZiyaret kapsamında biyoinformatik alanında hazırlanan poster sunumlarımızı inceleyen Sayın Bakanımız ve rektörümüz\, öğrencilerimizin bilimsel çalışmalarını yakından görme fırsatı buldu.\n\nBilimsel üretimin\, genç araştırmacıların ve üniversite-sanayi etkileşiminin önemini bir kez daha ortaya koyan bu anlamlı ziyaret\, BioVission’ın bizler için taşıdığı değeri daha da artırdı.\n\nBilime ilgi duyan gençleri bir araya getirmeye ve bilimsel üretimi desteklemeye devam ediyoruz.\n\nBioVision’da \n\nhttps://www.instagram.com/p/Dgm3VA4EYy1/
+URL:https://www.instagram.com/p/Dgm3VA4EYy1/
+LOCATION:Yıldız Teknik Üniversitesi Kongre Merkezi
+END:VEVENT
+BEGIN:VEVENT
+UID:DgVUofNt6w5-2026-12-05@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261205T140000
+DTEND;TZID=Europe/Istanbul:20261205T170000
+SUMMARY:Yabancı Diller ve Çeviri Kulübü – Nörobilim Temelinde Çeviri Sürecinde Stres Yönetimi Atölyesi
+DESCRIPTION:Çeviri sürecindeki zaman baskısı\, yoğun bilişsel yük ve performans kaygısıyla başa çıkmaya hazır mısınız? 🧠✨\nYıldız Teknik Üniversitesi Yabancı Diller ve Çeviri Kulübü olarak\; İstanbul Üniversitesi’nden Dr. Öğr. Üyesi İrem Ceren Doğan ve MSGSÜ’den Doç. Dr. Bengisu Koyuncu eşliğinde “Nörobilim Temelinde Çeviri Sürecinde Stres Yönetimi” atölyesini düzenliyoruz!\nBeynin öğrenme ve stres mekanizmalarını teorik olarak incelerken\; nefes\, dikkat\, odaklanma ve mindfulness uygulamalarıyla stres yönetimi becerilerinizi geliştireceğiniz bu atölyeye çeviri ilgilenen tüm öğrencileri bekliyoruz. 🌿\n📌 Etkinlik Detayları:\n• Tarih: 5 - 6 Aralık 2026 (Cumartesi - Pazar)\n• Saat: 14.00 - 17.00\n• Yer: YTÜ Şevket Erk Konferans Salonu\n• Program: 4 Oturum (Teorik Anlatım + Uygulamalı Farkındalık Etkinlikleri)\n• Kon\n\nhttps://www.instagram.com/p/DgVUofNt6w5/
+URL:https://www.instagram.com/p/DgVUofNt6w5/
+LOCATION:YTÜ Şevket Erk Konferans Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DgcO4LSNczI-2026-12-05@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261205T183000
+DTEND;TZID=Europe/Istanbul:20261205T203000
+SUMMARY:Sky Lab: Bilgisayar Bilimleri Kulübü – Çin Perspektifinden Üniversite Eğitimi ve Yapay Zeka Webineri
+DESCRIPTION:🌏 Üniversite eğitimi ve yapay zeka ekosistemine Çin perspektifinden bakmaya hazır mısın?\n\nMATE × SKYLAB iş birliğiyle düzenlediğimiz webinarımızda\, Çin'deki üniversite eğitiminin dinamiklerini ve yapay zeka ekosisteminin teknoloji dünyasındaki yerini konuşuyoruz.\n\nTsinghua University'de eğitimine devam eden Enver Kürşat Güner ile Çin'in yapay zekâ alanındaki akademik yaklaşımını\, üniversitelerin sunduğu imkânları ve bu ekosistemin geleceğini ele alacağız.\n\n📅 5 Aralık\n🕡 18.30\n💻 Online\n🔗Katılım formu bio'da!\n\nhttps://www.instagram.com/p/DgcO4LSNczI/
+URL:https://www.instagram.com/p/DgcO4LSNczI/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DgVUofNt6w5-2026-12-06@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261206T140000
+DTEND;TZID=Europe/Istanbul:20261206T170000
+SUMMARY:Yabancı Diller ve Çeviri Kulübü – Nörobilim Temelinde Çeviri Sürecinde Stres Yönetimi Atölyesi
+DESCRIPTION:Çeviri sürecindeki zaman baskısı\, yoğun bilişsel yük ve performans kaygısıyla başa çıkmaya hazır mısınız? 🧠✨\nYıldız Teknik Üniversitesi Yabancı Diller ve Çeviri Kulübü olarak\; İstanbul Üniversitesi’nden Dr. Öğr. Üyesi İrem Ceren Doğan ve MSGSÜ’den Doç. Dr. Bengisu Koyuncu eşliğinde “Nörobilim Temelinde Çeviri Sürecinde Stres Yönetimi” atölyesini düzenliyoruz!\nBeynin öğrenme ve stres mekanizmalarını teorik olarak incelerken\; nefes\, dikkat\, odaklanma ve mindfulness uygulamalarıyla stres yönetimi becerilerinizi geliştireceğiniz bu atölyeye çeviri ilgilenen tüm öğrencileri bekliyoruz. 🌿\n📌 Etkinlik Detayları:\n• Tarih: 5 - 6 Aralık 2026 (Cumartesi - Pazar)\n• Saat: 14.00 - 17.00\n• Yer: YTÜ Şevket Erk Konferans Salonu\n• Program: 4 Oturum (Teorik Anlatım + Uygulamalı Farkındalık Etkinlikleri)\n• Kon\n\nhttps://www.instagram.com/p/DgVUofNt6w5/
+URL:https://www.instagram.com/p/DgVUofNt6w5/
+LOCATION:YTÜ Şevket Erk Konferans Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DgkV_22q0dQ-2026-12-07@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261207T113000
+DTEND;TZID=Europe/Istanbul:20261207T170000
+SUMMARY:Uluslararası Öğrenci Kulübü – Startup Day Etkinliği
+DESCRIPTION:Your boarding pass for Startup Day ’26 is here! ⭐️\n\nCheck out the full schedule for a day of founder talks\, networking\, and live pitches on the StarTank stage. \nEvery attendee will also receive a certificate of participation.👀\n\nWhat’s on the agenda:\n• Talks from Emre İstikam\, Şükrü Dinçer\, Akay Beyazay (Startup House)\, and Batu Ülkü (Palmate)\n• Networking & lunch break\n• Live StarTank startup pitches and awards ceremony\n\nEvent Details:\n📅 Date: 7th December\, 2026\n⏰ Time: 11:30 – 17:00\n📍 Location: YTÜ Davutpaşa Campus\, Fen Edebiyat Fakültesi (FEF)\, Prof. Dr. Ahmet Karadeniz Conference Hall\n\nIf you haven’t signed up yet\, grab your spot through the link in our bio! 💙\n\n#uok #internationalstudents #StartupDay26 #ytü #Startank\n\nhttps://www.instagram.com/p/DgkV_22q0dQ/
+URL:https://www.instagram.com/p/DgkV_22q0dQ/
+LOCATION:YTÜ Davutpaşa Campus\, Fen Edebiyat Fakültesi (FEF)\, Prof. Dr. Ahmet Karadeniz Co
+END:VEVENT
+BEGIN:VEVENT
+UID:DgpefaUo4nI-2026-12-08@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261208T130000
+DTEND;TZID=Europe/Istanbul:20261208T160000
+SUMMARY:Biyoteknoloji ve Genetik Kulübü – Biyoinformatik ve Makine Öğrenmesi Eğitimi
+DESCRIPTION:🧬 Biyoinformatik ve makine öğrenmesinin kesiştiği bu eğitimde\, transkriptomik verilerin makine öğrenmesi uygulamalarını birlikte keşfediyoruz!\n\nDr. Öğr. Üyesi Hatice Büşra Lüleci eşliğinde gerçekleşecek eğitimimize hepinizi bekliyoruz!\n\nKatılım formuna biodaki linkten ulaşabilirsiniz✨\n\n📅 8 Aralık Salı\n🕐 13.00 – 16.00\n📍 KMB-302\n\n#BİYOGEN #YTÜ #Biyoinformatik #MakineÖğrenmesi\n\nhttps://www.instagram.com/p/DgpefaUo4nI/
+URL:https://www.instagram.com/p/DgpefaUo4nI/
+LOCATION:KMB-302
+END:VEVENT
+BEGIN:VEVENT
+UID:DgabtzfPXW0-2026-12-09@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261209T160000
+DTEND;TZID=Europe/Istanbul:20261209T180000
+SUMMARY:1002 Şiir ve Masal Kulübü – Tarık Tufan ile Edebiyat Söyleşisi
+DESCRIPTION:Şehrin kalabalığında kendi sesini arayanlara\, kırılganlıkların ve hikâyelerin izini sürenlere...\n\n“Bir şehrin içinde kaç hayat yaşanır?” sorusunun izinde\, kelimelerin\, hikâyelerin ve şehrin görünmeyen hallerinin peşine düşüyoruz.\n\nYazar Tarık Tufan ile gerçekleştireceğimiz söyleşimize tüm edebiyat ve hikâye severleri bekliyoruz.\nEtkinliğimiz dışarıdan katılıma açıktır. Katılım için forma biyografideki linkten ulaşabilirsiniz. 🔗✨\n\n🗓️Tarih: 9 Aralık Çarşamba\n🕖Saat: 16.00\n📍Yer: Prof. Dr. Ahmet Karadeniz Konferans Salonu\nFen Edebiyat Fakültesi\n\nhttps://www.instagram.com/p/DgabtzfPXW0/
+URL:https://www.instagram.com/p/DgabtzfPXW0/
+LOCATION:Prof. Dr. Ahmet Karadeniz Konferans Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DgnWjmFx6OC-2026-12-11@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261211T112000
+DTEND;TZID=Europe/Istanbul:20261211T132000
+SUMMARY:Gıda Kulübü – İklim Değişikliği Çağında Gastronominin Geleceği
+DESCRIPTION:Gastronominin geleceğini\, mutfağın en güçlü isimlerinden biriyle konuşuyoruz! ✨\n\nŞef Somer Sivrioğlu\, “İklim Değişikliği Çağında Gastronominin Geleceği” başlıklı konuşmasıyla 5. Gıdanın Yıldızları’nda bizlerle buluşuyor.\n\nDeğişen dünyada mutfağın dönüşümüne ve sürdürülebilir gastronominin geleceğine birlikte tanıklık etmek için sizi de zirvemize bekliyoruz!\n\n📅 11 Aralık 2026\n⏰ 11:20\n📍 Davutpaşa Kongre Merkezi\n\nhttps://www.instagram.com/p/DgnWjmFx6OC/
+URL:https://www.instagram.com/p/DgnWjmFx6OC/
+LOCATION:Davutpaşa Kongre Merkezi
+END:VEVENT
+BEGIN:VEVENT
+UID:DguhM9QO1kT-2026-12-14@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261214T130000
+DTEND;TZID=Europe/Istanbul:20261214T170000
+SUMMARY:Çocuk ve Eğitim Kulübü – AGS Eğitim Buluşması
+DESCRIPTION:Sadece bir afiş sanıyorsan yanılıyorsun 👀 AGS Eğitim Buluşması için geri sayım başladı\, detaylar aşağıda! \n\n👨‍🏫 Eğitmen Kadromuz:\n Metin Şimşek – Matematik  \n Bulut Vurdum – Eğitim Bilimleri  \n Berk Ekici – Türkçe  \n Alican Demir – Coğrafya  \n Zeynep Salman İçli – Eğitim Bilimleri  \n Aydın Yüce – Tarih  \n Bünyamin Atalay – Eğitim Bilimleri  \n Emre Korcan Demir – Ölçme ve Değerlendirme  \n Emrah Vahap Özkaraca – Mevzuat - Vatandaşlık  \n📍 Yer: Yunus Emre Konferans Salonu\n🗓️ Tarih: 14 Aralık\n⏰ Saat: 13.00 - 17.00  \nKontenjan dolmadan yerini almayı unutma\, biyografideki linkten hemen kayıt olabilirsin! 👇✨\n#YTÜ #YTÜÇEK #AGS #AkademiGirişSınavı #İndeksAkademi EğitimBuluşması YıldızTeknikÜniversitesi KPSS EğitimBilimleri\n\nhttps://www.instagram.com/reel/DguhM9QO1kT/
+URL:https://www.instagram.com/reel/DguhM9QO1kT/
+LOCATION:Eğitmen Kadromuz
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg259bahG_w-2026-12-14@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261214T180000
+DTEND;TZID=Europe/Istanbul:20261214T200000
+SUMMARY:Mentorluk Kulübü – Endüstri Mühendisliği Bölüm Kahvesi
+DESCRIPTION:Kendi bölümünden mezun mentorlarımızla kariyer yolculuğunu\, staj süreçlerini ve merak ettiğin tüm soruları samimi bir kahve eşliğinde konuşmak için masada yerini ayırt. 🌟\n\n📅 Takvim:\n• 14 Aralık | 18.00: Endüstri Mühendisliği — Niche Roof\n• 16 Aralık | 19.00: İşletme ve İktisat — Yıldız Cafe\n• 18 Aralık | 18.00: Makine Mühendisliği — Niche Roof\n\n‼️ Kontenjanlar sınırlı! Kayıt formuna profildeki linkten ulaşabilirsin. Görüşmek üzere!\n\n#ytü #yıldıztekniküniversitesi #ymk #biryıldızlıyasor\n\nhttps://www.instagram.com/reel/Dg259bahG_w/
+URL:https://www.instagram.com/reel/Dg259bahG_w/
+END:VEVENT
+BEGIN:VEVENT
+UID:DgdKBFJo4HQ-2026-12-14@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261214T235900
+DTEND;TZID=Europe/Istanbul:20261215T015900
+SUMMARY:⏳ Son tarih: Sky Lab: Bilgisayar Bilimleri Kulübü – Siber Güvenlik Zirvesi Ekip Başvurusu
+DESCRIPTION:Siber güvenlik dünyasının güncel gelişmelerini ele aldığımız ve sektörün uzman isimlerini katılımcılarımızla buluşturduğumuz SKY DAYS: Siber Güvenlik Zirvesi\, bu yıl 8. kez gerçekleşiyor! 🔐\n\nSen de zirvenin organizasyon sürecinde aktif rol almak\, ekip çalışması deneyimi kazanmak\, yeni insanlarla tanışmak ve kendini hem teknik hem sosyal alanlarda geliştirmek istiyorsan ekibimize katıl! 🚀\n\nSKY DAYS’in bir parçası olmak için bio’daki başvuru formunu doldurmayı unutma!\n\n🗓 Son Başvuru: 14.12.2026 Saat 23.59\n🔗 Başvuru Formu: Bio'da!\n\nhttps://www.instagram.com/p/DgdKBFJo4HQ/
+URL:https://www.instagram.com/p/DgdKBFJo4HQ/
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg47XSKoDWe-2026-12-15@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261215T133000
+DTEND;TZID=Europe/Istanbul:20261215T153000
+SUMMARY:Yapı Kulübü – CoffeeTalks: Kariyerin Rotası
+DESCRIPTION:CoffeeTalks:Kariyerin Rotası\n\nKariyer yolculuklarından ilham alacağımız\, deneyimlerin ve samimi sohbetlerin ön planda olduğu CoffeeTalks serimizin ilk buluşmasıyla karşınızdayız!\n\nKonuğumuz\; daha önce Norma\, Colendi ve Sipay’de CTO ve mühendislik liderliği pozisyonlarında görev alan\, şu anda ise Heltia’da Head of Engineering olarak çalışmalarını sürdüren Erbil Eren!\n\nTeknoloji dünyasındaki deneyimlerini\, kariyer yolculuğunda karşılaştığı dönüm noktalarını ve liderlik tecrübelerini bizlerle paylaşacağı bu keyifli sohbette\; merak ettiğiniz soruları doğrudan Erbil Eren’e yöneltmek için sizleri bekliyoruz.\n\n🗓 Tarih: 15 Aralık Salı\n⏰ Saat: 13.30\n📍 Yer: Davutpaşa Kampüsü İnşaat Fakültesi Seminer Salonu\n\nhttps://www.instagram.com/p/Dg47XSKoDWe/
+URL:https://www.instagram.com/p/Dg47XSKoDWe/
+LOCATION:Davutpaşa Kampüsü İnşaat Fakültesi Seminer Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DgurYwwt0o4-2026-12-15@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261215T160000
+DTEND;TZID=Europe/Istanbul:20261215T180000
+SUMMARY:Gemi ve Denizcilik Kulübü – BWTS ve Separatör Sökme-Takma Eğitimi
+DESCRIPTION:⚓ BWTS ve Separatör Sökme-Takma Eğitimi\n\nGemi ve Denizcilik Kulübü Eğitim Koordinatörlüğü olarak\, Alfa Laval iş birliğiyle BWTS ve Separatör Sökme-Takma Eğitimi gerçekleştiriyoruz!\n\nEğitim kapsamında\, gemi makinelerinde önemli bir yere sahip olan Balast Suyu Arıtma Sistemleri (BWTS) ve separatörlerin çalışma prensipleri ile sökme-takma süreçleri hakkında teorik bilgi edinme fırsatı bulacağız.\n\n📢 Önemli: 17 Aralık tarihinde gerçekleştirilecek teknik gezi sırasında yapılacak uygulamalı eğitime katılacak öğrencilerin\, bu teorik eğitime katılması zorunludur.\n\n📅 Tarih: 15 Aralık\n🕓 Saat: 16.00\n📍 Yer: Gemi ve Denizcilik Fakültesi\, T201\n\nKatılımınızı bekliyoruz! ⚓\n\nhttps://www.instagram.com/p/DgurYwwt0o4/
+URL:https://www.instagram.com/p/DgurYwwt0o4/
+LOCATION:Gemi ve Denizcilik Fakültesi\, T201
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg9eX9jtcrf-2026-12-16@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261216T103000
+DTEND;TZID=Europe/Istanbul:20261216T123000
+SUMMARY:⏳ Son tarih: Modern Akıllı Teknolojiler ve Enformasyon Kulübü – Yapay Zeka Çağında Sağlığın Dönüşümü
+DESCRIPTION:🚀 AIMED: Yapay Zeka Çağında Sağlığın Dönüşümü etkinliğimizin tüm gün sürecek dopdolu akışı belli oldu!\n\n16 Aralık Çarşamba günü saat 10.30'daki açılışımızdan 17.00'deki kapanışa kadar\; nöroteknolojiden tıbbi görüntülemeye\, yapay zeka çözümlerinden gelecek teknolojilerine uzanan ilham verici oturumlar ve keyifli söyleşiler bizleri bekliyor. 🎙️\n\nAlanında öncü isimleri dinlemek\, stant alanlarımızda markalarla buluşmak ve bu atmosferin bir parçası olmak için yerinizi almayı unutmayın! ✨\n\n📅 16 Aralık Çarşamba\n⏰ 10.30 - 17.00\n📍 Tarihi Hamam\n\n🌟 Etkinliğimiz katılım sertifikalıdır. \n\n🔗 Sen de yerini ayırtmak için bio'daki katılım formunu doldurmayı unutma!\n\nhttps://www.instagram.com/p/Dg9eX9jtcrf/
+URL:https://www.instagram.com/p/Dg9eX9jtcrf/
+LOCATION:Tarihi Hamam
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg7vpW_jWo2-2026-12-16@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261216T120000
+DTEND;TZID=Europe/Istanbul:20261216T140000
+SUMMARY:Modern Akıllı Teknolojiler ve Enformasyon Kulübü – Ece Bülbül Söyleşisi
+DESCRIPTION:🌟 AIMED'de söyleşi konuğumuz: Ece Bülbül! \n\nYapay Zeka Çağında Sağlığın Dönüşümü etkinliğimiz kapsamında gerçekleştireceğimiz keyifli söyleşide\, Yeditepe Üniversitesi Biyomedikal Mühendisliği mezunu\, yüksek lisans öğrencisi ve sosyal medyada "Rublaks Kraliçesi" olarak tanınan içerik üreticisi ecebibble bizlerle olacak!\n\nMühendislik altyapısı ile dijital içerik üreticiliğini birleştiren kariyer hikayesini\, sosyal medya deneyimlerini ve merak edilenleri kendisinden dinlemek için bu enerjik söyleşiyi kaçırmayın. 🚀\n\n📅 Tarih: 16 Aralık\n⏰ Saat: 12.00\n📍 Yer: Tarihi Hamam\n\n🔗 Sen de yerini ayırtmak için katılım formunu doldurmayı unutma!\n\nhttps://www.instagram.com/p/Dg7vpW_jWo2/
+URL:https://www.instagram.com/p/Dg7vpW_jWo2/
+LOCATION:Tarihi Hamam
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg7sTNvDXti-2026-12-16@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261216T140000
+DTEND;TZID=Europe/Istanbul:20261216T160000
+SUMMARY:Modern Akıllı Teknolojiler ve Enformasyon Kulübü – Kamuran Kadıpaşaoğlu Söyleşisi
+DESCRIPTION:🧬AIMED'de konuğumuz: Kamuran Kadıpaşaoğlu!\n\nYıldız Teknik Üniversitesi Biyomedikal Mühendisliği Bölümü Öğretim Üyesi Sayın Kamuran Kadıpaşaoğlu\, sağlık teknolojileri ve yapay zeka odağındaki bilgi ve deneyimlerini bizlerle paylaşmak üzere AIMED’de! ✨\n\nABD’deki uzun yıllara dayanan araştırma geçmişinin ardından Türkiye’nin ilk yerli eksenel akışlı sol ventrikül destek pompası prototipinin geliştirilmesine öncülük eden hocamızla\; fizyolojik sistemlerin modellenmesi ve yerli tıbbi cihaz teknolojilerinin geleceği üzerine ilham verici bir oturum bizleri bekliyor.🩺\n\n📅 16 Aralık Çarşamba\n⏰ 14.00\n📍 Tarihi Hamam\n\n🌟 Etkinliğimiz katılım sertifikalıdır.\n\n🔗 Sen de yerini ayırtmak için bio'daki katılım formunu doldurmayı unutma!\n\n#AIMED #YTÜ #YıldızTeknikÜniversitesi\n\nhttps://www.instagram.com/p/Dg7sTNvDXti/
+URL:https://www.instagram.com/p/Dg7sTNvDXti/
+LOCATION:Tarihi Hamam
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg8KNQejUpN-2026-12-16@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261216T150000
+DTEND;TZID=Europe/Istanbul:20261216T170000
+SUMMARY:Modern Akıllı Teknolojiler ve Enformasyon Kulübü – Begüm Bartık Söyleşisi
+DESCRIPTION:💻 AIMED’de konuğumuz: Begüm Bartık!\n\nEczacıbaşı Sağlık Bilgi Teknolojileri Direktörü Begüm Bartık\; kurumsal dijital dönüşüm\, veri yönetimi ve teknoloji stratejilerinin iş süreçlerine entegrasyonu üzerine çalışmalar yürütüyor.\n\nSağlık ve yaşam bilimleri alanında dijitalleşme süreçleri ile yapay zekâ uygulamalarını ele alacağımız bu buluşmada\, Begüm Bartık’ın çalışmalarını ve deneyimlerini yakından tanıma fırsatı bulacağız.\n\n📅 16 Aralık\n🕒 15.00\n📍 Tarihi Hamam\n\n🌟 Etkinliğimiz katılım sertifikalıdır.\n\n💜 AIMED’de yerini almak için bio'daki linkten katılım formunu doldurmayı unutma!\n\nSağlığın geleceğini birlikte keşfetmek için AIMED’de buluşalım!\n\nhttps://www.instagram.com/p/Dg8KNQejUpN/
+URL:https://www.instagram.com/p/Dg8KNQejUpN/
+LOCATION:Tarihi Hamam
+END:VEVENT
+BEGIN:VEVENT
+UID:DhAY_RxRM32-2026-12-16@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261216T160000
+DTEND;TZID=Europe/Istanbul:20261216T180000
+SUMMARY:Konservasyon ve Restorasyon Kulübü – Alçı Oyma-Yontma Atölyesi
+DESCRIPTION:Bugün gerçekleştireceğimiz Alçı Oyma-Yontma Atölyemize herkesi bekliyoruz.🫶🏻\n🗓️Tarih: 16 Aralık Çarşamba \n⏰ Saat: 16.00 - 18.00\n📍 Yer: Kulüpler Vadisi Yeşil Oda\n\nBaşvuru formuna Instagram profilimizden ulaşabilirsiniz. ✨\n\nhttps://www.instagram.com/p/DhAY_RxRM32/
+URL:https://www.instagram.com/p/DhAY_RxRM32/
+LOCATION:Kulüpler Vadisi Yeşil Oda
+END:VEVENT
+BEGIN:VEVENT
+UID:DhC5rfixVYt-2026-12-16@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261216T160000
+DTEND;TZID=Europe/Istanbul:20261216T180000
+SUMMARY:Çocuk ve Eğitim Kulübü – Örgü Atölyesi
+DESCRIPTION:İlmek İlmek Keyif: Örgü Atölyesi! 🧶✨\n​Bir araya gelip bolca sohbet edeceğimiz\, sıcacık bir atmosferde kendi ellerimizle yeni bir şeyler üreteceğimiz harika bir öğleden sonra bizi bekliyor!\n​Üstelik hiçbir şey getirmenize gerek yok\; örgü kitleriniz bizden! İster ilk ilmeğini bizimle at ister örgüye zaten aşina ol\, aramızda yerin hazır. ✨\n​📍 Yer: Eğitim Fakültesi – CZ02\n🗓️ Tarih: 16 Aralık Çarşamba\n⏰ Saat: 16.00\n🎁 Malzeme: Örgü kitleri tarafımızdan sağlanacaktır!\n👥 Kontenjan: DOLDU!\n\nhttps://www.instagram.com/p/DhC5rfixVYt/
+URL:https://www.instagram.com/p/DhC5rfixVYt/
+LOCATION:Eğitim Fakültesi – CZ02
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg259bahG_w-2026-12-16@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261216T190000
+DTEND;TZID=Europe/Istanbul:20261216T210000
+SUMMARY:Mentorluk Kulübü – İşletme ve İktisat Bölüm Kahvesi
+DESCRIPTION:Kendi bölümünden mezun mentorlarımızla kariyer yolculuğunu\, staj süreçlerini ve merak ettiğin tüm soruları samimi bir kahve eşliğinde konuşmak için masada yerini ayırt. 🌟\n\n📅 Takvim:\n• 14 Aralık | 18.00: Endüstri Mühendisliği — Niche Roof\n• 16 Aralık | 19.00: İşletme ve İktisat — Yıldız Cafe\n• 18 Aralık | 18.00: Makine Mühendisliği — Niche Roof\n\n‼️ Kontenjanlar sınırlı! Kayıt formuna profildeki linkten ulaşabilirsin. Görüşmek üzere!\n\n#ytü #yıldıztekniküniversitesi #ymk #biryıldızlıyasor\n\nhttps://www.instagram.com/reel/Dg259bahG_w/
+URL:https://www.instagram.com/reel/Dg259bahG_w/
+END:VEVENT
+BEGIN:VEVENT
+UID:DguStUZiNLQ-2026-12-17@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261217T120000
+DTEND;TZID=Europe/Istanbul:20261217T140000
+SUMMARY:Teknofest Kulübü – Uluslararası İHA Eğitimi - Innonest
+DESCRIPTION:🌍 Sınır tanımayan Teknofest kardeşliği!\n\nYTÜ Teknofest Kulübü olarak İstanbul'dan Pakistan'a uzanan uluslararası bir İHA eğitimi düzenliyoruz. AIMS Digital Lab öğrencilerinin talebiyle başlayan bu eğitim herkese açık\, sen de katılabilirsin. ✈️\n\n📅 17-20 Aralık\n🕛 12:00 (TSİ) · 14:00 (PKT)\n💻 Online\, canlı yayın\n🗣️ Eğitim dili İngilizce\n\n4 gün boyunca her gün bir takım sahnede:\n\n🔹 17 Aralık\, Perşembe: Innonest\n🔹 18 Aralık\, Cuma: Fezarone Havacılık\n🔹 19 Aralık\, Cumartesi: Skyvius\n🔹 20 Aralık\, Pazar: Yoda\n\nİHA dünyasına ilgi duyan herkesi bekliyoruz. Katılım formu bio da 🚀🦋\n\n #TEKNOFEST #uav #Havacılık #drone #pakistan\n\nhttps://www.instagram.com/p/DguStUZiNLQ/
+URL:https://www.instagram.com/p/DguStUZiNLQ/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg5XdxqF4mf-2026-12-17@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261217T150000
+DTEND;TZID=Europe/Istanbul:20261217T170000
+SUMMARY:1002 Şiir ve Masal Kulübü – Dr. Jekyll ve Bay Hyde Kitap Okuma Atölyesi
+DESCRIPTION:“İnsan gerçekte bir değil\, iki kişidir.” 🎭\n\nYazarının bir kâbusundan doğan\, üç günde yazılıp ateşe atılan ve küllerinden yeniden doğan o meşhur gotik klasikle sıradaki buluşmamıza hazırlanıyoruz. Sıradaki kitap kulübü seçkimiz Dr. Jekyll ve Bay Hyde\; Freud’dan bile önce insan zihnindeki bastırılmış dürtülerin kapısını aralıyor. İyilik ve kötülük arasındaki o ince çizgiyi birlikte tartışmak için sabırsızlanıyoruz!\n\n📍 Yer: Eğitim Fakültesi A102\n🗓️ Tarih: 17 Aralık\n⏰ Saat: 15.00\nSizleri bekliyoruz! ✨📚\n\nhttps://www.instagram.com/p/Dg5XdxqF4mf/
+URL:https://www.instagram.com/p/Dg5XdxqF4mf/
+LOCATION:Eğitim Fakültesi A102
+END:VEVENT
+BEGIN:VEVENT
+UID:DgurYwwt0o4-2026-12-17@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261217T160000
+DTEND;TZID=Europe/Istanbul:20261217T180000
+SUMMARY:Gemi ve Denizcilik Kulübü – Teknik Gezi
+DESCRIPTION:⚓ BWTS ve Separatör Sökme-Takma Eğitimi\n\nGemi ve Denizcilik Kulübü Eğitim Koordinatörlüğü olarak\, Alfa Laval iş birliğiyle BWTS ve Separatör Sökme-Takma Eğitimi gerçekleştiriyoruz!\n\nEğitim kapsamında\, gemi makinelerinde önemli bir yere sahip olan Balast Suyu Arıtma Sistemleri (BWTS) ve separatörlerin çalışma prensipleri ile sökme-takma süreçleri hakkında teorik bilgi edinme fırsatı bulacağız.\n\n📢 Önemli: 17 Aralık tarihinde gerçekleştirilecek teknik gezi sırasında yapılacak uygulamalı eğitime katılacak öğrencilerin\, bu teorik eğitime katılması zorunludur.\n\n📅 Tarih: 15 Aralık\n🕓 Saat: 16.00\n📍 Yer: Gemi ve Denizcilik Fakültesi\, T201\n\nKatılımınızı bekliyoruz! ⚓\n\nhttps://www.instagram.com/p/DgurYwwt0o4/
+URL:https://www.instagram.com/p/DgurYwwt0o4/
+LOCATION:Gemi ve Denizcilik Fakültesi\, T201
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg9a7nPsgC6-2026-12-17@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261217T170000
+DTEND;TZID=Europe/Istanbul:20261217T190000
+SUMMARY:Sosyal Sorumluluk Kulübü – Vizyon Panosu Tasarım Atölyesi
+DESCRIPTION:17 Aralık Perşembe günü saat 17.00’de Yıldız Cafe’de buluşup kendi vizyon panolarımızı tasarlıyoruz! ✨️ 2027 hedeflerimizi somutlaştıracağımız\, kahvemizi yudumlayıp keyifle sohbet edeceğimiz bu atölyede yerini almaya hazır mısın?\n​📌 Not: Panona eklemek istediğin tüm görsel ve yazıların çıktılarını yanında getirmeyi unutma!\n\nhttps://www.instagram.com/p/Dg9a7nPsgC6/
+URL:https://www.instagram.com/p/Dg9a7nPsgC6/
+LOCATION:Yıldız Cafe
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg-R_9aoDd_-2026-12-17@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261217T200000
+DTEND;TZID=Europe/Istanbul:20261217T220000
+SUMMARY:Yapı Kulübü – Ertelemeyi Yenmek: Hedefe Giden Yol Eğitimi
+DESCRIPTION:Ertelemeyi Yenmek: Hedefe Giden Yol\n\nYeni yıla daha planlı\, daha motive ve hedeflerine odaklanmış bir başlangıç yapmaya ne dersin?\n\nBu çevrimiçi eğitimde konuğumuz Kurumsal Eğitmen & PCC Alışkanlık Koçu  Pınar Musaoğlu!\n\nKişisel gelişim ve davranış değişikliği alanındaki deneyimleriyle Pınar Musaoğlu ile\; erteleme davranışının nedenlerini\, motivasyonu sürdürebilme yöntemlerini\, etkili hedef belirleme süreçlerini ve verimli çalışma alışkanlıklarını ele alacağız.\n\nYeni yıl öncesinde hedeflerini netleştirmek\, erteleme alışkanlığını geride bırakmak ve daha verimli bir çalışma düzeni oluşturmak için sizleri bu keyifli eğitime bekliyoruz.\n\n🗓 Tarih: 17 Aralık Perşembe\n⏰ Saat: 20.00\n💻 Yer: Çevrimiçi\n\nKatılım için biyografimizde yer alan linkteki formu doldurmayı unutmayın!✨\n\nhttps://www.instagram.com/p/Dg-R_9aoDd_/
+URL:https://www.instagram.com/p/Dg-R_9aoDd_/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DguStUZiNLQ-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T120000
+DTEND;TZID=Europe/Istanbul:20261218T140000
+SUMMARY:Teknofest Kulübü – Uluslararası İHA Eğitimi - Fezarone Havacılık
+DESCRIPTION:🌍 Sınır tanımayan Teknofest kardeşliği!\n\nYTÜ Teknofest Kulübü olarak İstanbul'dan Pakistan'a uzanan uluslararası bir İHA eğitimi düzenliyoruz. AIMS Digital Lab öğrencilerinin talebiyle başlayan bu eğitim herkese açık\, sen de katılabilirsin. ✈️\n\n📅 17-20 Aralık\n🕛 12:00 (TSİ) · 14:00 (PKT)\n💻 Online\, canlı yayın\n🗣️ Eğitim dili İngilizce\n\n4 gün boyunca her gün bir takım sahnede:\n\n🔹 17 Aralık\, Perşembe: Innonest\n🔹 18 Aralık\, Cuma: Fezarone Havacılık\n🔹 19 Aralık\, Cumartesi: Skyvius\n🔹 20 Aralık\, Pazar: Yoda\n\nİHA dünyasına ilgi duyan herkesi bekliyoruz. Katılım formu bio da 🚀🦋\n\n #TEKNOFEST #uav #Havacılık #drone #pakistan\n\nhttps://www.instagram.com/p/DguStUZiNLQ/
+URL:https://www.instagram.com/p/DguStUZiNLQ/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DhCrXE7N3aq-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T143000
+DTEND;TZID=Europe/Istanbul:20261218T173000
+SUMMARY:Uzay ve Aviyonik Sistemler Kulübü – Otonom İHA Yazılım Atölyesi
+DESCRIPTION:🚁 Otonom İHA Yazılım Atölyesi: Simülasyondan Göreve\n\nYarın  PX4 + Gazebo simülasyonunda bir yarışma görevini baştan sona çalıştıracağız. Alan tarama\, görüntü işlemeyle hedef tespiti\, hizalama ve yük bırakma süreçlerini 3 saat boyunca birlikte uygulayacağız.\nBilgisayarlarınızı getirmeyi unutmayın!\n\n📅 18 Aralık 2026\, Cuma · 14.30–17.30\n📍 Yıldız Teknik Üniversitesi\, Milli Teknoloji Atölyesi\n👤 Eğitmen: Enes Durudeniz\n\nYeni etkinliklerimiz için bizi takipte kalın! ✈️\n\n ​#UASK #Skyvius #YTÜ #OtonomİHA #Havacılık\n\nhttps://www.instagram.com/p/DhCrXE7N3aq/
+URL:https://www.instagram.com/p/DhCrXE7N3aq/
+LOCATION:Yıldız Teknik Üniversitesi\, Milli Teknoloji Atölyesi
+END:VEVENT
+BEGIN:VEVENT
+UID:DhCbmnNNPa7-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T150000
+DTEND;TZID=Europe/Istanbul:20261218T153000
+SUMMARY:Satranç Kulübü – Satranç Turnuvası
+DESCRIPTION:♟️ Satranç Turnuvası | 18 Aralık Cuma\n\nHamle sırası sende! Yıldız Satranç Kulübü olarak yeni turnuvamızda seni de aramızda görmek istiyoruz.\n\n📍 Yıldız Cafe\n🕒 Kayıt kontrolü: 15.00 – 15.30 | Başlangıç: 15.30\n⏱️ Tempo: 5+3\n\n🎁 Turnuva birincisine ve en iyi kadın oyuncuya Yıldız Store hediye kuponu!\n\n🎓 Turnuva yalnızca Yıldız Teknik Üniversitesi öğrencilerine açıktır.\n\n📝 Kayıt formu bio’daki linkte! Formu dolduranların da 15.00 – 15.30 arasında kayıt kontrolü için gelmesi gerekmektedir.\n\n#ytü\n\nhttps://www.instagram.com/p/DhCbmnNNPa7/
+URL:https://www.instagram.com/p/DhCbmnNNPa7/
+LOCATION:Yıldız Cafe
+END:VEVENT
+BEGIN:VEVENT
+UID:DhAYLaPxIYF-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T150000
+DTEND;TZID=Europe/Istanbul:20261218T170000
+SUMMARY:Biyoteknoloji ve Genetik Kulübü – Biyoinformatik ve İlaç Eşleşmesi Etkinliği
+DESCRIPTION:Galaxy\, DGIdb ve GROMACS araçlarını odağımıza aldığımız etkinliğimizde protein-ligand docking\, proteinlerin su ortamındaki davranışları ve ilaç-hedef eşleşmesi üzerine konuşacağız.\n\nBilim\, teknoloji ve biyoinformatiğin kesiştiği bu etkinlikte sen de yerini al!\n\n📅 18 Aralık Cuma\n🕒 15.00\n📍 KMF-213-A\n\nKayıt formuna biodaki linkten ulaşabilirsiniz!!\n\nhttps://www.instagram.com/p/DhAYLaPxIYF/
+URL:https://www.instagram.com/p/DhAYLaPxIYF/
+LOCATION:KMF-213-A
+END:VEVENT
+BEGIN:VEVENT
+UID:DhAl9Ado2lu-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T150000
+DTEND;TZID=Europe/Istanbul:20261218T170000
+SUMMARY:Yıldız Sanat Kulübü – İsmet Doğan Atölye Ziyareti
+DESCRIPTION:Sanatçı İsmet Doğan’ın Beyoğlu’ndaki atölyesini ziyaret edeceğiz. Sanatçıyı ve eserlerini yakında tanıyacak ve arkalarındaki hikayeleri öğreneceğiz. ✨️\n\n🗓️: 18 Aralık\n📍: Beyoğlu\n⏰: 15.00\n\nKatılım formunu biyografiden doldurabilirsiniz!!\n\n#art #ytüstart #beyoğlu #ytü\n\nhttps://www.instagram.com/p/DhAl9Ado2lu/
+URL:https://www.instagram.com/p/DhAl9Ado2lu/
+LOCATION:Beyoğlu
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg7QbRVtDx1-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T160000
+DTEND;TZID=Europe/Istanbul:20261218T180000
+SUMMARY:Sky Lab: Bilgisayar Bilimleri Kulübü – Biz Bize Söyleşileri: Emre Okçular
+DESCRIPTION:Biz Bize söyleşilerinde dönemi çok özel bir konukla kapatıyoruz! 🚀\n\nMatematik Mühendisliği mezunumuz Emre Okçular\, Turkcell’den Silikon Vadisi’nin teknoloji devleri Google ve OpenAI’a uzanan kariyer yolculuğunu ve deneyimlerini paylaşmak üzere bizlerle buluşuyor!\n\nŞu anda OpenAI’da Applied AI alanında görev yapan konuğumuzla öğrencilik yılları\, uluslararası kariyer fırsatları\, Silikon Vadisi’ndeki deneyimleri\, küresel yapay zekâ yarışının perde arkası ve dünyayı dönüştüren teknolojilerin geliştirilme süreçleri üzerine konuşacağız.\n\nYapay zekâ devriminin merkezinde neler yaşandığını doğrudan bu dönüşümün bir parçası olan bir isimden dinlemek isteyen herkesi dönemin son Biz Bize söyleşisine bekliyoruz! 🌟\n\n📅 18 Aralık 2026\, Cuma\n🕓 Saat: 16.00\n📍 EEF-D012\n🔗 Katılım formu bio’da!\n\nSöyleşide görü\n\nhttps://www.instagram.com/p/Dg7QbRVtDx1/
+URL:https://www.instagram.com/p/Dg7QbRVtDx1/
+LOCATION:EEF-D012
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg-OKF0B8kQ-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T170000
+DTEND;TZID=Europe/Istanbul:20261218T190000
+SUMMARY:Uluslararası Staj Değişim Kulübü – Alumni Talks: Almanya Staj Deneyimi
+DESCRIPTION:🌍 ALUMNI TALKS 🌍\nAlumni Talks etkinliğimizde konuklarımızdan biri\, Almanya’da bulunan Helmholtz Institute Freiberg for Resource Technology (HIF) bünyesinde stajını tamamlayan alumnimiz İrem Bektaş olacak.\nAlmanya’daki IAESTE staj deneyimini\, yurt dışı sürecini ve unutulmaz hatıralarını bizlerle paylaşacak.\nEtkinliğe tüm IAESTE ailesini bekliyoruz.\n📅 Tarih: 18 Aralık\n🕔 Saat: 17.00\n📍 Yer: EEF-D111\n\nhttps://www.instagram.com/p/Dg-OKF0B8kQ/
+URL:https://www.instagram.com/p/Dg-OKF0B8kQ/
+LOCATION:EEF-D111
+END:VEVENT
+BEGIN:VEVENT
+UID:DgwhCM2pq0q-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T170000
+DTEND;TZID=Europe/Istanbul:20261218T190000
+SUMMARY:Gelişim ve İnovasyon Kulübü – Fikirden Değere: Değer Önerisi Oluşturma Semineri
+DESCRIPTION:Fikirden Değere: Değer Önerisi Oluşturma Semineri \n\nYTÜ Gelişim ve İnovasyon Kulübü GEİKSTEM+A kapsamında\; Türk Hava Yolları Satış ve Ürün Uzmanı İzzet Sancaklı ile bir fikrin nasıl değer üreten bir yapıya dönüştüğünü konuşuyoruz!\nSadece teori değil\, pratik de var:\n\n✍️ Öğrendiklerimizi pratiğe dökeceğimiz uygulamalı mini atölye\n🧩 Kapanışta bilgilerimizi pekiştireceğimiz küçük bir quiz\n🤝 Konuşmacımızla birebir tanışma ve networking imkânı\n🎓 Katılım sertifikası\n\n📅 18 Aralık Cuma | 🕒 17.00 | 📍 FEF BZ-01\nKayıt formu bio’daki linkte\, yerini hemen ayırt! 🔗\n\n📌 Not: Uygulamalı atölye için yanında kâğıt ve kalem getirmeyi unutma!\n\nhttps://www.instagram.com/p/DgwhCM2pq0q/
+URL:https://www.instagram.com/p/DgwhCM2pq0q/
+LOCATION:FEF BZ-01
+END:VEVENT
+BEGIN:VEVENT
+UID:DhAhn4kt3CM-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T180000
+DTEND;TZID=Europe/Istanbul:20261218T200000
+SUMMARY:Yabancı Diller ve Çeviri Kulübü – Brooklyn Nine-Nine Gösterimi
+DESCRIPTION:˗ˏˋ ★ ˎˊ˗ Merhaba Yıldızlı ˗ˏˋ ★ ˎˊ˗\n\nİngilizcemizi geliştirirken bol bol gülmeye ve günlük hayatta kullanılan ifadeleri eğlenerek öğrenmeye ne dersiniz? 🍿\n\nBu kez 18 Aralık’ta Davutpaşa Kampüsü’nde saat 18.00’de birlikte Brooklyn Nine-Nine izliyoruz! 🚔\n\nHepinizi bekliyoruz. Nine-Nine! 💙\n\n— YDÇ Dil Kursları. 📚\n\nhttps://www.instagram.com/p/DhAhn4kt3CM/
+URL:https://www.instagram.com/p/DhAhn4kt3CM/
+LOCATION:Davutpaşa Kampüsü
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg259bahG_w-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261218T180000
+DTEND;TZID=Europe/Istanbul:20261218T200000
+SUMMARY:Mentorluk Kulübü – Makine Mühendisliği Bölüm Kahvesi
+DESCRIPTION:Kendi bölümünden mezun mentorlarımızla kariyer yolculuğunu\, staj süreçlerini ve merak ettiğin tüm soruları samimi bir kahve eşliğinde konuşmak için masada yerini ayırt. 🌟\n\n📅 Takvim:\n• 14 Aralık | 18.00: Endüstri Mühendisliği — Niche Roof\n• 16 Aralık | 19.00: İşletme ve İktisat — Yıldız Cafe\n• 18 Aralık | 18.00: Makine Mühendisliği — Niche Roof\n\n‼️ Kontenjanlar sınırlı! Kayıt formuna profildeki linkten ulaşabilirsin. Görüşmek üzere!\n\n#ytü #yıldıztekniküniversitesi #ymk #biryıldızlıyasor\n\nhttps://www.instagram.com/reel/Dg259bahG_w/
+URL:https://www.instagram.com/reel/Dg259bahG_w/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhGHU4PlaFQ-2026-12-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Girişimcilik Kulübü – HackVenture Proje Geliştirme Maratonu
+DESCRIPTION:HackVenture için geri sayım başladı! 🚀 Yeni fikirlerin\, bolca üretmenin ve birlikte başarmanın heyecanıyla dolu bir yolculuk bizi bekliyor.\n\n36 saat boyunca öğrenmenin\, birlikte düşünmenin ve fikirleri gerçeğe dönüştürmenin heyecanını yaşayacağımız bu süreçte birbirinden verimli oturumlar ve yoğun bir proje geliştirme maratonu bizleri bekliyor.\n\nİki günün de akışına göz atmayı unutmayın. Birlikte üreteceğimiz\, öğreneceğimiz ve unutulmaz anılar biriktireceğimiz bu 36 saat için heyecanımız çok yüksek! 💚\n\nHack today\, venture tomorrow!\n\n#HackVenture #YTÜGirişimcilikKulübü #Girişimcilik #YTÜ #HackTodayVentureTomorrow\n\nhttps://www.instagram.com/p/DhGHU4PlaFQ/
+URL:https://www.instagram.com/p/DhGHU4PlaFQ/
+END:VEVENT
+BEGIN:VEVENT
+UID:DguStUZiNLQ-2026-12-19@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261219T120000
+DTEND;TZID=Europe/Istanbul:20261219T140000
+SUMMARY:Teknofest Kulübü – Uluslararası İHA Eğitimi - Skyvius
+DESCRIPTION:🌍 Sınır tanımayan Teknofest kardeşliği!\n\nYTÜ Teknofest Kulübü olarak İstanbul'dan Pakistan'a uzanan uluslararası bir İHA eğitimi düzenliyoruz. AIMS Digital Lab öğrencilerinin talebiyle başlayan bu eğitim herkese açık\, sen de katılabilirsin. ✈️\n\n📅 17-20 Aralık\n🕛 12:00 (TSİ) · 14:00 (PKT)\n💻 Online\, canlı yayın\n🗣️ Eğitim dili İngilizce\n\n4 gün boyunca her gün bir takım sahnede:\n\n🔹 17 Aralık\, Perşembe: Innonest\n🔹 18 Aralık\, Cuma: Fezarone Havacılık\n🔹 19 Aralık\, Cumartesi: Skyvius\n🔹 20 Aralık\, Pazar: Yoda\n\nİHA dünyasına ilgi duyan herkesi bekliyoruz. Katılım formu bio da 🚀🦋\n\n #TEKNOFEST #uav #Havacılık #drone #pakistan\n\nhttps://www.instagram.com/p/DguStUZiNLQ/
+URL:https://www.instagram.com/p/DguStUZiNLQ/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg4y_EStiup-2026-12-19@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261219T130000
+DTEND;TZID=Europe/Istanbul:20261219T150000
+SUMMARY:Değerleri Koruma ve Yaşatma Kulübü – Hisart Canlı Tarih Müzesi Gezisi
+DESCRIPTION:🇹🇷 Müze Gezisi | Hisart Canlı Tarih Müzesi\n\nDeğerleri Koruma ve Yaşatma Kulübü olarak\, tarihimizin izlerini yakından tanımak\, geçmişten günümüze uzanan kültürel mirasımızı keşfetmek ve tarih bilincimizi güçlendirmek amacıyla Hisart Canlı Tarih Müzesine bir gezi gerçekleştiriyoruz.\n\n(1453-1923) Tarihin farklı dönemlerine ışık tutan eserleri\, canlandırmaları ve kültürel değerleri birlikte keşfedeceğimiz bu anlamlı gezide bir araya gelmek isteyen tüm arkadaşlarımızı bekliyoruz.\n\n📍 Yer: Kağıthane Hisart Canlı Tarih Müzesi\n📅 Tarih: 19 Aralık Cumartesi\n🕐 Saat: 13.00\n\nBilet Ücreti: 280 TL\n\nhttps://www.instagram.com/p/Dg4y_EStiup/
+URL:https://www.instagram.com/p/Dg4y_EStiup/
+LOCATION:Kağıthane Hisart Canlı Tarih Müzesi
+END:VEVENT
+BEGIN:VEVENT
+UID:DhFULXOhWfs-2026-12-19@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261219T170000
+DTEND;TZID=Europe/Istanbul:20261219T190000
+SUMMARY:Uluslararası Staj Değişim Kulübü – IAESTE Hikayeleri Buluşması
+DESCRIPTION:Geçmişten bugüne uzanan IAESTE hikâyelerinde buluşuyoruz! 💙\n\n📍 EEF-D111\n⏰ 17.00\n\nYarın görüşmek üzere!\n\n#iaeste #alumni #staj #keşfet\n\nhttps://www.instagram.com/reel/DhFULXOhWfs/
+URL:https://www.instagram.com/reel/DhFULXOhWfs/
+LOCATION:EEF-D111
+END:VEVENT
+BEGIN:VEVENT
+UID:DguStUZiNLQ-2026-12-20@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261220T120000
+DTEND;TZID=Europe/Istanbul:20261220T140000
+SUMMARY:Teknofest Kulübü – Uluslararası İHA Eğitimi - Yoda
+DESCRIPTION:🌍 Sınır tanımayan Teknofest kardeşliği!\n\nYTÜ Teknofest Kulübü olarak İstanbul'dan Pakistan'a uzanan uluslararası bir İHA eğitimi düzenliyoruz. AIMS Digital Lab öğrencilerinin talebiyle başlayan bu eğitim herkese açık\, sen de katılabilirsin. ✈️\n\n📅 17-20 Aralık\n🕛 12:00 (TSİ) · 14:00 (PKT)\n💻 Online\, canlı yayın\n🗣️ Eğitim dili İngilizce\n\n4 gün boyunca her gün bir takım sahnede:\n\n🔹 17 Aralık\, Perşembe: Innonest\n🔹 18 Aralık\, Cuma: Fezarone Havacılık\n🔹 19 Aralık\, Cumartesi: Skyvius\n🔹 20 Aralık\, Pazar: Yoda\n\nİHA dünyasına ilgi duyan herkesi bekliyoruz. Katılım formu bio da 🚀🦋\n\n #TEKNOFEST #uav #Havacılık #drone #pakistan\n\nhttps://www.instagram.com/p/DguStUZiNLQ/
+URL:https://www.instagram.com/p/DguStUZiNLQ/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg-hbN8ttYg-2026-12-20@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261220T235900
+DTEND;TZID=Europe/Istanbul:20261221T015900
+SUMMARY:⏳ Son tarih: Sky Lab: Bilgisayar Bilimleri Kulübü – Yıldız Jam Oyun Geliştirme Zirvesi Ekip Başvurusu
+DESCRIPTION:Oyun geliştirme dünyasının güncel gelişmelerini ele aldığımız\, sektörün uzman isimlerini katılımcılarımızla buluşturduğumuz Yıldız Jam: Oyun Geliştirme Zirvesi\, bu yıl da oyun tutkunlarını bir araya getiriyor! 🎮\n\nSen de zirvenin organizasyon sürecinde aktif rol almak\, ekip çalışması deneyimi kazanmak\, yeni insanlarla tanışmak ve kendini hem teknik hem sosyal alanlarda geliştirmek istiyorsan ekibimize katıl! 🚀\n\nYıldız Jam'in bir parçası olmak için bio'daki başvuru formunu doldurmayı unutma! 👾\n\n🗓️ Son Başvuru: 20.12.2026 Saat 23.59\n🔗 Başvuru Formu: Bio'da!\n\nhttps://www.instagram.com/p/Dg-hbN8ttYg/
+URL:https://www.instagram.com/p/Dg-hbN8ttYg/
+END:VEVENT
+BEGIN:VEVENT
+UID:DgzWOwtNbL4-2026-12-21@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261221T130000
+DTEND;TZID=Europe/Istanbul:20261221T163000
+SUMMARY:Mentorluk Kulübü – NTT DATA ile Sektör Buluşması
+DESCRIPTION:Rhythm of Career serimizin yeni durağında NTT DATA ile buluşuyoruz! 🚀\nTeknoloji ve danışmanlık dünyasının küresel ölçekteki güçlü oyuncularından NTT DATA\; yenilikçi projeleri\, farklı sektörlere uzanan çözüm gücü\, güçlü mühendislik kültürü ve gelişime açık çalışma ortamıyla sektörde öne çıkan isimlerden biri.✨\n\n📅 Tarih: 21 Aralık Pazartesi \n⏰ Saat: 13.00-16.30\n📍 Konum: NTT DATA Business Solutions Turkey office \, Barbaros Mahallesi\, Begonya Sokak No:3/A (Nidakule Ataşehir Kuzey İş Merkezi)\, Ataşehir\, Istanbul\n\n‼️Gerçek dünyadaki projelerin mutfağını görme ve sektör profesyonelleri ile bir araya gelme fırsatını yakalamak için biyografideki linkten başvuru formunu hemen doldur!\n\n#yıldıztekniküniversitesi #ytü #mentorlukkulübü #nttdata\n\nhttps://www.instagram.com/p/DgzWOwtNbL4/
+URL:https://www.instagram.com/p/DgzWOwtNbL4/
+LOCATION:NTT DATA Business Solutions Turkey office \, Barbaros Mahallesi\, Begonya Sokak No
+END:VEVENT
+BEGIN:VEVENT
+UID:DhDp7fWxxhn-2026-12-21@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261221T140000
+DTEND;TZID=Europe/Istanbul:20261221T160000
+SUMMARY:Gelişim ve İnovasyon Kulübü – Kariyer.net Teknik Gezisi
+DESCRIPTION:İş dünyasını yerinde deneyimlemeye hazır mısınız?\nkariyer.net ev sahipliğinde gerçekleştireceğimiz teknik gezi ile şirket kültürünü ve profesyonel çalışma ortamını yakından tanıma fırsatı buluyoruz.\n\n🗓 Tarih: 21 Aralık 2026\, Pazartesi\n⏰ Saat: 14.00 - 16.00\n📍 Konum: Ümraniye Anel İş Merkezi\n\nBaşvuru ve katılım linkine profilimizdeki bağlantıdan ulaşabilirsiniz.\n\nhttps://www.instagram.com/reel/DhDp7fWxxhn/
+URL:https://www.instagram.com/reel/DhDp7fWxxhn/
+LOCATION:Ümraniye Anel İş Merkezi
+END:VEVENT
+BEGIN:VEVENT
+UID:DhCpV91jQjP-2026-12-21@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261221T150000
+DTEND;TZID=Europe/Istanbul:20261221T170000
+SUMMARY:Jeoenformatik Kulübü – JEKTalks Sektör Buluşmaları
+DESCRIPTION:Hazır mısın? Uçak kalkıyor! ✈️\n\nJEK’in yıllardır süregelen etkinliği JEKTalks\, bu kez Sektör Buluşmaları ile karşınızda!\n\nMÜSİAD\, AS-TON\, Bakırcı Yapı\, Karmod ve MND Group’un değerli isimlerini öğrencilerle bir araya getiriyoruz.\n\nCemre Şalcı moderatörlüğünde gerçekleşecek etkinliğimizde sektörün önde gelen isimlerinin deneyimlerini dinleyecek\, kariyer fırsatlarını keşfedecek ve sektörün bugününe ve geleceğine farklı bakış açıları kazanacaksınız.\n\nÜstelik etkinliğimizin sonunda sizi özel bir sürpriz bekliyor! 🎁\n\nDüzenlenecek yarışmanın kazananına Schengen Bölgesi’ne çift kişilik uçak bileti ve 2 günlük konaklama imkânı sunulacaktır.\n\n📅 21 Aralık 2026\, Pazartesi\n🕒 15.00\n📍 YTÜ İnşaat Fakültesi\, E Blok Konferans Salonu\n\nGeleceğine yeni bir rota çizmek için JEKTalks’ta buluşalım!\n\n#JEKTalks #S\n\nhttps://www.instagram.com/p/DhCpV91jQjP/
+URL:https://www.instagram.com/p/DhCpV91jQjP/
+LOCATION:YTÜ İnşaat Fakültesi\, E Blok Konferans Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DhBGvbHAd0H-2026-12-21@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261221T163000
+DTEND;TZID=Europe/Istanbul:20261221T183000
+SUMMARY:1002 Şiir ve Masal Kulübü – Kitapla Kör Randevu ve Hediyeşme Etkinliği
+DESCRIPTION:Yeni yıla girerken birinin yeni yıl umutlarına eşlik edecek ve yeni yılının ilk kitabı olacak o özel hediyeyi birlikte hazırlamaya ne dersin? ✨📖\n\nBlind Date with a Book (Kitapla Kör Randevu) etkinliğimizde bir araya geliyor\, birlikte vakit geçirip güzel dileklerimizle hediyeleşiyoruz. Hediye etmek istediğin kitabını alıp geliyorsun\; kraft kâğıtlar\, kurdeleler\, ufak çizimler ve iyi dileklerle kendi paketini özenle hazırlıyorsun. Üzerine kitabın adını ele vermeyen ipuçları ve alıntılar bıraktıktan sonra\, eğlenceli tahmin oyunlarıyla kimin elinde hangi kitabın olduğunu keşfediyoruz. Paketin kime gideceği ise hep birlikte etkinlik sırasında belli oluyor! 🎁🌿\nHediye edeceğin kitabını al gel\, kaplama ve süsleme malzemeleri bizden!\n🗓️ 21 Aralık Pazartesi\n⏰ 16.30\n📍 Yeşil Oda\, Kulüpler Vadisi\n🔗 KONT\n\nhttps://www.instagram.com/p/DhBGvbHAd0H/
+URL:https://www.instagram.com/p/DhBGvbHAd0H/
+LOCATION:Yeşil Oda\, Kulüpler Vadisi
+END:VEVENT
+BEGIN:VEVENT
+UID:DhAWce4MUue-2026-12-22@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261222T140000
+DTEND;TZID=Europe/Istanbul:20261222T160000
+SUMMARY:Gelişim ve İnovasyon Kulübü – Tech Istanbul Ziyareti
+DESCRIPTION:GEİKSTEM+A ile Tech Istanbul’u yakından tanımaya\, yenilikçi fikirleri keşfetmeye ve girişimcilik ekosistemini yerinde deneyimlemeye hazır mısın? \n\n📅 22 Aralık Salı\n⏰ 14.00 – 16.00\n📍 Tech Istanbul – Şişli\n🚌 Hareket: YTÜ Davutpaşa Kampüsü\n\nBu deneyimin bir parçası olmak için bio’daki başvuru formunu doldurmayı unutma! Kontenjan sınırlı\, seni de aramızda görmek istiyoruz!\n\nhttps://www.instagram.com/p/DhAWce4MUue/
+URL:https://www.instagram.com/p/DhAWce4MUue/
+LOCATION:Tech Istanbul – Şişli
+END:VEVENT
+BEGIN:VEVENT
+UID:DhI0rwptPIs-2026-12-22@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261222T160000
+DTEND;TZID=Europe/Istanbul:20261222T180000
+SUMMARY:Tasarım Kulübü – Takı Tasarım Atölyesi
+DESCRIPTION:Herkese Merhaba! TASK ile kendi takılarınızı yapıp güzel bir zaman geçirmek ister miydiniz? ✨\n\nBizimle takı yapmak isteyen herkes biyografimizdeki formu doldurmalıdır. Sınırlı kontenjan vardır. Etkinliğimiz 22 Aralık Salı Günü Saat 16.00’da Davutpaşa Kampüsü Kulüpler Vadisi Yeşil Atölye’de yapılacaktır💗\n\nTasarım: tanaytokuc\n\nhttps://www.instagram.com/p/DhI0rwptPIs/
+URL:https://www.instagram.com/p/DhI0rwptPIs/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhGVO2APcYx-2026-12-22@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261222T170000
+DTEND;TZID=Europe/Istanbul:20261222T190000
+SUMMARY:Çocuk ve Eğitim Kulübü – Vision Board Atölyesi
+DESCRIPTION:Yeni Yıl\, Yeni Hayaller ve Hedefler Karşınızda Vision Board Etkinliği! 🎨✨\n\nYTÜ Çocuk Eğitim Kulübü & Psikolojik Danışmanlık Kulübü iş birliğiyle yeni yıl hedeflerimizi görselleştiriyoruz. 💫💛\n\n🗓 22 Aralık Salı | ⏰ 17.00\n📍 Yıldız Cafe\n\nBirlikte üretelim\,hayallerimizi somutlaştıralım ve yeni yıla güzel bir başlangıç yapalım. 💛\n\nKartonlar bizden\, görsel çıktılarınızı kapıp gelin. \n📌Hatırlatma: Makaslarınızı ve yapıştırıcılarınızı unutmayın. 🎀\n\nKatılım Formu 👇🏻\nBiodaa🤩\n\nhttps://www.instagram.com/p/DhGVO2APcYx/
+URL:https://www.instagram.com/p/DhGVO2APcYx/
+LOCATION:Yıldız Cafe
+END:VEVENT
+BEGIN:VEVENT
+UID:DhI1ZW1tRNw-2026-12-22@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261222T190000
+DTEND;TZID=Europe/Istanbul:20261222T210000
+SUMMARY:Tasarım Kulübü – Visionboard Atölyesi
+DESCRIPTION:2027 için hedeflerinizi\, umutlarınızı beraber bir araya getireceğimiz bu dönemin son etkinliği Visionboard Atölyemiz karşınızda! ✨💗\n\nSınırlı kontenjan vardır. Etkinlik 22 Aralık Salı günü saat 19.00’da Davutpaşa Kampüsü Kulüpler Vadisi Yeşil Atölye de olacaktır. Link biyografimizdedir🤍\n\nTasarım: sevvalaksan\n\nhttps://www.instagram.com/p/DhI1ZW1tRNw/
+URL:https://www.instagram.com/p/DhI1ZW1tRNw/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhDzUeZuccr-2026-12-22@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:⏳ Son tarih: Yapı Kulübü – Depreme Dayanıklı Bina Tasarımı Yarışması Ekip Başvurusu
+DESCRIPTION:YTÜ Yapı Kulübü olarak üniversitemizi DASK Depreme Dayanıklı Bina Tasarımı Yarışması’nda temsil edecek ekibimizi oluşturuyoruz! 🏗️\n\nÖn tasarım ve yapısal analizden balsa maket üretimine ve test süreçlerine kadar her adımı disiplinli bir ekip çalışmasıyla birlikte yürüteceğiz.\nAnaliz\, mimari tasarım\, maket üretimi ve raporlama alanlarında aktif rol alacak\, toplantılara düzenli katılım sağlayabilecek tüm YTÜ öğrencilerini bekliyoruz.\n\n🗓 Son Başvuru: 22 Aralık Salı\n\n🔗 Başvuru formuna biyografimizdeki linkten ulaşabilirsiniz!\n\nhttps://www.instagram.com/p/DhDzUeZuccr/
+URL:https://www.instagram.com/p/DhDzUeZuccr/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhAlyhFx3oP-2026-12-23@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261223T140000
+DTEND;TZID=Europe/Istanbul:20261223T160000
+SUMMARY:Tarih ve Medeniyet Kulübü – Soy Soylama Boy Boylama Epik Anlatım Söyleşisi
+DESCRIPTION:SOY SOYLAMA\, BOY BOYLAMA: Şiirde\, Kelamda\, Ekranda Epik Anlatım\n\n​Epik anlatının tarih boyunca nasıl şekillendiğini ve bugün nasıl sürdürüldüğünü konuşmak üzere Şair ve Senarist Yasin Usta bizlerle oluyor! Söyleşi sonrasında yazarın yeni kitabı Dandanakan Destanı için imza günü de düzenlenecektir. \n\n​🗓 Tarih: 23 Aralık Çarşamba\n\n⏰ Saat: 14.00\n\n📍 Yer: Eğitim Fakültesi Yunus Emre Konferans Salonu \n\n​Söyleşimize ve imza gününe tüm ilgilileri bekleriz!\n\nYTÜ Tarih ve Medeniyet Kulübü\n\nhttps://www.instagram.com/p/DhAlyhFx3oP/
+URL:https://www.instagram.com/p/DhAlyhFx3oP/
+LOCATION:Eğitim Fakültesi Yunus Emre Konferans Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DhLjvQgNN60-2026-12-23@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261223T160000
+DTEND;TZID=Europe/Istanbul:20261223T183000
+SUMMARY:Sky Lab: Bilgisayar Bilimleri Kulübü – OpenAI Codex ile Mobil Uygulama Atölyesi
+DESCRIPTION:🚀 Yapay zekâ desteğiyle kendi mobil uygulamanı geliştirmeye hazır mısın?\n\nYıldız Teknik Üniversitesi SKY LAB Kulübü ve OpenAI Codex iş birliğiyle düzenlenen bu workshop'ta\, OpenAI Codex kullanarak fikirden çalışan bir mobil uygulamaya uzanan geliştirme sürecini deneyimleyeceğiz.\n\nWorkshop boyunca Codex ile uygulama arayüzü oluşturmayı\, özellik geliştirmeyi\, kod yazmayı ve yapay zekâ destekli yazılım geliştirme süreçlerini uygulamalı olarak keşfedeceğiz.\n\nKendi fikrini hayata geçirmek ve yapay zekâ ile mobil uygulama geliştirmeyi öğrenmek istiyorsan seni de bekliyoruz!\n\nKonuşmacı: Altan Atabarut – OpenAI Codex İstanbul Elçisi\n \n📅 Tarih-Saat: 23 Aralık 2026\, 16.00-18.30\n📍 EEF-DB11\n🔗 Başvuru linki bio’da!\n\nhttps://www.instagram.com/p/DhLjvQgNN60/
+URL:https://www.instagram.com/p/DhLjvQgNN60/
+LOCATION:EEF-DB11
+END:VEVENT
+BEGIN:VEVENT
+UID:DhC5Ciixp_w-2026-12-23@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261223T170000
+DTEND;TZID=Europe/Istanbul:20261223T183000
+SUMMARY:Çocuk ve Eğitim Kulübü – Drama Atölyesi
+DESCRIPTION:🎭 ÇEK Ailesi\, sizleri keyifli bir drama atölyesine davet ediyoruz!\n\n11. Eğitim Zirvemizin son oturumunda bizlerle buluşan Doç. Dr. Yusuf Akyıl ile bu kez Türk PDR Derneği’nde gerçekleştireceğimiz drama atölyesinde bir araya geliyoruz.\n\nDramayı yaşayarak keşfetmek\, eğlenmek ve yeni deneyimler kazanmak için sizleri de aramızda görmek isteriz! 🌟\n\n📅 23 Aralık\n🕔 17.00 – 18.30\n\nKontenjan sınırlıdır. Katılmak isteyenler biografideki formu doldurarak başvuruda bulunabilir.\nSorularınız için bizlere özelden ulaşabilirsiniz. 💛 \n \nFormu dolduranların tekrar doldurmasına gerek yok.✨\n\nhttps://www.instagram.com/p/DhC5Ciixp_w/
+URL:https://www.instagram.com/p/DhC5Ciixp_w/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhLYNi-NdzP-2026-12-23@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261223T170000
+DTEND;TZID=Europe/Istanbul:20261223T190000
+SUMMARY:Kimya Teknolojileri Kulübü – İlaç Dünyası ve Kariyer Söyleşisi
+DESCRIPTION:İlaç dünyasını yakından tanımaya hazır mısın? 💊🤍\n\nFarklı firmalardan konuklarımızla Ar-Ge’den üretime\, kalite süreçlerinden kariyer fırsatlarına kadar merak edilen her şeyi konuşuyoruz! 🥳\n\nSiz de sektörün işleyişini keşfetmek ve merak ettiğiniz sorulara yanıt bulmak istiyorsanız 23 Aralık saat 17.00'de KMB-322’de görüşmek üzere! ✨\n\nBiodaki formdan başvurmayı unutmayın. Kontenjanımız sınırlıdır\, hepinizi bekliyoruz. 🌟‼️\n\nhttps://www.instagram.com/reel/DhLYNi-NdzP/
+URL:https://www.instagram.com/reel/DhLYNi-NdzP/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhIYagqRa5A-2026-12-23@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bilim ve Matematik Kulübü – Sosyal Sorumluluk Etkinliği
+DESCRIPTION:23 Aralık’ta kulüpçe sahadayız! 🌿✨\n\nSosyal sorumluluk yalnızca bir etkinlik değil\, birlikte üretebildiğimiz en güçlü bağ. Küçük bir adımın bile büyük bir fark yaratacağına inanıyor\, hepinizi bekliyoruz.\n\n📋 Katılım formu WhatsApp grubumuzda paylaşıldı.\n\nBilim ve matematikle kalın💙\n\nhttps://www.instagram.com/p/DhIYagqRa5A/
+URL:https://www.instagram.com/p/DhIYagqRa5A/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhNTouut-nz-2026-12-23@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kalite ve Verimlilik Kulübü – Show Yourself Şirket Oturumları
+DESCRIPTION:A mı\, B mi\, yoksa C şıkkı mı? 👀\nBizim cevabımız belli: C şıkkı\, Show Yourself! 💙\n\nÜç gün boyunca şirket oturumları\, vaka analizleri ve mülakat simülasyonlarıyla dolu bir deneyim seni bekliyor. Sen de bu deneyimin bir parçası ol\, fırsatları kaçırma!\n22-23-24 Aralık’ta görüşmek üzere! ⭐️\n\n📌Başvuru linkine biografiden ulaşabilirsiniz.\n\n#üniversite #ytü #kariyer\n\nhttps://www.instagram.com/reel/DhNTouut-nz/
+URL:https://www.instagram.com/reel/DhNTouut-nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg7yWLXIBTT-2026-12-24@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261224T160000
+DTEND;TZID=Europe/Istanbul:20261224T170000
+SUMMARY:Veri Bilimi Kulübü – Vodafone Teknoloji ve Veri Ofisi Gezisi
+DESCRIPTION:Veri Bilimi Kulübü ile birlikte kariyer dünyasının önde gelen markalarından Vodafone’un teknoloji ve veri odaklı çalışma yapısını yakından keşfetmeye hazır mısın? 🚀\n\nBu teknik gezide\; -Vodafone sunumu ile şirketin vizyonunu\, büyüme stratejisini ve global başarı hikayesini yakından tanıma\,\n-Alanında uzman ekiplerle bir araya geleceğin oturumlarda merak ettiklerini doğrudan sorma\,\n-Ofis gezisi ile çalışma ortamını yakından gözlemleme fırsatını elde ediyor olacaksın!\n\n📌 Not: Etkinlik kontenjanla sınırlıdır.\n🗓️24 Aralık 2026 Perşembe (16.00-17.00)\n🚌Ulaşım katılımcılara aittir.\n📎 Link Biyografide! \n\n#teknikgezi #vodafone #veribilimikulübü #Yıldıztekniküniversitesi #ytüvbk\n\nhttps://www.instagram.com/p/Dg7yWLXIBTT/
+URL:https://www.instagram.com/p/Dg7yWLXIBTT/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhQTb1aN4cw-2026-12-24@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261224T180000
+DTEND;TZID=Europe/Istanbul:20261224T200000
+SUMMARY:Yabancı Diller ve Çeviri Kulübü – Yapay Zeka Destekli Çeviri Atölyesi
+DESCRIPTION:🤖✨ TRANS-AI-TION: Yapay Zekâ Destekli Çeviri Sürecinde Eleştirel Düşünme ve Karar Verme Atölyesi\n\n🎙️ Dr. Öğr. Üyesi İrem Ceren Doğan – İstanbul Üniversitesi\n🎙️ Yapay Zekâ Uygulamaları Teknolojileri Uzmanı Miraç Birlik \n\n📅 24 Aralık Perşembe | ⏰ 18.00 – 20.00\n\n💻 Online – Microsoft Teams\n\n🎓Etkinliğimiz katılım belgelidir! \n\n⏳ Başvuru formumuz yarın akşam saat 20.00’de kapanacaktır. Kayıt olmak için formu doldurmayı unutmayın! https://forms.gle/VSJzdUxRgLVCsMZy6 #yildizteknikuniversitesi #ydc #yapayzeka #ceviri #atölye\n\nhttps://www.instagram.com/p/DhQTb1aN4cw/
+URL:https://www.instagram.com/p/DhQTb1aN4cw/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DhNTouut-nz-2026-12-24@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Kalite ve Verimlilik Kulübü – Show Yourself Şirket Oturumları
+DESCRIPTION:A mı\, B mi\, yoksa C şıkkı mı? 👀\nBizim cevabımız belli: C şıkkı\, Show Yourself! 💙\n\nÜç gün boyunca şirket oturumları\, vaka analizleri ve mülakat simülasyonlarıyla dolu bir deneyim seni bekliyor. Sen de bu deneyimin bir parçası ol\, fırsatları kaçırma!\n22-23-24 Aralık’ta görüşmek üzere! ⭐️\n\n📌Başvuru linkine biografiden ulaşabilirsiniz.\n\n#üniversite #ytü #kariyer\n\nhttps://www.instagram.com/reel/DhNTouut-nz/
+URL:https://www.instagram.com/reel/DhNTouut-nz/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhNyIbGODQR-2026-12-25@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;TZID=Europe/Istanbul:20261225T140000
+DTEND;TZID=Europe/Istanbul:20261225T160000
+SUMMARY:Ekonomi Kulübü – Kariyer seçeneklerini değerlendirirken hazineciliğin ne olduğunu ve sana neler katabileceğ…
+DESCRIPTION:Kariyer seçeneklerini değerlendirirken hazineciliğin ne olduğunu ve sana neler katabileceğini doğrudan bir profesyonelden dinlemeye hazır mısın?\n\nYTÜ Ekonomi Kulübü olarak Executive Sessions #2: Amfiden Finansın Kalbine — Hazine Masasının Hikayesi kapsamında Aktif Bank Hazine Satış Müdürü Anıl Boz’u ağırlıyoruz. Masanın tüm teknik detaylarına boğulmadan\; kariyer haritanda hazineciliğin nerede durduğunu\, bu birikimden nasıl faydalanabileceğini ve sahadaki gerçek çerçeveyi konuşacağız💥💥\n\n❗️Ayrıca etkinliğe katılan öğrencilerimiz etkinlik sonunda sertifika almaya hak kazanacak🫶🏻\n\n📅 25 Aralık Cuma\n⏰ 14.00\n📍 İİBF Murat Demircioğlu Konferans Salonu\n\nhttps://www.instagram.com/p/DhNyIbGODQR/
+URL:https://www.instagram.com/p/DhNyIbGODQR/
+LOCATION:İİBF Murat Demircioğlu Konferans Salonu
+END:VEVENT
+BEGIN:VEVENT
+UID:DhSk9gXM_Hi-2026-12-26@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sosyal Sorumluluk Kulübü – Dönemin son etkinliği olan Okul Renklendirme projemiz için yola çıkıyoruz
+DESCRIPTION:Dönemin son etkinliği olan Okul Renklendirme projemiz için yola çıkıyoruz!\n\n​YTÜ Sosyal Sorumluluk Kulübü olarak bu kez Beyoğlu Piri Reis Ortaokulu’nu renklendiriyoruz. Duvarlara hep birlikte neşe ve renk katmak için tüm gönüllülerimizi etkinliğimize bekliyoruz. 🖌️🎨\n\n​🗓 Tarih: 26-27 Aralık\n📍 Konum: Beyoğlu Piri Reis Ortaokulu\n\nhttps://www.instagram.com/p/DhSk9gXM_Hi/
+URL:https://www.instagram.com/p/DhSk9gXM_Hi/
+LOCATION:Beyoğlu Piri Reis Ortaokulu
+END:VEVENT
+BEGIN:VEVENT
+UID:DhSk9gXM_Hi-2026-12-27@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Sosyal Sorumluluk Kulübü – Dönemin son etkinliği olan Okul Renklendirme projemiz için yola çıkıyoruz
+DESCRIPTION:Dönemin son etkinliği olan Okul Renklendirme projemiz için yola çıkıyoruz!\n\n​YTÜ Sosyal Sorumluluk Kulübü olarak bu kez Beyoğlu Piri Reis Ortaokulu’nu renklendiriyoruz. Duvarlara hep birlikte neşe ve renk katmak için tüm gönüllülerimizi etkinliğimize bekliyoruz. 🖌️🎨\n\n​🗓 Tarih: 26-27 Aralık\n📍 Konum: Beyoğlu Piri Reis Ortaokulu\n\nhttps://www.instagram.com/p/DhSk9gXM_Hi/
+URL:https://www.instagram.com/p/DhSk9gXM_Hi/
+LOCATION:Beyoğlu Piri Reis Ortaokulu
+END:VEVENT
+BEGIN:VEVENT
+UID:DhVCtO_MI80-2026-12-27@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:⏳ Son tarih: Kalite ve Verimlilik Kulübü – Winter Camp Son Başvuru
+DESCRIPTION:Winter Camp ile geleceğin bankacılığını keşfet! Dijital becerilerini geliştir\, global bir bakış açısı kazan ve kurumsal hayata hazırlan.\n\nAlanında uzman isimlerle bir araya geleceğin\, interaktif eğitimlerle kendini geliştireceğin bu deneyimde kariyerine güçlü bir başlangıç yap! 💙\n\n🎓 Üniversite 1. ve 2. sınıf öğrencilerine özel\n💻 Online\n⏳ 2 hafta\n📜 Sertifikalı eğitim programı\n📅 Program Tarihleri: 25 Ocak – 5 Şubat 2027\n📌 Son Başvuru Tarihi: 27 Aralık\n\nGeleceğine yön vermek için link anbeankampus bio’da\, hemen başvur!\n\nYeteneklerin parladığı yere davetlisin! ✨\n\nhttps://www.instagram.com/p/DhVCtO_MI80/
+URL:https://www.instagram.com/p/DhVCtO_MI80/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DhYN907RaK2-2026-12-29@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Kalite ve Verimlilik Kulübü – Kolay Gelsin İkram Standı
+DESCRIPTION:Final haftasının yoğun temposuna tatlı bir mola! ☕️\n\nKalite ve Verimlilik Kulübü olarak Kolay Gelsin projemizle bu dönem de yanınızdayız! Lezzetli ikramlarımız ve küçük sürprizlerimizle final haftanıza biraz enerji\, biraz da mutluluk katmak için sizleri bekliyoruz.\n\nDerslerinize kısa bir ara vermek\, tatlı bir mola vermek ve standımıza uğramak için hepinizi bekliyoruz!\n\n📅 28-29-30 Aralık\n📍 Davutpaşa Yeni Kütüphane\n\nHepinize finallerinizde başarılar! Unutmayın\, başarıya giden yolda tatlı bir durak var.\n\nhttps://www.instagram.com/p/DhYN907RaK2/
+URL:https://www.instagram.com/p/DhYN907RaK2/
+LOCATION:Davutpaşa Yeni Kütüphane
+END:VEVENT
+BEGIN:VEVENT
+UID:DhYN907RaK2-2026-12-30@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Kalite ve Verimlilik Kulübü – Kolay Gelsin İkram Standı
+DESCRIPTION:Final haftasının yoğun temposuna tatlı bir mola! ☕️\n\nKalite ve Verimlilik Kulübü olarak Kolay Gelsin projemizle bu dönem de yanınızdayız! Lezzetli ikramlarımız ve küçük sürprizlerimizle final haftanıza biraz enerji\, biraz da mutluluk katmak için sizleri bekliyoruz.\n\nDerslerinize kısa bir ara vermek\, tatlı bir mola vermek ve standımıza uğramak için hepinizi bekliyoruz!\n\n📅 28-29-30 Aralık\n📍 Davutpaşa Yeni Kütüphane\n\nHepinize finallerinizde başarılar! Unutmayın\, başarıya giden yolda tatlı bir durak var.\n\nhttps://www.instagram.com/p/DhYN907RaK2/
+URL:https://www.instagram.com/p/DhYN907RaK2/
+LOCATION:Davutpaşa Yeni Kütüphane
+END:VEVENT
+BEGIN:VEVENT
+UID:Dgsihk2sQzT-2026-12-31@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:⏳ Son tarih: Mentorluk Kulübü – DailyGood İndirim Kampanyası
+DESCRIPTION:Ders arası acıkınca çözümü uzakta aramadık\, hemen DailyGood’a baktık! 🍔✨\n\nÜstelik uygulamayı indirip yeni üye olanlara özel ilk 10 siparişin her birinde 100 TL\, toplamda 1.000 TL indirim anında hesaba tanımlanıyor. 31 Aralık 2026’ya kadar bu fırsatı kaçırmayın\, siz de bugün ne yiyeceğinizi avantajlı fiyatlarla seçin! \n\nEtkinliklerimizdeki destekleri ve bu keyifli iş birliği için DailyGood ailesine çok teşekkür ederiz. 💙\n\n#ytü #yıldıztekniküniversitesi #işbirliği\n\nhttps://www.instagram.com/reel/Dgsihk2sQzT/
+URL:https://www.instagram.com/reel/Dgsihk2sQzT/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhN-DO0otOo-2027-01-07@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:İşletme Kulübü – Yılın Yıldızları Ödül Töreni
+DESCRIPTION:Çeyrek asırlık geleneğiyle başarıları ve 2026’nın yıldızlarını buluşturan bu özel gecede 25. kez bir araya geliyoruz! Altınyıldız Classics Yılın Yıldızları Ödül Töreni\, 7 Ocak Perşembe günü Davutpaşa Kongre ve Kültür Merkezi’nde gerçekleşecek!\n#yilinyildizlari #altinyildizclassics\n\nhttps://www.instagram.com/p/DhN-DO0otOo/
+URL:https://www.instagram.com/p/DhN-DO0otOo/
+LOCATION:Kültür Merkezi
+END:VEVENT
+BEGIN:VEVENT
+UID:DgX7YufIDhk-2027-01-18@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Uluslararası Staj Değişim Kulübü – Linz Twinning Programı Gezisi
+DESCRIPTION:🇹🇷🤝🇦🇹 IAESTE LC Yıldız × IAESTE LC Linz\n⠀\n18–23 Ocak tarihlerinde gerçekleşecek Linz Twinning programımızda bize katılın! ❄️🇦🇹\n⠀\nKış atmosferinde kültürel paylaşım\, yeni dostluklar ve unutulmaz anılar sizi bekliyor. ✨\n⠀\nBaşvuru linki bio’da! 🔗\n\nBaşvuru bitiş tarihi 3 Kasım \n\n#iaesteaustria #iaesteyildiz #twinning\n\nhttps://www.instagram.com/p/DgX7YufIDhk/
+URL:https://www.instagram.com/p/DgX7YufIDhk/
+END:VEVENT
+BEGIN:VEVENT
+UID:DgX7YufIDhk-2027-01-23@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Uluslararası Staj Değişim Kulübü – Linz Twinning Programı Gezisi
+DESCRIPTION:🇹🇷🤝🇦🇹 IAESTE LC Yıldız × IAESTE LC Linz\n⠀\n18–23 Ocak tarihlerinde gerçekleşecek Linz Twinning programımızda bize katılın! ❄️🇦🇹\n⠀\nKış atmosferinde kültürel paylaşım\, yeni dostluklar ve unutulmaz anılar sizi bekliyor. ✨\n⠀\nBaşvuru linki bio’da! 🔗\n\nBaşvuru bitiş tarihi 3 Kasım \n\n#iaesteaustria #iaesteyildiz #twinning\n\nhttps://www.instagram.com/p/DgX7YufIDhk/
+URL:https://www.instagram.com/p/DgX7YufIDhk/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhVCtO_MI80-2027-01-25@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Kalite ve Verimlilik Kulübü – Winter Camp Bankacılık Eğitimi
+DESCRIPTION:Winter Camp ile geleceğin bankacılığını keşfet! Dijital becerilerini geliştir\, global bir bakış açısı kazan ve kurumsal hayata hazırlan.\n\nAlanında uzman isimlerle bir araya geleceğin\, interaktif eğitimlerle kendini geliştireceğin bu deneyimde kariyerine güçlü bir başlangıç yap! 💙\n\n🎓 Üniversite 1. ve 2. sınıf öğrencilerine özel\n💻 Online\n⏳ 2 hafta\n📜 Sertifikalı eğitim programı\n📅 Program Tarihleri: 25 Ocak – 5 Şubat 2027\n📌 Son Başvuru Tarihi: 27 Aralık\n\nGeleceğine yön vermek için link anbeankampus bio’da\, hemen başvur!\n\nYeteneklerin parladığı yere davetlisin! ✨\n\nhttps://www.instagram.com/p/DhVCtO_MI80/
+URL:https://www.instagram.com/p/DhVCtO_MI80/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DhVCtO_MI80-2027-02-05@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Kalite ve Verimlilik Kulübü – Winter Camp Bankacılık Eğitimi
+DESCRIPTION:Winter Camp ile geleceğin bankacılığını keşfet! Dijital becerilerini geliştir\, global bir bakış açısı kazan ve kurumsal hayata hazırlan.\n\nAlanında uzman isimlerle bir araya geleceğin\, interaktif eğitimlerle kendini geliştireceğin bu deneyimde kariyerine güçlü bir başlangıç yap! 💙\n\n🎓 Üniversite 1. ve 2. sınıf öğrencilerine özel\n💻 Online\n⏳ 2 hafta\n📜 Sertifikalı eğitim programı\n📅 Program Tarihleri: 25 Ocak – 5 Şubat 2027\n📌 Son Başvuru Tarihi: 27 Aralık\n\nGeleceğine yön vermek için link anbeankampus bio’da\, hemen başvur!\n\nYeteneklerin parladığı yere davetlisin! ✨\n\nhttps://www.instagram.com/p/DhVCtO_MI80/
+URL:https://www.instagram.com/p/DhVCtO_MI80/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DgkRnRiqrNC-2027-03-08@iyte-takvim
+DTSTAMP:20261229T071812Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Bilim ve Matematik Kulübü – 8 Mart Dünya Kadınlar Günü Kutlaması
+DESCRIPTION:Bugün kampüslerde özgürce okuyabiliyor\, laboratuvarlarda geleceği tasarlayabiliyor ve sesimizi tüm dünyaya duyurabiliyorsak\; bunu bir asır önce kadını toplumun en ön sırasına yerleştiren Mustafa Kemal Atatürk’e borçluyuz.\n\nBize sadece seçme ve seçilme hakkını değil\, kendi ayaklarımız üzerinde durma gücünü ve “yapabilirsin” inancını miras bıraktı. Atatürk’ün açtığı bu yolda\, aklın ve bilimin ışığında ilerleyen tüm kadınların 8 Mart Dünya Kadınlar Günü kutlu olsun! ✨\n\nYıldız Teknik Üniversitesi \nBilim ve Matematik Kulübü\n\nhttps://www.instagram.com/p/DgkRnRiqrNC/
+URL:https://www.instagram.com/p/DgkRnRiqrNC/
+END:VEVENT
+END:VCALENDAR
