@@ -125,6 +125,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg-eIYCRBLV-2027-01-03": {
+  "tur": "Yarışma",
+  "baslik": "Yeni Yıl Çekilişi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "Dg-elmbAEjw-2026-12-17": {
   "tur": "Toplantı",
   "baslik": "Birim Tanıtım ve Planlama Toplantısı",
@@ -177,6 +183,12 @@
   "tur": "Kermes & Stant",
   "baslik": "Dayanışma Kermesi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg-o3W_N-j0-2026-12-17": {
+  "tur": "Kermes & Stant",
+  "baslik": "Winterfest Standı ve Dart Oyunu",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg-oGCCJ4gk-2026-12-19": {
@@ -249,6 +261,12 @@
   "tur": "Gezi",
   "baslik": "A Day at Çimsa Teknik Gezisi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg0GP7Poktp-2026-12-15": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Pandas ile Veri Analizi Atölyesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg0HfA1teIk-2026-12-14": {
@@ -369,6 +387,30 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Product & Marketing Career Days",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg2MNEXDUPe-2026-12-15": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Women's Signature: Özge Bülbül Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dg2SMQkoFda-2026-12-23": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Kariyer Günleri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dg2SMQkoFda-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Kariyer Günleri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dg2TMdmoB4r-2026-12-12": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Defile Projesi İçin Tasarımcı Başvurusu",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg2ZbyfiFwe-2026-12-20": {
@@ -539,6 +581,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg50_u9RQhw-2026-12-15": {
+  "tur": "Film Gösterimi",
+  "baslik": "Lars and the Real Girl Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dg5H2CaAjPK-2026-12-20": {
   "tur": "Gezi",
   "baslik": "Gaziemir Kent Ormanı Doğa Yürüyüşü",
@@ -561,6 +609,12 @@
   "tur": "Diğer",
   "baslik": "Genç Yazarlar Topluluğu Tanıtımı",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg5P8UNo6eA-2026-12-15": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Borsa 101 Semineri",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg5PewmBNMg-2026-12-25": {
@@ -603,6 +657,12 @@
   "tur": "Atölye & Eğitim",
   "baslik": "Dr. Jekyll ve Bay Hyde Kitap Okuma Atölyesi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg5XlBwNYHY-2026-12-17": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Yılbaşı Taş İşleme ve Süsleme Etkinliği",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg5arJ4xvkB-2026-12-18": {
@@ -671,6 +731,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg5yFCOtpne-2026-12-21": {
+  "tur": "Film Gösterimi",
+  "baslik": "Portrait of a Lady on Fire Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dg63NpeN60D-2026-12-16": {
   "tur": "Film Gösterimi",
   "baslik": "Agora Filmi Gösterimi",
@@ -699,6 +765,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "AI Talks Etkinliği",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg6yuQbtFK1-2026-12-18": {
+  "tur": "Yarışma",
+  "baslik": "The Investment Track: Portföy Yarışması",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg736xCNnG8-2026-12-19": {
@@ -815,6 +887,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg7XVwYgfKW-2026-12-17": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Winterfest Twister ve Yama Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dg7YJGWDWrY-2026-12-21": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Beste Naz Karaca Söyleşisi",
@@ -869,6 +947,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg7kGnqopzh-2026-12-15": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Who Founded What? Eşleştirme Oyunu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dg7ltZatGO--2026-12-15": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Kırılma Noktası Girişimcilik Zirvesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dg7mCFSNoF8-2026-12-20": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Yapay Zeka Günü",
@@ -911,10 +1001,22 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg7tXdYtoHW-2026-12-18": {
+  "tur": "Film Gösterimi",
+  "baslik": "The Conformist Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dg7tarYNsyJ-2026-12-16": {
   "tur": "Toplantı",
   "baslik": "Feedback Komitesi Toplantısı",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg7uaSDIUx_-2026-12-25": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Spor Psikolojisi Semineri: Ece Ünlü",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg7ucqcNeXs-2026-12-18": {
@@ -1001,10 +1103,34 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dg8LkSHBJ0y-2026-12-15": {
+  "tur": "Film Gösterimi",
+  "baslik": "Dune: Çöl Gezegeni Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dg8LkSHBJ0y-2026-12-16": {
+  "tur": "Film Gösterimi",
+  "baslik": "Dune: Çöl Gezegeni Bölüm İki Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dg9-nY_ASP7-2026-12-19": {
   "tur": "Söyleşi & Seminer",
   "baslik": "RECON Etkinliği",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg92umRNK7o-2026-12-18": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Yılbaşı Ağacı Süsü Boyama Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dg93DKOtg0J-2026-12-17": {
+  "tur": "Konser & Sahne",
+  "baslik": "Winterfest Müzik Performansı",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dg9I6m8okQ1-2026-12-17": {
@@ -1101,6 +1227,12 @@
   "tur": "Spor",
   "baslik": "Ünilig Maç Hikayesi Yayını",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dg9xPl6IPNi-2026-12-18": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Niyet ve Vizyon Atölyesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgLheAjsSJP-2026-12-03": {
@@ -1661,6 +1793,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgZ-M9NOyJI-2026-12-03": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Mustafa Yusuf Aksoy ile Kariyer ve Teknoloji Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgZ-lK2ttza-2026-12-04": {
   "tur": "Gezi",
   "baslik": "Metro Hatti Şantiye Gezisi",
@@ -1679,6 +1817,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgZ3QTLtJkO-2026-12-04": {
+  "tur": "Parti",
+  "baslik": "Yılbaşı Kutlaması",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgZ3xzgNUbB-2026-12-11": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Geleceğin Hukukçuları İçin Kariyer Rehberi",
@@ -1695,6 +1839,30 @@
   "tur": "Eğlence Gecesi",
   "baslik": "Quiz Night",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgZVhSmIit1-2026-12-08": {
+  "tur": "Başvuru & İlan",
+  "baslik": "HackhatES: Free Your Story! Son Başvuru",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgZVhSmIit1-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "HackhatES: Free Your Story! Yarışması",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgZZeKUMD0g-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgZZeKUMD0g-2026-12-13": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgZhw7Coes_-2026-12-03": {
@@ -1739,6 +1907,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgaBiR_tOF2-2026-12-01": {
+  "tur": "Film Gösterimi",
+  "baslik": "MARTY SUPREME Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgaFaJiN0qR-2026-12-09": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Türk Deniz Hukukunun Değerlendirilmesi Paneli",
@@ -1767,6 +1941,18 @@
   "tur": "Eğlence Gecesi",
   "baslik": "Karaoke Night",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgaNiSBgicj-2026-12-08": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Teorik Kış Dağcılığı Eğitimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgaNiSBgicj-2026-12-10": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Teorik Kış Dağcılığı Eğitimi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgaOiNjt7oe-2026-12-04": {
@@ -1835,10 +2021,22 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgac00jxM6N-2026-12-08": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "TEDxKHAS Konferansı",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgaclzTIYLV-2026-12-09": {
   "tur": "Konser & Sahne",
   "baslik": "Nihal Atsız Anma Gecesi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dgae4uSImDY-2026-12-05": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Hazine Avı Etkinliği",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dgafh8tDerS-2026-12-05": {
@@ -1887,6 +2085,18 @@
   "tur": "Konser & Sahne",
   "baslik": "Akustik Konserler ve Söyleşi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dgaws3WRQM2-2026-12-05": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Bilge Köprülü ile Deri Tasarım Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgaws3WRQM2-2026-12-12": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Bilge Köprülü ile Deri Tasarım Atölyesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgazzlvoyI8-2026-12-03": {
@@ -1967,6 +2177,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgcHMpuNzq_-2026-12-03": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Muhteşem Yüzyıl Temalı Bilgi Yarışması",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgcKRNyRxbs-2026-12-03": {
   "tur": "Sosyal Sorumluluk",
   "baslik": "Potlaç Etkinligi ve Film Gosterimi",
@@ -2003,6 +2219,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgcS0dZNyVt-2026-12-04": {
+  "tur": "Parti",
+  "baslik": "Yılbaşı Partisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgcWyewiCZo-2026-12-01": {
   "tur": "Toplantı",
   "baslik": "Koro Provası",
@@ -2015,6 +2237,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgc_PLEuvF0-2026-12-07": {
+  "tur": "Kermes & Stant",
+  "baslik": "Hukuk Kariyer Fuarı",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgcafjaRUs2-2026-12-03": {
   "tur": "Atölye & Eğitim",
   "baslik": "Drawing Night Cizim Atolyesi",
@@ -2025,6 +2253,18 @@
   "tur": "Gezi",
   "baslik": "Nordex Enerji Teknik Gezisi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgckeUjoOZb-2026-12-07": {
+  "tur": "Diğer",
+  "baslik": "Finans Etkinliği",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgckeUjoOZb-2026-12-09": {
+  "tur": "Diğer",
+  "baslik": "Finans Etkinliği",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgclBhAILCc-2026-12-06": {
@@ -2153,6 +2393,24 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgeejqpI5pd-2026-12-11": {
+  "tur": "Konser & Sahne",
+  "baslik": "IVE 2026 PMGC Konseri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgeejqpI5pd-2026-12-12": {
+  "tur": "Parti",
+  "baslik": "Alan Walker ile WOW Party",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgeejqpI5pd-2026-12-13": {
+  "tur": "Konser & Sahne",
+  "baslik": "OneRepublic ve Motive 2026 PMGC Konserleri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgevaO9CfAT-2026-12-09": {
   "tur": "Toplantı",
   "baslik": "Olağan Genel Kurul Toplantısı",
@@ -2169,6 +2427,18 @@
   "tur": "Toplantı",
   "baslik": "Olağan Genel Kurul Toplantısı",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgewlsssThG-2026-12-11": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Eylül Turan ve Gyulten Özkan ile Sohbet",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgezPHHxVnZ-2026-12-07": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Uğur Gürer ile Bankacılıkta Finansal Risk Yönetimi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dgf49CNNxT9-2026-12-08": {
@@ -2315,6 +2585,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgh--UPgWpr-2026-12-07": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Ahmet Aydın ile Hukuktan Devlet Yönetimine",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dgh-8zpKlyi-2026-12-07": {
   "tur": "Başvuru & İlan",
   "baslik": "Startup Day Kayit",
@@ -2361,6 +2637,12 @@
   "tur": "Diğer",
   "baslik": "Paralaks Etkinlikleri",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DghN2yROifX-2026-12-08": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "ROBOTALK: Yusufhan Ali Üstün Söyleşisi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DghP0W8ttIv-2026-12-07": {
@@ -2453,10 +2735,22 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgiXz1rtBHR-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "HackhatES Reklam Filmi Hackathonu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dgije3mRu0z-2026-12-04": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Türkiye Madencilik Zirvesi Katılımı",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dgijq_phnFt-2026-12-11": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Meslekleri Paneli",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dgj1Da5NoPk-2026-12-16": {
@@ -2597,6 +2891,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgkyCumtzhy-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "HackhatES Yapay Zekâ Reklam Filmi Hackathonu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgkzO8cIuK--2026-12-06": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Yeşil Perspektif Söyleşisi",
@@ -2633,6 +2933,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgm9GtLKdtD-2026-12-07": {
+  "tur": "Film Gösterimi",
+  "baslik": "The Voice of Hind Rajab Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgm9GtLKdtD-2026-12-10": {
+  "tur": "Film Gösterimi",
+  "baslik": "The Voice of Hind Rajab Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dgm9b6xAkHO-2026-12-07": {
   "tur": "Konser & Sahne",
   "baslik": "Katman Açılış ve Dans Gösterisi",
@@ -2651,6 +2963,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgmjrrtqPVJ-2026-12-18": {
+  "tur": "Yarışma",
+  "baslik": "Ödüllü PortföyLigi Yarışması",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dgmp8-9tDLk-2026-12-07": {
   "tur": "Başvuru & İlan",
   "baslik": "Kış Şehirleri Fotoğraf Yarışması Başvurusu",
@@ -2667,6 +2985,12 @@
   "tur": "Yarışma",
   "baslik": "Kış Şehirleri Fotoğraf Yarışması",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgmsMudKkkF-2026-12-18": {
+  "tur": "Yarışma",
+  "baslik": "Ödüllü PortföyLigi Yarışması",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgmvrvKtOqE-2026-12-10": {
@@ -2691,6 +3015,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Sınırlar Aşan Kadınlar Buluşmaları",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgnKAQ1tjj8-2026-12-08": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Gamenight: Prime Oyun Gecesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgnOBUcIyDa-2026-12-08": {
@@ -2783,6 +3113,54 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgo-SZ-oYCm-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgo-SZ-oYCm-2026-12-13": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgo55jJODsS-2026-12-10": {
+  "tur": "Gezi",
+  "baslik": "TÜBİTAK Uzay Teknik Gezisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgo82Slx0LA-2026-12-07": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Emrah Polat ile Dijital Yayıncılık Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgo_k_suYAV-2026-12-08": {
+  "tur": "Film Gösterimi",
+  "baslik": "Dune: Part One & Part Two Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgp0EZIx4rc-2026-12-23": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Kariyer Günleri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgp0EZIx4rc-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Kariyer Günleri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgp3sgghPqq-2026-12-10": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Akustik Takılmacalar Müzik Akşamı",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dgp8X8HIhMZ-2026-12-10": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Yurt Dışından Mezunlar: New York",
@@ -2799,6 +3177,18 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Savunma Sanayisinde Mühendislik Perspektifi Söyleşisi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgpFcl0N2FJ-2026-12-08": {
+  "tur": "Başvuru & İlan",
+  "baslik": "HackhatES Yarışması Son Başvuru",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgpFcl0N2FJ-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "HackhatES Reklam Filmi Yarışması",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgpMxT-COjq-2027-02-27": {
@@ -2903,6 +3293,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgph11RiCre-2026-12-08": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "TEDxKHAS: Tuba Ünsal Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgpj5fqOLr8-2026-12-09": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Money Talks with Graduates: Cansu Sipahi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgplVk0MWgl-2026-12-10": {
   "tur": "Söyleşi & Seminer",
   "baslik": "AIDS Farkindalik Semineri",
@@ -2943,6 +3345,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Sektorun Liderleri: Erdermir",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgptWp2tnzO-2026-12-11": {
+  "tur": "Film Gösterimi",
+  "baslik": "Almost Famous Film Gösterimi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgptjxuCCMO-2026-12-15": {
@@ -2993,6 +3401,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgpz5-1N-cg-2026-12-07": {
+  "tur": "Diğer",
+  "baslik": "Kampüste Spotify Şarkıları Röportajı",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgqCBS0xGXu-2026-12-11": {
   "tur": "Söyleşi & Seminer",
   "baslik": "5. Gıdanın Yıldızları Zirvesi",
@@ -3035,6 +3449,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgr-K6dCEzT-2026-12-18": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Adelaide Kitabı Okuma Grubu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dgr0JHOO_FS-2026-12-09": {
   "tur": "Söyleşi & Seminer",
   "baslik": "16. Gelişim Platformu Oturumları",
@@ -3063,6 +3483,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Türk Deniz Hukuku Konferansı",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dgr7GrsNGG9-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "HackathES: HeyGen ile Reklam Filmi Hackathonu",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "Dgr7c58KuT2-2026-12-11": {
@@ -3155,6 +3581,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgsLyU5shvT-2026-12-23": {
+  "tur": "Konser & Sahne",
+  "baslik": "12. Gece Tiyatro Oyunu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgsRyRfof9A-2026-12-11": {
   "tur": "Söyleşi & Seminer",
   "baslik": "5. Gıdanın Yıldızları Zirvesi",
@@ -3207,6 +3639,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "planTalks Etkinliği",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgsWfTFOvVt-2026-12-10": {
+  "tur": "Film Gösterimi",
+  "baslik": "Casino Royale Film Gösterimi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgsYqMPRWpN-2026-12-24": {
@@ -3365,6 +3803,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgu9Hx_grAR-2026-12-15": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "FeBook: Kendine Ait Bir Oda Tartışması",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dgu9ssto04f-2026-12-10": {
   "tur": "Atölye & Eğitim",
   "baslik": "Yeni Yil Agaci Susleme Etkinligi",
@@ -3413,6 +3857,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DguS3M9xPwm-2026-12-10": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "İftar Buluşması ve Feyza Şahban ile Sohbet",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DguStUZiNLQ-2026-12-17": {
   "tur": "Atölye & Eğitim",
   "baslik": "Uluslararası İHA Eğitimi - Innonest",
@@ -3441,6 +3891,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Vaporwave Estetiği Sunumu",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DguWEj1uKBs-2026-12-11": {
+  "tur": "Film Gösterimi",
+  "baslik": "Nosferatu, The Exorcist ve Antichrist Film Gecesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DguYWldCONS-2026-12-12": {
@@ -3485,6 +3941,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgurWV3tWNs-2026-12-15": {
+  "tur": "Film Gösterimi",
+  "baslik": "Dune: Çöl Gezegeni Film Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgurWV3tWNs-2026-12-16": {
+  "tur": "Film Gösterimi",
+  "baslik": "Dune: Çöl Gezegeni Bölüm İki Gösterimi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgurYwwt0o4-2026-12-15": {
   "tur": "Atölye & Eğitim",
   "baslik": "BWTS ve Separator Sökme-Takma Eğitimi",
@@ -3495,6 +3963,18 @@
   "tur": "Gezi",
   "baslik": "Teknik Gezi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dguure3sFXn-2026-12-14": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Mum Yapımı ve Kavanoz Süsleme Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DguxVJ9tfta-2026-12-10": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Kutu Oyunları Gecesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DguyTsaiwPy-2026-12-12": {
@@ -3573,6 +4053,54 @@
   "tur": "Atölye & Eğitim",
   "baslik": "SQL Code Night Buluşması",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgvVbaNMeCW-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgvVbaNMeCW-2026-12-13": {
+  "tur": "Konser & Sahne",
+  "baslik": "OneRepublic 2026 PMGC Açılış Konseri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgvVkpzsXAQ-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgvVkpzsXAQ-2026-12-12": {
+  "tur": "Parti",
+  "baslik": "Alan Walker ile WOW Party",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgvVkpzsXAQ-2026-12-13": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgvVrx9MlfZ-2026-12-11": {
+  "tur": "Yarışma",
+  "baslik": "2026 PUBG MOBILE Global Championship",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgvVrx9MlfZ-2026-12-12": {
+  "tur": "Konser & Sahne",
+  "baslik": "Motive 2026 PMGC Konseri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgvVrx9MlfZ-2026-12-13": {
+  "tur": "Konser & Sahne",
+  "baslik": "Motive 2026 PMGC Final Konseri",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgvXFP8ts2b-2026-12-13": {
@@ -3681,6 +4209,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "InterCView Mülakat Simülasyonları ve Konferans",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgxGX1yIQUy-2026-12-17": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Yılbaşı Süsü Tasarım ve Boyama Atölyesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DgxGuCWFy6t-2026-12-12": {
@@ -3857,6 +4391,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgz974aK6SI-2026-12-16": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Mecit Ömür Öztürk ile İlham ve İnsan Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "Dgz9bppIa6--2026-12-15": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Erdem Kaynar ile Borsa 101 Semineri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgzAsL7tWxf-2026-12-11": {
   "tur": "Yarışma",
   "baslik": "LC Waikiki Case Study Etkinliği",
@@ -3941,6 +4487,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgziYskIKs8-2026-12-21": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Av. Fatih Işık ile Tahkimde Kariyer Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DgzndGDR0zt-2026-12-15": {
   "tur": "Film Gösterimi",
   "baslik": "Avengers Infinity War & Endgame Film Gecesi",
@@ -4007,6 +4559,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhA2q5zNguf-2026-12-23": {
+  "tur": "Konser & Sahne",
+  "baslik": "12. Gece Tiyatro Oyunu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhA3aTKo4AB-2026-12-19": {
   "tur": "Söyleşi & Seminer",
   "baslik": "PlantTalks Etkinliği",
@@ -4025,6 +4583,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhAAesPt7HV-2026-12-21": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Dağlar Özkan ile Yatırım Araştırması Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhAG-QPAU34-2026-12-16": {
   "tur": "Söyleşi & Seminer",
   "baslik": "ESMİT SUMMIT'26",
@@ -4035,6 +4599,12 @@
   "tur": "Kermes & Stant",
   "baslik": "Yılbaşı Market Standı",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhAOrndIKbh-2026-12-17": {
+  "tur": "Kermes & Stant",
+  "baslik": "Winterfest Standı ve Kart Oyunu",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhAQXaONp1i-2026-12-16": {
@@ -4109,6 +4679,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhAbHDhoe2R-2026-12-16": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Winter Fest: Yılbaşı Süsü Boyama Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhAdNGbADT3-2026-12-22": {
   "tur": "Gezi",
   "baslik": "Webrazzi Sessions Builders İstanbul Gezisi",
@@ -4143,6 +4719,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Soy Soylama Boy Boylama Epik Anlatım Söyleşisi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhApnKJNWwX-2026-12-17": {
+  "tur": "Film Gösterimi",
+  "baslik": "BIG5 Yeni Bölüm Gösterimi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhAtbd_tlOq-2026-12-17": {
@@ -4187,6 +4769,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhBDCIFIjgE-2026-12-18": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Prof. Alkan Kabakçıoğlu ile İstatistiksel Fizik Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DhBF9k4RfSL-2026-12-17": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Fotoğraf Üzerine Nakış Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhBFOykNBN4-2026-12-22": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Bir Şefin Michelin'e Giden Yolculuğu Söyleşisi",
@@ -4203,6 +4797,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "CHEMTALKS'27 Sektör Buluşması",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhBJJAPo9cb-2026-12-25": {
+  "tur": "Gezi",
+  "baslik": "Yargıtay Ziyareti",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhBPhTmNZak-2026-12-23": {
@@ -4235,10 +4835,22 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhC3ZkbtAp2-2026-12-17": {
+  "tur": "Kermes & Stant",
+  "baslik": "Winterfest Standı ve Fiyatı Bil Düellosu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhC5Ciixp_w-2026-12-23": {
   "tur": "Atölye & Eğitim",
   "baslik": "Drama Atölyesi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhC5TBnqc6s-2026-12-17": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Şiirde Hakikat, Zekâda Yapaylık: Şiire İki Bakış",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhC5rfixVYt-2026-12-16": {
@@ -4317,6 +4929,12 @@
   "tur": "Atölye & Eğitim",
   "baslik": "Agentic AI Workshop",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhD0RXaBasd-2026-12-18": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Make Night Atölye Gecesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhD5a6Wo1gG-2026-12-20": {
@@ -4643,6 +5261,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhFimhLKp0c-2026-12-22": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Hayal Tablosu Hazırlama Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhFovkStwGJ-2026-12-27": {
   "tur": "Yarışma",
   "baslik": "Sustainathon Final Sunumları",
@@ -4799,6 +5423,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhIWmHrNP_R-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "NeuroTech Vision: Biyoelektronik Tıp Söyleşisi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhIXGHxIgCl-2026-12-22": {
   "tur": "Söyleşi & Seminer",
   "baslik": "BAE Staj Deneyimi Söyleşisi",
@@ -4827,6 +5457,18 @@
   "tur": "Konser & Sahne",
   "baslik": "Akustik Konser ve Film Gösterimi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhIcq9LiJ9w-2026-12-23": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Büroları ile Kariyer Günleri",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DhIcq9LiJ9w-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Büroları ile Kariyer Günleri",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhIf8LcoOAg-2026-12-23": {
@@ -4871,10 +5513,22 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhIvnppAjzQ-2026-12-23": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Dijital Vision Board Atölyesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhIvoVuhhYt-2026-12-22": {
   "tur": "Atölye & Eğitim",
   "baslik": "IYTE Bootcamp: Once Spec, Sonra Kod",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhK-ft4iBT0-2026-12-24": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Hukuk Kariyer Günleri",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhK20vCz55u-2026-12-21": {
@@ -4965,6 +5619,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "JTI ile Sektör Günleri",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhL1oVwtC72-2026-12-25": {
+  "tur": "Film Gösterimi",
+  "baslik": "Yılbaşı Özel Film Maratonu",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhLEehEPIrd-2026-12-22": {
@@ -5489,6 +6149,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhP5GmztNor-2026-12-28": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "İngilizce AI Workshop",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DhP5MmDpcyv-2026-12-25": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Yeni Yıl Oyun ve Ayraç Tasarım Etkinliği",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhP_r8iNzhT-2026-12-23": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Hidrojen Enerji Sistemleri Söyleşisi",
@@ -5531,6 +6203,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhPs3d4MBri-2026-12-23": {
+  "tur": "Konser & Sahne",
+  "baslik": "12. Gece Tiyatro Oyunu",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DhPt1YoiL5H-2027-01-30": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Mavinin Özü Sualtı Konferansı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhPuV6NN9R5-2026-12-25": {
   "tur": "Yarışma",
   "baslik": "Evreka Bulmaca Yarışması",
@@ -5559,6 +6243,12 @@
   "tur": "Eğlence Gecesi",
   "baslik": "Game Night Etkinliği",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhQESCrIHjQ-2026-12-25": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Vision Board Hazırlama Atölyesi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhQEjdRNWNU-2027-01-13": {
@@ -5619,6 +6309,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Çin'de Lisansüstü Eğitim ve Akademik Kariyer",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhQbf4qNDKk-2026-12-26": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "ARP4754B Uçak Sistemleri Geliştirme Eğitimi",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhQc9HitgRR-2026-12-28": {
@@ -5691,6 +6387,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Kalite 101 Webinar Serisi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhQq4NeMb33-2026-12-23": {
+  "tur": "Konser & Sahne",
+  "baslik": "12. Gece Tiyatro Oyunu",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhQqRtsNmIt-2026-12-25": {
@@ -6035,6 +6737,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhTkd7Xhd5N-2026-12-24": {
+  "tur": "Eğlence Gecesi",
+  "baslik": "Yıl Sonu Kutu Oyunu Gecesi",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "DhU15EGx3m6-2026-12-26": {
   "tur": "Atölye & Eğitim",
   "baslik": "Character Design 101 Atölyesi",
@@ -6347,6 +7055,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhaAxOYyfdu-2027-01-02": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Ekip Arkadaşı Alımı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhaHo-8oGS4-2026-12-28": {
   "tur": "Söyleşi & Seminer",
   "baslik": "IZTECH Inspiring Talks",
@@ -6393,6 +7107,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Tea Talk: Ar-Ge ve Kariyer Söyleşisi",
   "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhcsxNGNpeV-2026-12-28": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Yeni Yıl Vision Board Etkinliği",
+  "model": "gemini-4-hydrogen",
   "surum": 2
  },
  "DhcvjFvgrwN-2026-12-29": {
@@ -6455,6 +7175,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dhf5eFfKAEA-2027-02-14": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Unilever Future Leaders Programme Başvuruları",
+  "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
  "Dhf92cYRNNJ-2027-01-03": {
   "tur": "Spor",
   "baslik": "Korumalı Futbol Maçı",
@@ -6482,6 +7208,12 @@
  "DhfeanoKkJf-2026-12-29": {
   "tur": "Kermes & Stant",
   "baslik": "Sudoku Kitapçığı Tanıtım Standı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhftlfHiKsO-2027-01-03": {
+  "tur": "Sosyal Sorumluluk",
+  "baslik": "Minik Kalplerle Yeni Yıl Projesi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
@@ -6515,6 +7247,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dhhrwdog43s-2026-12-30": {
+  "tur": "Spor",
+  "baslik": "Ünilig Maç Yayını",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhhzYXdNHm3-2027-02-14": {
   "tur": "Başvuru & İlan",
   "baslik": "Unilever Future Leaders Programme Başvurusu",
@@ -6533,9 +7271,27 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DhiHEkLA4LA-2026-12-30": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Tenis Başlangıç Workshop",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "Dhikgn3gF-x-2027-01-20": {
   "tur": "Başvuru & İlan",
   "baslik": "Gönüllü Ortaklık Projeleri Ekip Üyesi Başvurusu",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhk6XgQg1_b-2027-02-14": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Unilever Future Leaders Programme Başvurusu",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhk8jocxsiV-2027-01-20": {
+  "tur": "Yarışma",
+  "baslik": "Bansko Gezisi Çekilişi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  }
