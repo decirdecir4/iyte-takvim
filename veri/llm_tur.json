@@ -6509,9 +6509,33 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dhhfq1lKWOh-2026-12-30": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Psikososyal Destek ve İletişim Söyleşisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhhzYXdNHm3-2027-02-14": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Unilever Future Leaders Programme Başvurusu",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhhzvQRh8kh-2027-02-14": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Unilever Future Leaders Programme Başvurusu",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhiB9HSgSAd-2027-01-06": {
   "tur": "Gezi",
   "baslik": "Bornova Zeytincilik Araştırma Enstitüsü Gezisi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhikgn3gF-x-2027-01-20": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Gönüllü Ortaklık Projeleri Ekip Üyesi Başvurusu",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  }
