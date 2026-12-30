@@ -317,7 +317,7 @@ const durum = { gorunum: "ay", ara: "", hesaplar: new Set(), turlar: new Set(), 
 durum.bas = null; // pazartesi() tanımlandıktan sonra kurulur
 
 const etk = VERI.etkinlikler.slice().sort((a, b) => (a.tarih + (a.saat || "")).localeCompare(b.tarih + (b.saat || "")));
-etk.forEach(e => { e._ara = norm([e.baslik, e.hesap_adi, (e.kisa || []).join(" "), e.yer, e.etkinlik_turu].join(" ")); });
+etk.forEach(e => { e._ara = norm([e.baslik, e.hesap_adi, (e.hesap_adlari || []).join(" "), (e.kisa || []).join(" "), e.yer, e.etkinlik_turu].join(" ")); });
 
 const hesaplari = e => e.hesaplar || [e.hesap]; // iki topluluğun ortak etkinliğinde birden fazla
 function filtreli() {
@@ -479,7 +479,8 @@ function detay(id) {
     <h3>${onBaslik(e)}${esc(e.baslik)}</h3>
     <dl><dt>Tarih</dt><dd>${tarihYaz(e.tarih)}</dd>
       ${e.saat ? `<dt>Saat</dt><dd>${saatYaz(e.saat)}${e.bitis ? " – " + saatYaz(e.bitis) : ""}</dd>` : ""}
-      ${e.yer ? `<dt>Yer</dt><dd>${esc(e.yer)}</dd>` : ""}</dl>
+      ${e.yer ? `<dt>Yer</dt><dd>${esc(e.yer)}</dd>` : ""}
+      ${(e.hesap_adlari || []).length > 2 ? `<dt>Topluluk</dt><dd>${e.hesap_adlari.map(esc).join("<br>")}</dd>` : ""}</dl>
     <div class="metin">${esc(e.aciklama)}</div>
     ${e.gonderiler ? `<details class="ilgili"><summary>Bu etkinlik için ${e.gonderiler.length} gönderi paylaşılmış</summary>${e.gonderiler.map(g => `<div><a href="${esc(g.baglanti)}" target="_blank" rel="noopener">${tarihYaz(g.gonderi_tarihi)} ↗</a>${e.hesaplar ? ` · ${esc(g.hesap_adi)}` : ""}<p>${esc(g.aciklama)}</p></div>`).join("")}</details>` : ""}
     <div class="not">Tarih bilgisi gönderi açıklamasından otomatik çıkarıldı (gönderi: ${esc(e.gonderi_tarihi)}). Kesin bilgi için gönderiye bak.</div>
@@ -594,7 +595,8 @@ function oneriCiz() {
   const ham = $("#ara").value.trim(), q = norm(ham), kutu = $("#oneri");
   if (!q) { kutu.hidden = true; $("#ara").setAttribute("aria-expanded", "false"); return; }
   const puan = (t, adNorm) => adNorm.startsWith(q) ? 0 : adNorm.split(/\s+/).some(w => w.startsWith(q)) ? 1 : 2;
-  const tl = topluluklar.filter(t => t._ara.includes(q)).sort((a, b) => puan(a, norm(a.ad)) - puan(b, norm(b.ad)) || b.sayi - a.sayi).slice(0, 5);
+  const tumu = topluluklar.filter(t => t._ara.includes(q)).sort((a, b) => puan(a, norm(a.ad)) - puan(b, norm(b.ad)) || b.sayi - a.sayi);
+  const tl = tumu.slice(0, uniler.length ? 8 : 5);
   const bugun = iso(new Date());
   const tr = Object.keys(VERI.turler).filter(t => norm(t).includes(q)).slice(0, 3);
   const ul = uniler.filter(u => norm(u.kisa + " " + u.ad).includes(q)).slice(0, 4);
@@ -604,13 +606,14 @@ function oneriCiz() {
   kutu.innerHTML = `<div class="aranan">Aranan: <b>“${esc(ham)}”</b></div>` +
     (tr.length ? `<h4>ETKİNLİK TÜRLERİ</h4>` + tr.map(t => `<button role="option" data-tur="${esc(t)}"><i style="background:${turRengi(t)}"></i><span>${vurgula(t, q)}</span><small>${durum.turlar.has(t) ? "✓ eklendi" : (turSayisi(t) || "") + (turSayisi(t) ? " yaklaşan" : "")}</small></button>`).join("") : "") +
     (ul.length ? `<h4>ÜNİVERSİTELER</h4>` + ul.map(u => `<button role="option" data-uni="${esc(u.slug)}"><i style="background:${ikiTon(u.renk)}"></i><span>${vurgula(u.ad, q)}</span><small>${durum.uniler.has(u.slug) ? "✓ eklendi" : esc(u.kisa)}</small></button>`).join("") : "") +
-    (tl.length ? `<h4>TOPLULUKLAR</h4>` + tl.map(t => `<button role="option" data-hesap="${esc(t.h)}"><i style="background:var(--red)"></i><span>${vurgula(t.ad, q)}${t.kisa.length ? ` <small style="margin:0">· ${esc(t.kisa.join(", "))}</small>` : ""}</span><small>${durum.hesaplar.has(t.h) ? "✓ eklendi" : t.sayi + " etkinlik"}</small></button>`).join("") : "") +
+    (tl.length ? `<h4>TOPLULUKLAR</h4>` + (tumu.length > 1 ? `<button role="option" data-hepsi><i style="background:var(--red)"></i><span><b>Hepsini göster:</b> “${esc(ham)}” geçen ${tumu.length} topluluk</span></button>` : "") + tl.map(t => `<button role="option" data-hesap="${esc(t.h)}"><i style="background:var(--red)"></i><span>${vurgula(t.ad, q)}${t.kisa.length ? ` <small style="margin:0">· ${esc(t.kisa.join(", "))}</small>` : ""}</span><small>${durum.hesaplar.has(t.h) ? "✓ eklendi" : t.sayi + " etkinlik"}</small></button>`).join("") : "") +
     (el.length ? `<h4>ETKİNLİKLER</h4>` + el.map(e => `<button role="option" data-id="${esc(e.id)}"><i style="background:${e.tarih < bugun ? "var(--gecmis)" : renk(e)}"></i><span>${vurgula(e.baslik, q)}</span><small>${d(e.tarih)}</small></button>`).join("") : "") +
     (!tr.length && !ul.length && !tl.length && !el.length ? `<div class="yok">Eşleşen tür, topluluk ya da etkinlik yok.</div>` : "");
   kutu.hidden = false; $("#ara").setAttribute("aria-expanded", "true"); oneriSecim = -1;
 }
 function oneriSec(b) {
   $("#oneri").hidden = true;
+  if ("hepsi" in b.dataset) return; // yazılan metin zaten bütün eşleşen toplulukları süzüyor; seçim yalnızca listeyi kapatır
   if (b.dataset.tur) {
     durum.turlar.add(b.dataset.tur); durum.ara = ""; $("#ara").value = ""; etiketCiz(); ciz();
   } else if (b.dataset.uni) {

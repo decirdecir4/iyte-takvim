@@ -126,6 +126,19 @@ c = birlestir(durumlar[0][2])[0]
 iyi = c["id"].startswith("A") and c["saat"] == "15:00" and c["eklenme"] == "2026-12-20" and len(c["gonderiler"]) == 3; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "toplanan kayıt saatli gönderiyi esas alır, yeni sayılmaz")
 
+# Aynı metinle birçok topluluğun duyurduğu program: üniversite içinde ve ana sayfada tek etkinlik
+M_ = "Büyük hayaller cesur adımlar! Deneme Geleceğin Liderleri Programı başvuruları açıldı, üç yıllık rotasyonlu gelişim yolculuğuna adım atmak istersen son başvuru 14 Şubat, bağlantı profilde seni bekliyor hemen incele"
+from tekrar import universiteler_arasi
+ay_ = lambda kod, h, metin=M_, **k: {**ek(kod, "Liderlik Programı", hesap=h, aciklama=metin, cins="son-tarih", tur="Başvuru & İlan", **k)}
+c = birlestir([ay_("A", "bir"), ay_("B", "iki", "Selam! " + M_), ay_("C", "uc"), ay_("D", "dort", "Liderlik programımıza başvurular açıldı, kulüp odamıza gel tanışalım ve birlikte planlayalım hepinizi heyecanla ve sevgiyle bekliyoruz arkadaşlar, görüşmek üzere")])
+iyi = sorted(len(e.get("hesaplar", [1])) for e in c) == [1, 3] and any(e["hesap_adi"].endswith("& 2 topluluk daha") and len(e["gonderiler"]) == 3 for e in c); ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "aynı metinli duyurular birleşir, yalnızca başlığı benzeyen ayrı kalır:", [e["hesap_adi"] for e in c])
+iyi = len(birlestir([ay_("A", "bir", saat="18:00"), ay_("B", "iki", saat="20:00")])) == 2 and len(birlestir([ay_("A", "bir", yer="Ankara"), ay_("B", "iki", yer="İzmir")])) == 2; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "aynı metin ama farklı saat ya da yer ayrı kalır")
+c = universiteler_arasi([{**e, "uniler": [u]} for e, u in [(birlestir([ay_("A", "bir"), ay_("B", "iki")])[0], "iyte"), (ay_("C", "uc"), "deu")]])
+iyi = len(c) == 1 and sorted(c[0]["uniler"]) == ["deu", "iyte"] and sorted(c[0]["hesaplar"]) == ["bir", "iki", "uc"] and len(c[0]["gonderiler"]) == 3 and len(c[0]["hesap_adlari"]) == 3; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "üniversiteler arası birleşme: üniversite, topluluk ve gönderiler korunur")
+
 # Resmî Instagram API'si: kayıt çevirme ve Apify ile karşılaştırma
 import cek_instagram as ci
 g = ci.gonderi_cevir("iytex", {"permalink": "https://www.instagram.com/reel/AbC_-1/", "timestamp": "2026-12-24T16:30:36+0000", "caption": "Film"})

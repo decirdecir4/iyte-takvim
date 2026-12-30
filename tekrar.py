@@ -6,9 +6,12 @@ Aynı gün için iki gönderi şu durumlarda aynı etkinlik sayılır:
   2. Aynı topluluk, en az birinde saat yok ve ayırt edici bir ortak sözcük ("ChEristmas") ya da aynı tür var.
      Yerler çelişiyorsa ortak sözcük şarttır.
   3. Farklı topluluk: saat ve yer aynı, başlıklarda ayırt edici ortak sözcük var (ortak etkinlik).
+  4. Farklı topluluk (başka üniversitede de olabilir): açıklamalar büyük ölçüde aynı metin, saat ve yer çelişmiyor
+     (aynı programı birçok topluluğun duyurması gibi). Başlık benzerliği yetmez: "Söyleşi" her yerde geçiyor.
 Saatleri farklı olanlar hiç birleştirilmez: aynı günkü iki film ya da iki oturum gerçekten iki etkinliktir.
 """
 import re
+from difflib import SequenceMatcher
 
 DUZ = str.maketrans("çğıöşüâîû", "cgiosuaiu")
 KELIME = re.compile(r"[^\W_]+")
@@ -66,6 +69,18 @@ def puan(a, b):
     return 2 * ortak + ayni_tur + (yer > 0)
 
 
+def ayni_metin(a, b):
+    """İki açıklama büyük ölçüde aynı metin mi? 4+ kelimelik ortak parçalar kısa metnin en az %60'ı olmalı."""
+    if a.get("saat") and b.get("saat") and a["saat"] != b["saat"] or yer_uyumu(a, b) < 0:
+        return False
+    x, y = (KELIME.findall(duz(e["aciklama"]))[:200] for e in (a, b))
+    kisa = min(len(x), len(y))
+    if kisa < 20 or len(set(x) & set(y)) < 0.4 * min(len(set(x)), len(set(y))):  # ucuz ön eleme
+        return False
+    ortak = sum(p.size for p in SequenceMatcher(None, x, y, False).get_matching_blocks() if p.size >= 4)
+    return ortak >= 20 and ortak >= 0.6 * kisa
+
+
 def _toparla(grup):
     """Gruptan tek kayıt üretir: en dolu (saat, yer), eşitse en yeni gönderi ana kayıttır; eksikler ötekilerden tamamlanır."""
     sira = sorted(grup, key=lambda e: (bool(e.get("saat")), bool(e.get("yer")), e["gonderi_tarihi"], e["id"]), reverse=True)
@@ -79,15 +94,36 @@ def _toparla(grup):
     if len(sira) > 1:
         ana["eklenme"] = min(e["eklenme"] for e in sira if e.get("eklenme")) if any(e.get("eklenme") for e in sira) else None
         ana["gonderiler"] = [{k: e.get(k) for k in ("hesap_adi", "baglanti", "gonderi_tarihi", "aciklama")}
-                             for e in sorted(sira, key=lambda e: e["gonderi_tarihi"], reverse=True)]
-        adlar = {}
-        for e in sira:
-            adlar.setdefault(e["hesap"], e)
-        if len(adlar) > 1:
-            ana["hesaplar"] = list(adlar)
-            ana["hesap_adi"] = " & ".join(dict.fromkeys(e.get("hesap_adi") or h for h, e in adlar.items()))
-            ana["kisa"] = [k for e in adlar.values() for k in e.get("kisa", [])]
+                             for e in sorted((g for e in sira for g in e.get("gonderiler") or [e]), key=lambda e: e["gonderi_tarihi"], reverse=True)]
+        hesaplar = list(dict.fromkeys(h for e in sira for h in e.get("hesaplar") or [e["hesap"]]))
+        if len(hesaplar) > 1:
+            adlar = list(dict.fromkeys(ad for e in sira for ad in e.get("hesap_adlari") or [e.get("hesap_adi") or e["hesap"]]))
+            ana["hesaplar"], ana["hesap_adlari"], ana["hesap_adi"] = hesaplar, adlar, kisa_ad(adlar)
+            ana["kisa"] = list(dict.fromkeys(k for e in sira for k in e.get("kisa", [])))
+        if any("uniler" in e for e in sira):
+            ana["uniler"] = list(dict.fromkeys(u for e in sira for u in e.get("uniler", [])))
     return ana
+
+
+def kisa_ad(adlar):
+    return " & ".join(adlar) if len(adlar) < 3 else f"{adlar[0]} & {len(adlar) - 1} topluluk daha"
+
+
+def _ortaklari_topla(gruplar, ayni_mi):
+    sonuc = []
+    for g in gruplar:
+        for h in sonuc:
+            if h[0]["tarih"] == g[0]["tarih"] and h[0]["tur"] == g[0]["tur"] and any(a["hesap"] != b["hesap"] and ayni_mi(a, b) for a in g for b in h):
+                h += g
+                break
+        else:
+            sonuc.append(list(g))
+    return sorted((_toparla(g) for g in sonuc), key=lambda e: (e["tarih"], e.get("saat") or "99"))
+
+
+def universiteler_arasi(etkinlikler):
+    """Ana sayfa: üniversitelerin ayrı ayrı toparlanmış etkinliklerinden aynı metinle duyurulanlar tek etkinlik olur."""
+    return _ortaklari_topla([[e] for e in etkinlikler], ayni_metin)
 
 
 def birlestir(etkinlikler):
@@ -110,13 +146,5 @@ def birlestir(etkinlikler):
                 yerel.append([e])
         gruplar += yerel
     # Farklı toplulukların ortak etkinliği
-    sonuc = []
-    for g in gruplar:
-        for h in sonuc:
-            if any(a["hesap"] != b["hesap"] and a["tarih"] == b["tarih"] and a["tur"] == b["tur"] and a.get("saat")
-                   and a["saat"] == b.get("saat") and yer_uyumu(a, b) > 0 and ortak_sozcuk(a, b, True) for a in g for b in h):
-                h += g
-                break
-        else:
-            sonuc.append(list(g))
-    return sorted((_toparla(g) for g in sonuc), key=lambda e: (e["tarih"], e.get("saat") or "99"))
+    return _ortaklari_topla(gruplar, lambda a, b: bool(a.get("saat") and a["saat"] == b.get("saat") and yer_uyumu(a, b) > 0
+                                                       and ortak_sozcuk(a, b, True)) or ayni_metin(a, b))

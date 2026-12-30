@@ -31,7 +31,7 @@ def telefon_gizle(metin):
 
 
 from llm_tur import TUR_RENK, SURUM, baslik_onar, sozluk_kur  # noqa: E402
-from tekrar import birlestir  # noqa: E402
+from tekrar import birlestir, kisa_ad, universiteler_arasi
 
 
 def ics_kacis(s):
@@ -146,9 +146,19 @@ def hepsini_birlestir(yukler):
             hesaplar.setdefault(h, {"ad": ekle(v["ad"]), "kisa": v["kisa"]})
         for e in y["etkinlikler"]:
             # Aynı gönderi iki üniversitede de varsa tek etkinlik olur, ikisinin filtresinde de çıkar
-            etkinlikler.setdefault(e["id"], {**e, "hesap_adi": ekle(e["hesap_adi"]), "uniler": []})["uniler"].append(y["site"]["slug"])
+            yeni = {**e, "hesap_adi": ekle(e["hesap_adi"]), "uniler": []}
+            if e.get("hesap_adlari"):
+                yeni["hesap_adlari"] = [ekle(ad) for ad in e["hesap_adlari"]]
+                yeni["hesap_adi"] = kisa_ad(yeni["hesap_adlari"])
+            if e.get("gonderiler"):
+                yeni["gonderiler"] = [{**g, "hesap_adi": ekle(g["hesap_adi"])} for g in e["gonderiler"]]
+            etkinlikler.setdefault(e["id"], yeni)["uniler"].append(y["site"]["slug"])
         if y["tarama"]:
             taramalar.append({**y["tarama"], "kenara": [{**k, "hesap_adi": ekle(k["hesap_adi"])} for k in y["tarama"]["kenara"]]})
+    birlesik = universiteler_arasi(etkinlikler.values())  # birçok üniversitenin duyurduğu aynı program yığılmasın
+    for e in birlesik:
+        for g in e.get("gonderiler", []):
+            g["aciklama"] = g["aciklama"][:500]
     son = max((t["tarih"] for t in taramalar), default=None)
     guncel = [t for t in taramalar if t["tarih"] == son]
     return {
@@ -158,7 +168,7 @@ def hepsini_birlestir(yukler):
         "hesaplar": hesaplar,
         "universiteler": sorted(({"slug": u["slug"], "kisa": u["kisa"], "ad": u["ad"], "renk": u["ornek"], "rozet": u.get("rozet"), "logo": logo_yolu(u["slug"])}
                                  for u in (BY_SLUG[y["site"]["slug"]] for y in yukler)), key=lambda u: u["ad"].translate(TR_SIRA)),
-        "etkinlikler": sorted(etkinlikler.values(), key=lambda e: (e["tarih"], e.get("saat") or "99")),
+        "etkinlikler": birlesik,
         "bugun": max((y["bugun"] for y in yukler), default=None),
         "tarama": {"tarih": son, "profil": sum(t["profil"] for t in guncel), "yeni_gonderi": sum(t["yeni_gonderi"] for t in guncel),
                    "kenara": [k for t in guncel for k in t["kenara"]]} if guncel else None,
