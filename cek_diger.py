@@ -2,8 +2,8 @@
 
     python3 cek_diger.py        # INSTAGRAM_TOKEN gerekir; GEMINI_API_KEY varsa türler de doldurulur
 
- - Günde iki tarama: gece, o gün sırası gelen hesapların yaklaşık yarısı; öğlen (TARAMA=ogle) kalanların hepsi.
-   Bir üniversite bölünmez. Gece çalışmazsa ya da süresi yetmezse kalanı öğlen kendiliğinden alır.
+ - Günde iki tarama: günün ilk taraması (normalde gece) sırası gelen hesapların yaklaşık yarısını, sonraki kalanların hepsini okur.
+   Bir üniversite bölünmez. Gündüz için üç yedek saat vardır (TARAMA=ogle); okunacak hesap kalmadıysa Instagram'a sorulmaz.
  - Son 2 haftada paylaşım yapanlar her gün, son 3 ayda yapanlar 3 günde bir, sessizler ve okunamayanlar haftada bir sorulur.
  - Meta saatte yaklaşık 200 isteğe izin verir. Sınıra yaklaşınca beklenir, süre dolarsa kalanlar sonraki taramada okunur.
    API her hesabın en yeni 12 gönderisini verdiği için atlanan bir gün kayıp yaratmaz.
@@ -83,8 +83,8 @@ def siradaki_hesaplar(hesaplar, durum, simdi):
     return sorted((h for h in hesaplar if sirasi_mi(h)), key=lambda h: sorulan.get(h, ""))
 
 
-def plan(uniler, simdi, ogle=False):
-    """[(slug, sorulacak hesaplar)]: en uzun süredir bekleyen üniversite önce, yeniler sonda. Gece toplamın yarısında durur."""
+def plan(uniler, simdi):
+    """[(slug, sorulacak hesaplar)]: en uzun süredir bekleyen üniversite önce, yeniler sonda. Günün ilk taraması toplamın yarısında durur."""
     bugun, eski, yeni, yeni_sayi = simdi.strftime("%Y-%m-%d"), [], [], 0
     bekleyen = []
     for u in uniler:
@@ -101,7 +101,7 @@ def plan(uniler, simdi, ogle=False):
         yeni_sayi += len(hesaplar)
         yeni.append((slug, hesaplar))
     hepsi = [(slug, hs) for _, slug, hs in sorted(eski, key=lambda x: x[0]) if hs] + yeni
-    if ogle:
+    if any(son[:10] == bugun for son, _, _ in eski):  # bugün bir tarama yapılmış: kalanların hepsi
         return hepsi
     toplam, secilen, sayi = sum(len(hs) for _, hs in hepsi), [], 0
     for slug, hs in hepsi:
@@ -177,7 +177,7 @@ def main():
             hatalar.append(mesaj)
     uniler = [u for u in UNIVERSITELER if u["slug"] != "iyte"]
     # Elle denemede o üniversitenin bütün hesapları okunur
-    is_listesi = [] if engel else [(tek, takip(tek))] if tek else plan(uniler, simdi, ogle)
+    is_listesi = [] if engel else [(tek, takip(tek))] if tek else plan(uniler, simdi)
     print("Bu tarama:", ", ".join(f"{slug} {len(hs)}" for slug, hs in is_listesi) or "sırası gelen hesap yok", flush=True)
     for slug, hs in is_listesi:
         if time.time() + ci.BEKLEME >= bitis:

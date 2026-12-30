@@ -172,7 +172,7 @@ def sahte_topla(hs):
 for i_ in range(15):
     s_ = z("2026-12-25T02:00") + timedelta(days=i_)
     for ogle_ in (False, True):
-        for slug_, hs_ in cd.plan([{"slug": "x"}], s_, ogle_):
+        for slug_, hs_ in cd.plan([{"slug": "x"}], s_):
             cd.isle(slug_, hs_, s_, sahte_topla)
             for h in hs_: sorulan_.setdefault(h, []).append(i_)
 ara_ = {h: {b_ - a_ for a_, b_ in zip(g[1:], g[2:])} for h, g in sorulan_.items()}  # ilk aralık sabit güne oturana kadar kısa olabilir
@@ -192,17 +192,18 @@ for ad_, n_, t_z in (("a1", 40, "2026-12-29T05:00:00+03:00"), ("a2", 30, "2026-1
 un_ = [{"slug": k} for k in ("a1", "a2", "a3", "y1", "y2", "y3")]
 bos_topla = lambda hs: ({}, [], {}, {"okunan": len(hs), "yarida_kaldi": None})
 turlar_ = []
-for saat_, ogle_ in ((0, False), (9, True), (10, True), (24, False), (33, True)):
-    p_ = cd.plan(un_, s_ + timedelta(hours=saat_), ogle_); turlar_.append([(k, len(hs)) for k, hs in p_])
+for saat_ in (0, 9, 10, 24, 33):
+    p_ = cd.plan(un_, s_ + timedelta(hours=saat_)); turlar_.append([(k, len(hs)) for k, hs in p_])
     for k, hs in p_: cd.isle(k, hs, s_ + timedelta(hours=saat_), bos_topla)
 iyi = turlar_[:3] == [[("a2", 30), ("a1", 40), ("a3", 30), ("y1", 100)], [("y2", 50)], []] and sorted(turlar_[3] + turlar_[4]) == [("a1", 40), ("a2", 30), ("a3", 30), ("y1", 100), ("y2", 50), ("y3", 20)]; ok += iyi; toplam += 1
-print("✓" if iyi else "✗", "gece yarısı, öğlen kalanı; günde en çok 150 yeni hesap:", turlar_)
+print("✓" if iyi else "✗", "ilk tarama yarısı, ikincisi kalanı, üçüncüsü boş; günde en çok 150 yeni hesap:", turlar_)
 cd.isle("a1", ["a1.0", "a1.1"], s_, lambda hs: ({}, ["a1.0"], {"a1.1": "geçici"}, {"okunan": 0, "yarida_kaldi": None}))
 d_ = cd.durum_oku("a1"); iyi = d_["okunamayan"] == ["a1.0"] and d_["son_sorulan"]["a1.0"] == "2026-12-30"; ok += iyi; toplam += 1
 print("✓" if iyi else "✗", "yalnızca okunamayan hesap çıkan küçük grup hata sayılmaz")
 akis_ = (Path(__file__).parent / ".github" / "workflows" / "gunluk.yml").read_text(encoding="utf-8")
-iyi = akis_.count('cron: "17 9 * * *"') == 1 and akis_.count("github.event.schedule != '17 9 * * *'") == 1 and akis_.count("github.event.schedule == '17 9 * * *'") == 2; ok += iyi; toplam += 1
-print("✓" if iyi else "✗", "öğlen saati iş akışında tutarlı (Apify öğlen çalışmaz)")
+iyi = akis_.count('cron: "17 21 * * *"') == 1 and akis_.count("- cron:") == 4 and akis_.count("github.event_name != 'schedule' || github.event.schedule == '17 21 * * *'") == 1 \
+    and akis_.count("github.event_name == 'schedule' && github.event.schedule != '17 21 * * *'") == 2; ok += iyi; toplam += 1
+print("✓" if iyi else "✗", "gündüz saatleri iş akışında tutarlı (Apify gündüz çalışmaz)")
 
 # Ana sayfa: üniversiteler birleşir, topluluk adında üniversite yazar
 import takvim_olustur as to, universiteler as un
