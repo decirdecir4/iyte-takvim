@@ -20,22 +20,22 @@
   "tdgkabun": "2025-12-09"
  },
  "son_sorulan": {
-  "abu.espor": "2026-12-30",
+  "abu.espor": "2026-12-31",
   "abu.hukuktoplulugu": "2026-12-30",
-  "abu.muzik": "2026-12-30",
+  "abu.muzik": "2026-12-31",
   "abu.sft": "2026-12-30",
   "abu_arcdes": "2026-12-30",
   "abuhakveombudsmanlik": "2026-12-30",
   "abukariyertoplulugu": "2026-12-30",
   "abun.munazara": "2026-12-30",
-  "abunpsikoloji": "2026-12-30",
-  "abuperspektif": "2026-12-30",
+  "abunpsikoloji": "2026-12-31",
+  "abuperspektif": "2026-12-31",
   "abusosyalsorumluluk": "2026-12-30",
   "abuyelkenvesusporlari": "2026-12-30",
   "ankarabilimunigfb": "2026-12-30",
   "dataplus.ankarabilim": "2026-12-30",
   "gdscankarabilim": "2026-12-30",
-  "ieeeankarabilim": "2026-12-30",
+  "ieeeankarabilim": "2026-12-31",
   "medya_abu": "2026-12-30",
   "tdgkabun": "2026-12-30"
  },
@@ -44,5 +44,5 @@
   "ankarabilimunigfb"
  ],
  "ilk_tarama": "2026-12-30",
- "son_tarama": "2026-12-30T20:07:09+03:00"
+ "son_tarama": "2026-12-31T13:53:11+03:00"
 }

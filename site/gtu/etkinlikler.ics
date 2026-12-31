@@ -1,0 +1,328 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//iyte-takvim//TR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:GTÜ Topluluk Etkinlikleri
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:Dgc-K8lgVxA-2026-12-05@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Yapı Kulübü – Cumartesi Kahvaltısı
+DESCRIPTION:Cumartesi günkü kahvaltımıza bekleriz! 🥳😍\n\nKatılım için formu doldurmayı unutmayın👇🏽\nhttps://forms.cloud.microsoft/r/dwuWwGGHwg\n\n#i̇nşaatmühendisliği #gtü #yapıkulübü\n\nhttps://www.instagram.com/reel/Dgc-K8lgVxA/
+URL:https://www.instagram.com/reel/Dgc-K8lgVxA/
+END:VEVENT
+BEGIN:VEVENT
+UID:DgiVxVxqlMt-2026-12-07@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261207T171500
+DTEND;TZID=Europe/Istanbul:20261207T191500
+SUMMARY:İhya Topluluğu – Kinusaiga Atölyesi
+DESCRIPTION:Sizleri düzenleyeceğimiz ‘Kinusaiga Atölyesi’ vesilesi ile buluşmaya davet ediyoruz. 🖼️💐✨ (Etkinliğimiz sınırlı kontenjana sahiptir.)\n🗓️7 Aralık Pazartesi\n🕔17.15\n📍GTU Genç Ofis\n\nhttps://www.instagram.com/p/DgiVxVxqlMt/
+URL:https://www.instagram.com/p/DgiVxVxqlMt/
+LOCATION:GTU Genç Ofis
+END:VEVENT
+BEGIN:VEVENT
+UID:Dgjw0q3RehA-2026-12-08@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261208T170000
+DTEND;TZID=Europe/Istanbul:20261208T190000
+SUMMARY:İyiliğin Geleceği – Tarihe Tanıklığım Kitap Tahlili
+DESCRIPTION:Bazı insanlar tarihi okur\, bazıları ise tarihe bizzat şahitlik eder. Aliya İzzetbegoviç ikincilerdendi. Tarihe Tanıklığım’da hem kendi hayatını hem de bir milletin kaderini anlatıyor.\n\nBu sefer tanıklık sırası bizde. İyiliğin Geleceği olarak\, geleceğe iyi bakmak isteyen dünü iyi okumalı dedik ve bu kıymetli eseri birlikte tahlil etmeye niyet ettik. Sizi de aramızda görmek bizi çok sevindirir. 🍃\n\n📖 Tarihe Tanıklığım\, Aliya İzzetbegoviç\n📍 GTÜ Genç Ofis\n🗓️ 8 Aralık\, 17.00\n\nhttps://www.instagram.com/p/Dgjw0q3RehA/
+URL:https://www.instagram.com/p/Dgjw0q3RehA/
+LOCATION:GTÜ Genç Ofis
+END:VEVENT
+BEGIN:VEVENT
+UID:Dgrg_qyxsAq-2026-12-10@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261210T193000
+DTEND;TZID=Europe/Istanbul:20261210T213000
+SUMMARY:İyiliğin Geleceği – İnsan Hakları Paneli: Bosna Savaşı
+DESCRIPTION:Bu sene ikincisini düzenleyeceğimiz 10 Aralık İnsan Hakları Paneli'nin konusu Bosna Savaşı olacaktır. \nKıymetli hocalarımızın sunumlarıyla savaşa ve katliama dair duruşumuzun tazeleneceği\, Bosna kültürünü ve tarihini tanıma fırsatımızın olacağı etkinliğimize davetlisiniz.\n\n📍Yer GTÜ Kongre Merkezi Kırmızı Salon\n\n⏰ Saat 19.30\n\ngencihhkocaeli\n\nhttps://www.instagram.com/p/Dgrg_qyxsAq/
+URL:https://www.instagram.com/p/Dgrg_qyxsAq/
+LOCATION:Yer GTÜ Kongre Merkezi Kırmızı Salon
+END:VEVENT
+BEGIN:VEVENT
+UID:DgvKpQUNnyc-2026-12-14@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261214T120000
+DTEND;TZID=Europe/Istanbul:20261214T170000
+SUMMARY:Kimya Mühendisliği Topluluğu – Case Study GreenMind
+DESCRIPTION:Gerçek bir sürdürülebilirlik problemini ekibinle beraber çözmeye hazır mısın!\n\n Case Study GreenMind ile çözümünü geliştirip jüriye sunabilir sektörü daha yakından deneyimlenebilirsin.🌱\n\n🗓️14 Aralık Pazartesi\n🕖12.00-17.00\n📍Kongre Merkezi Salon 7\nKontenjan 30 kişidir!!\n\nBaşvuru linki:\n🔗https://forms.cloud.microsoft/r/tiqWe7cD7g\n\nhttps://www.instagram.com/reel/DgvKpQUNnyc/
+URL:https://www.instagram.com/reel/DgvKpQUNnyc/
+LOCATION:Kongre Merkezi Salon 7
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg7R9jdlYBg-2026-12-14@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261214T171500
+DTEND;TZID=Europe/Istanbul:20261214T191500
+SUMMARY:Siber Güvenlik Topluluğu – CTF 101 Söyleşisi
+DESCRIPTION:Bayrağı yakalamaya hazır mısın?\n\nCTF 101’de 1481 Legacy’den Berk Cambaz ve Ahmed Emin Aygören ile Capture the Flag yarışmalarını yakından tanıyoruz.\n\n🗓️ 14 Aralık Pazartesi · 17.15 \n📍 İşletme Binası · Derslik 2 Lab\n \n#gtü #gtucyber #sibergüvenlik #ctf\n\nhttps://www.instagram.com/p/Dg7R9jdlYBg/
+URL:https://www.instagram.com/p/Dg7R9jdlYBg/
+LOCATION:İşletme Binası · Derslik 2 Lab
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg5DAPMt50b-2026-12-14@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261214T173000
+DTEND;TZID=Europe/Istanbul:20261214T193000
+SUMMARY:İhya Topluluğu – Üç Ayların İhyası Programı
+DESCRIPTION:Hayat akıp giderken rahmet ve bereket mevsimini tutabilmek\;\nmübarek üç ayların kıymeti ve ihyasını idrak edebilmek niyeti ile Rana Yıldırım Hanımefendi ile gercekleştireceğimiz programımızda sizleri görmek bizi mutlu edecektir. 💐\n\n🗓️ 14 Aralık Pazartesi\n🕔 17.30\n📍 Gebze Teknik Üniversitesi\nGenç Ofis\n\nhttps://www.instagram.com/p/Dg5DAPMt50b/
+URL:https://www.instagram.com/p/Dg5DAPMt50b/
+LOCATION:Gebze Teknik Üniversitesi
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg8IJAZAAKL-2026-12-15@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261215T100000
+DTEND;TZID=Europe/Istanbul:20261215T163000
+SUMMARY:Kimya Topluluğu – ChemX Sektörel Söyleşiler ve Atölye
+DESCRIPTION:ChemX Sektörel Söyleşiler’in program akışı belli oldu! 🧪\n\nKimyanın farklı alanlarından değerli konuşmacılarımızla sektörün dinamiklerini\, akademik çalışmaları ve kariyer fırsatlarını keşfedeceğimiz dolu dolu bir gün sizleri bekliyor!\n\nSöyleşilerimizin ardından Lab Gözlüğü Süsleme Workshopu ile yaratıcılığımızı kimyayla buluşturuyoruz. ✨\n\n📌 Workshopumuz GTÜ101 onaylıdır. Katılım formuna biyografimizdeki bağlantıdan ve hikâyemizden ulaşabilirsiniz.\n\n📌 GTÜ110 onay şartları hikâyemizde paylaşılmıştır.\n\n📅 15 Aralık 2026\n📍 GTÜ Kongre Merkezi\n🕙 10.00–16.30\n\nKimyaya dair her şeyi konuşacağımız ChemX’te görüşmek üzere! 💜\n\n#ChemX #GTUChemicalSociety #GTU\n\nhttps://www.instagram.com/p/Dg8IJAZAAKL/
+URL:https://www.instagram.com/p/Dg8IJAZAAKL/
+LOCATION:GTÜ Kongre Merkezi
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg724TqNzbS-2026-12-15@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261215T173000
+DTEND;TZID=Europe/Istanbul:20261215T193000
+SUMMARY:IEEE Topluluğu – Genel Toplantı ve Yeni Yıl Tombalası
+DESCRIPTION:Biri düşürdü\, diğeri aldı ve haber tüm kampüse yayıldı! 🎉\n\nDönemin son genel toplantısında hem dönemin değerlendirmesini yapıyor hem de Yeni Yıl Tombalası ile yılbaşı heyecanını birlikte karşılıyoruz. Şanslı sayıları yakalayıp tombala yapanları ise sürpriz ödüller bekliyor! 🎁✨\n\n​📅 15 Aralık 2026\n⏰ 17.30\n📍 Merkez Amfi 1\n\nBakalım ilk "Çinko" kimden gelecek! 🫶🏻\n\n#SeninHayalinSeninGeleceğin #IEEE #GTÜ\n\nhttps://www.instagram.com/reel/Dg724TqNzbS/
+URL:https://www.instagram.com/reel/Dg724TqNzbS/
+LOCATION:Merkez Amfi 1
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg0dV6vgzx1-2026-12-17@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261217T173000
+DTEND;TZID=Europe/Istanbul:20261217T193000
+SUMMARY:Müzik ve Sanat Topluluğu – Hileli-Manifest Koreografi Atölyesi
+DESCRIPTION:Herkese merhaba!! ✨ 17 Aralık Perşembe 17.30’da sizlerle birlikte ‘Hileli-Manifest’ koreografisini öğreneceğiz\, etkinliğe katılmak için formu doldurmayı unutmayın 🎲\n\nhttps://www.instagram.com/p/Dg0dV6vgzx1/
+URL:https://www.instagram.com/p/Dg0dV6vgzx1/
+END:VEVENT
+BEGIN:VEVENT
+UID:DgvMvfMI8j8-2026-12-17@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261217T174500
+DTEND;TZID=Europe/Istanbul:20261217T202000
+SUMMARY:Google Geliştirici Topluluğu – C Dili Eğitimi
+DESCRIPTION:🚀 C Dili Eğitimi ile Karşınızdayız! 💻\n\nYazılımın temellerini sağlamlaştırmak ve kodlamanın mantığını kavramak için harika bir seriye başlıyoruz! Bilgisayar Mühendisliği'nden Meliha Kaymak'ın eğitmenliğinde gerçekleşecek 2 günlük "C Dili Eğitimi" etkinliğimize hepiniz davetlisiniz.\n\n🗓 Tarih: 17 - 18 Aralık\n⏰ Saat: 17.45 - 20.20\n📍 Yer: Bilgisayar mühendisliği Z-23\n\nKayıt Formu: https://forms.gle/koSt4NGV3myhBuHS6\n\nKayıt formunu doldurarak aramıza katılabilirsiniz\, etkinlikte görüşmek üzere! 🎉\n\nhttps://www.instagram.com/p/DgvMvfMI8j8/
+URL:https://www.instagram.com/p/DgvMvfMI8j8/
+LOCATION:Bilgisayar mühendisliği Z-23
+END:VEVENT
+BEGIN:VEVENT
+UID:DhAjFj2N_N6-2026-12-17@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Malzeme Bilimi Topluluğu – MATEX Enerji Zirvesi
+DESCRIPTION:🤝 Gümüş Sponsorumuz: Sistem Teknik\n\nMATEX Enerji Zirvesi’ne verdiği destek için gümüş sponsorumuz Sistem Teknik’e teşekkür ederiz! 🔥\n\n📅 17 Aralık\n📍 GTÜ Kongre ve Kültür Merkezi\, Kırmızı Salon\n\nZirvemizde görüşmek üzere! ⚡\n\nhttps://www.instagram.com/p/DhAjFj2N_N6/
+URL:https://www.instagram.com/p/DhAjFj2N_N6/
+LOCATION:GTÜ Kongre ve Kültür Merkezi\, Kırmızı Salon
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg2cw88ho77-2026-12-18@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261218T140000
+DTEND;TZID=Europe/Istanbul:20261218T160000
+SUMMARY:Havacılık ve Uzay Kulübü – KAAN ve Milli Muharip Uçak Söyleşisi
+DESCRIPTION:✈️Bir hayalden KAAN’a!\n\nTürkiye’nin gökyüzündeki imzası KAAN’ı ve milli muharip uçak projesinin perde arkasını konuşacağımız bu özel söyleşide\, TUSAŞ MMU Genel Müdür Yardımcısı Dr. Uğur Zengin’i ağırlıyoruz.\n\n✈️ Havacılığa ilgi duyan herkesi bu ilham verici buluşmaya bekliyoruz!\n\n📅 18 Aralık Cuma\n📍 GTÜ Kongre Merkezi – Mavi Salon\n🕑 14.00\n\n#gtu #huk #tusaş #kaan\n\nhttps://www.instagram.com/p/Dg2cw88ho77/
+URL:https://www.instagram.com/p/Dg2cw88ho77/
+LOCATION:GTÜ Kongre Merkezi – Mavi Salon
+END:VEVENT
+BEGIN:VEVENT
+UID:DhCuMaGAiVy-2026-12-18@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261218T143000
+DTEND;TZID=Europe/Istanbul:20261218T163000
+SUMMARY:Genç TEMA Topluluğu – Fidan Dikimi Etkinliği
+DESCRIPTION:Haftayı kampüse kalıcı bir iz bırakarak kapatıyoruz! 🌿 18 Aralık Cuma günü 14.30'da Uçak Mühendisliği yanındayız. Arkadaşını kap gel\, birlikte yeşertelim! 🌱✨\n\nhttps://www.instagram.com/p/DhCuMaGAiVy/
+URL:https://www.instagram.com/p/DhCuMaGAiVy/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhBFllziAlR-2026-12-18@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261218T170000
+DTEND;TZID=Europe/Istanbul:20261218T200000
+SUMMARY:Yapay Zeka Topluluğu – Winter Fest Topluluk Stantları
+DESCRIPTION:AI Move Winter Fest’te kampüs ruhunu birlikte yaşatıyoruz! 🎄\n\nSiber Güvenlik\, Fine Arts\, Futbol\, Minotaurs Football Team\, HTAK\, Anime Manga Çizgi Roman\, Sokak Antrenmanları ve Kalistenik topluluklarına bizleri yalnız bırakmayıp festivalde stand açacakları için çok teşekkür ederiz! 💙\n\n📍 17.00 – 20.00 saatleri arasında festival alanındaki topluluk standlarını ziyaret etmeyi\, farklı toplulukları keşfetmeyi ve etkinliklere katılmayı unutmayın!\n\nBirlikte daha güzel\, birlikte daha hareketli!\n\n📆 18 Aralık Cuma \n📍 GTÜ Şenlik Alanı\n\nhttps://www.instagram.com/p/DhBFllziAlR/
+URL:https://www.instagram.com/p/DhBFllziAlR/
+LOCATION:GTÜ Şenlik Alanı
+END:VEVENT
+BEGIN:VEVENT
+UID:DgvMvfMI8j8-2026-12-18@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261218T174500
+DTEND;TZID=Europe/Istanbul:20261218T202000
+SUMMARY:Google Geliştirici Topluluğu – C Dili Eğitimi
+DESCRIPTION:🚀 C Dili Eğitimi ile Karşınızdayız! 💻\n\nYazılımın temellerini sağlamlaştırmak ve kodlamanın mantığını kavramak için harika bir seriye başlıyoruz! Bilgisayar Mühendisliği'nden Meliha Kaymak'ın eğitmenliğinde gerçekleşecek 2 günlük "C Dili Eğitimi" etkinliğimize hepiniz davetlisiniz.\n\n🗓 Tarih: 17 - 18 Aralık\n⏰ Saat: 17.45 - 20.20\n📍 Yer: Bilgisayar mühendisliği Z-23\n\nKayıt Formu: https://forms.gle/koSt4NGV3myhBuHS6\n\nKayıt formunu doldurarak aramıza katılabilirsiniz\, etkinlikte görüşmek üzere! 🎉\n\nhttps://www.instagram.com/p/DgvMvfMI8j8/
+URL:https://www.instagram.com/p/DgvMvfMI8j8/
+LOCATION:Bilgisayar mühendisliği Z-23
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg2t4F-BPnH-2026-12-18@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Müzik ve Sanat Topluluğu – Elektrik Gece
+DESCRIPTION:18 Aralık Cuma günü “Elektrik Gece” etkinliğimize herkesi bekliyoruzz⚡️\n\nPaylaşacağımız dosyadan (wp grubumuzdan linki de bulabilirsiniz) istediğiniz şarkılara dahil olabilir ve şarkı ekleyebilirsiniz. Aynı zevklere sahip olduğunuz kişilerin şarkılarına katılmaktan çekinmeyin 🎤🎶\n\nAkustik etkinliğimiz bu etkinlikten sonra da aynı şekilde devam edecektir.\n\nhttps://www.instagram.com/p/Dg2t4F-BPnH/
+URL:https://www.instagram.com/p/Dg2t4F-BPnH/
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg-WAsjCLWu-2026-12-19@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261219T100000
+DTEND;TZID=Europe/Istanbul:20261219T120000
+SUMMARY:İnovatif Zanaat ve Disiplinlerarası Araştırmalar Topluluğu – Metamatter Atölyesi
+DESCRIPTION:🌟İnovatif Zanaat ve Disiplinlerarası Araştırmalar Topluluğu (İNDA) olarak\, ileri dönüşüm (upcycling) ve dijital üretimi bir araya getirdiğimiz uygulamalı METAMATTER 0.2 atölyesine davetlisiniz!\n\n Bu atölyede laboratuvarımızdaki artan filamentleri\, kullanılmayan 3D baskıları ve geri dönüştürülebilir malzemeleri yeniden hayal ederek onlara ikinci bir hayat veriyoruz. Mevcut 3D baskıları strüktürel taban olarak kullanacak\; 3D baskı\, vakum şekillendirme (vacuum forming) ve biyomalzemeler ile yeni parçalar entegre edeceğiz. Odak noktamız fonksiyonel aydınlatma elemanları olsa da\, kendi özgün tasarım fikirlerini hayata geçirmek isteyen herkese açık uçlu bir deneyim alanı sunuyoruz. \n\nEtkinlik GTU101 ve GTU110 kapsamındadır.\n\n📅 Tarih: 19 Aralık 2026\, Cumartesi\n🕙 Saat: 10:00\n📍 Yer: Gebze Teknik Ün\n\nhttps://www.instagram.com/p/Dg-WAsjCLWu/
+URL:https://www.instagram.com/p/Dg-WAsjCLWu/
+LOCATION:Gebze Teknik Üniversitesi\, Mimarlık Fakültesi N Blok – Responsive Ground Researc
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg20qPKoIX7-2026-12-19@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261219T130000
+DTEND;TZID=Europe/Istanbul:20261219T160000
+SUMMARY:Gastronomi Topluluğu – Makarna Yapımı Atölyesi
+DESCRIPTION:🍝 GTÜ Gastro ile Makarna Atölyesi!\n\nYeni lezzetler keşfetmek ve mutfaktaki yaratıcılığımızı ortaya çıkarmak için buluşuyoruz! ✨\n\nPWB Waffle Şişli’de gerçekleştireceğimiz Makarna Yapımı Atölyesi’nde Şef Nurdan Gürtepe eşliğinde kendi makarnalarımızı hazırlayacak\, peynir dolgulu ve kremalı mantar sosuyla servis edilen makarnalarımızın tadını çıkaracağız. ☺️\n\nEtkinliğimiz boyunca çay ve çeşitli kurabiye ikramlarımız eşliğinde keyifli vakit geçireceğiz. 🤎\n\n📅 19 Aralık\, Cumartesi\n🕐 13.00 – 16.00\n📍 PWB Waffle Şişli\n\nEtkinliğimiz ücretlidir ve kontenjanımız sınırlıdır! Katılım ücreti ve kayıt için bio’muzdaki linke göz atabilirsiniz.\n\nHepinizi aramızda görmek için sabırsızlanıyoruz! 💚\n\n———\n\n🍝 Pasta Making Workshop with GTU Gastro!\n\nWe’re getting together to discover new flavors and unleash our cr\n\nhttps://www.instagram.com/p/Dg20qPKoIX7/
+URL:https://www.instagram.com/p/Dg20qPKoIX7/
+LOCATION:PWB Waffle Şişli
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg-Z3Roo4rK-2026-12-19@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Google Geliştirici Topluluğu – DevFest İstanbul
+DESCRIPTION:19 Aralık Cumartesi günü Wyndham Grand İstanbul Levent’te gerçekleşecek DevFest İstanbul için GDG on Campus GTÜ aracılığıyla ücretsiz bilet başvurularımız başladı.\n\nYazılım\, yapay zeka\, bulut teknolojileri ve mobil geliştirme alanlarında oturumların yer alacağı etkinliğe katılım tamamen ücretsiz ve herkese açıktır.\n\n📅 Tarih: 19 Aralık Cumartesi\n📍 Mekan: Wyndham Grand İstanbul Levent\n\nBaşvuru ve Bilgilendirme:\n• Biletlerimiz sınırlı sayıdadır ve başvurular form doldurma sırasına göre değerlendirilecektir.\n• Başvurusu onaylanan katılımcılara biletleri e-posta üzerinden iletilecektir. Süreç boyunca gelen kutunuzu ve spam (gereksiz) klasörünüzü kontrol etmeyi unutmayın.\n• Kontenjan dolduğu için onaylanmayan başvurulara ayrıca dönüş yapılmayacaktır.\n\nBaşvuru formuna profilimizdeki (biyografidek\n\nhttps://www.instagram.com/p/Dg-Z3Roo4rK/
+URL:https://www.instagram.com/p/Dg-Z3Roo4rK/
+LOCATION:Wyndham Grand İstanbul Levent
+END:VEVENT
+BEGIN:VEVENT
+UID:DhGMs_Ujd5A-2026-12-19@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IEEE Topluluğu – Openlab Laboratuvar Gezileri
+DESCRIPTION:IEEE GTÜ olarak\, GTÜ BİOS VE MBGClub iş birliğiyle düzenlediğimiz OPENLAB 8 başlıyor! 🎉\n\n​İki gün boyunca okulumuzda\;\n🧬 Biyomühendislik\n⚛️ Fizik\n🧪 Kimya Mühendisliği\n🦠 Moleküler Biyoloji ve Genetik\n🔬 Nanoteknoloji Enstitüsü\n✈️ Uçak Mühendisliği\nlaboratuvarları öğrencilere açılıyor!\n\n​Bilim ve ilham dolu iki gün seni bekliyor! ✨\n\n​📍Biyomühendislik Binası\n📆 19-20 Aralık\n\n​🔗 BIO'daki katılım formunu doldurmayı unutma!\n\n#SeninHayalinSeninGeleceğin #IEEE #GTÜ #OPENLAB\n\nhttps://www.instagram.com/p/DhGMs_Ujd5A/
+URL:https://www.instagram.com/p/DhGMs_Ujd5A/
+LOCATION:Biyomühendislik Binası
+END:VEVENT
+BEGIN:VEVENT
+UID:DhGMs_Ujd5A-2026-12-20@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:IEEE Topluluğu – Openlab Laboratuvar Gezileri
+DESCRIPTION:IEEE GTÜ olarak\, GTÜ BİOS VE MBGClub iş birliğiyle düzenlediğimiz OPENLAB 8 başlıyor! 🎉\n\n​İki gün boyunca okulumuzda\;\n🧬 Biyomühendislik\n⚛️ Fizik\n🧪 Kimya Mühendisliği\n🦠 Moleküler Biyoloji ve Genetik\n🔬 Nanoteknoloji Enstitüsü\n✈️ Uçak Mühendisliği\nlaboratuvarları öğrencilere açılıyor!\n\n​Bilim ve ilham dolu iki gün seni bekliyor! ✨\n\n​📍Biyomühendislik Binası\n📆 19-20 Aralık\n\n​🔗 BIO'daki katılım formunu doldurmayı unutma!\n\n#SeninHayalinSeninGeleceğin #IEEE #GTÜ #OPENLAB\n\nhttps://www.instagram.com/p/DhGMs_Ujd5A/
+URL:https://www.instagram.com/p/DhGMs_Ujd5A/
+LOCATION:Biyomühendislik Binası
+END:VEVENT
+BEGIN:VEVENT
+UID:DhApJG3oN1r-2026-12-21@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261221T180000
+DTEND;TZID=Europe/Istanbul:20261221T200000
+SUMMARY:Gastronomi Topluluğu – Movie Night ve Quiz Night
+DESCRIPTION:🎬 GTÜ Gastro & GTÜ Sinema ile Movie Night & Quiz Night!\n\nSinema ve gastronomiyi bir araya getirdiğimiz keyifli bir akşam için buluşuyoruz! ✨\n\nBu etkinliğimizde mutfak dünyasının heyecanını ve yoğun temposunu konu alan Boiling Point filmini birlikte izleyecek\, ardından filmle ilgili eğlenceli bir Quiz Night ile bilgimizi ve dikkatimizi yarıştıracağız. 🍿\n\nQuiz Night sonunda ilk 3 kişiyi birbirinden güzel ödüller bekliyor! Ayrıca etkinlik boyunca çeşitli ikramlarımız da olacaktır. 💛\n\n📅 21 Aralık\, Pazartesi\n🕕 18.00\n📍 Bilgisayar Mühendisliği Binası\, Z-23\n\nHepinizi aramızda görmek için sabırsızlanıyoruz! 💚\n\n———\n\n🎬 Movie Night & Quiz Night with GTU Gastro & GTU Cinema!\n\nWe’re bringing cinema and gastronomy together for a fun-filled evening! ✨\n\nThis time\, we’ll be watching Boiling Point\, a film th\n\nhttps://www.instagram.com/p/DhApJG3oN1r/
+URL:https://www.instagram.com/p/DhApJG3oN1r/
+LOCATION:Bilgisayar Mühendisliği Binası\, Z-23
+END:VEVENT
+BEGIN:VEVENT
+UID:Dg8RA_JjbNP-2026-12-23@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Savunma Teknolojileri Topluluğu – Savunma Sanayii Zirvesi
+DESCRIPTION:2026–2027 dönemine GTÜ Savunma Teknolojileri Topluluğu olarak Merkez Amfi 2’de gerçekleştirdiğimiz tanışma buluşmasıyla başladık.\n\nYeni dönemde özgün AR-GE projeleri\, yarışma takımları\, teknik eğitimler ve 23 Aralık’ta Marmara Üniversitesi RTE Külliyesi’nde düzenlenecek Savunma Sanayii Zirvesi ile sahada aktif olacağız. Yolun henüz başında olsak da birlikte üretmeye\, öğrenmeye ve büyümeye hazırız.\n\nBu keyifli başlangıçta ikramlarıyla yanımızda olan Tandır Fırın’a (tandirfirin) ve aramıza katılan tüm arkadaşlarımıza teşekkür ederiz. Takımlara ve komitelere katılmak için profilimizdeki bağlantıdan başvurabilirsin.\n\n#GTUSAT #SavunmaTeknolojileri #GebzeTeknikUniversitesi #GTU #SavunmaSanayii\n\nhttps://www.instagram.com/p/Dg8RA_JjbNP/
+URL:https://www.instagram.com/p/Dg8RA_JjbNP/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhM_JNfKgQp-2026-12-23@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Matematik Topluluğu – Hepsiburada Gebze Teknik Gezisi
+DESCRIPTION:🚀 Hepsiburada Gebze Teknik Gezisi!\n\nMatematik Kulübü olarak e-ticaret ve lojistik süreçlerini yerinde keşfetmek için Hepsiburada’ya gidiyoruz! 📦\n\n📅 23 Aralık Çarşamba\n👥 Kontenjan 15 kişiyle sınırlıdır.\n🚌 Ulaşım bireysel olarak sağlanacaktır.\n\nKatılmak isteyenler başvuru formunu doldurmayı unutmasın!\n\n🔗 Başvuru Formu:https://forms.gle/sAnAH8aNgxqmDCd16\n\nhttps://www.instagram.com/p/DhM_JNfKgQp/
+URL:https://www.instagram.com/p/DhM_JNfKgQp/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhTZJDHhOpc-2026-12-24@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261224T170000
+DTEND;TZID=Europe/Istanbul:20261224T190000
+SUMMARY:Türk Dünyası Gençlik Topluluğu – Dünya Türk Dili Ailesi Günü Programı
+DESCRIPTION:Dünya Türk Dili Ailesi Günü’nde Buluşuyoruz!\n\n​Türkçe bizim ortak sesimiz ve hafızamız. Bu özel günde dilimizi sadece geçmişiyle değil\, bugünü ve geleceğiyle de ele alıyoruz. Mühendislikten tarihe\, arşiv mirasından yüksek teknolojiye uzanan çok yönlü bir program hazırladık. Etkinlik boyunca şiir dinletileri\, bilgi yarışması\, oyunlar ve ikramlar da bizimle olacaktır. Alanında değerli üç konuşmacımızı sizlerle buluşturmaktan büyük mutluluk duyuyoruz.\n\n​🎙️ Konuşmacılarımız:\n\n​🔹 Arş. Gör. Osman Giray Oğuzman\nLisansını İTÜ Makina Mühendisliği bölümünde tamamladı. Yüksek lisansını ise İTÜ Uçak ve Uzay Mühendisliği’nde bitirdi. Belçika’da araştırma yüksek lisansı yaptı. Şu an doktora çalışmalarına devam ediyor. Aynı zamanda GTÜ Uçak Mühendisliği Bölümü’nde Araştırma Görevlisi ve Buzlanma Araştırm\n\nhttps://www.instagram.com/p/DhTZJDHhOpc/
+URL:https://www.instagram.com/p/DhTZJDHhOpc/
+LOCATION:Merkez Amfi
+END:VEVENT
+BEGIN:VEVENT
+UID:DhTM3mclSFC-2026-12-24@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261224T171500
+DTEND;TZID=Europe/Istanbul:20261224T191500
+SUMMARY:Siber Güvenlik Topluluğu – Yapay Zeka ile Sıfırdan Web Sitesi Kurma Atölyesi
+DESCRIPTION:Siteni yayına almaya hazır mısın? 🌐\n\nPortfolyon\, projen ya da girişimin için Mehmet Doruk Memik ile sıfırdan bir web sitesi kuruyoruz. Boş sayfadan başlıyor\, yapay zekayla üretiyor\, tasarımı ve içeriği tamamlayıp siteyi yayına alıyoruz. Hepsi uygulamalı.\n\n📅 24 Aralık Perşembe\n🕔 17.15\n📍 İşletme Binası\n\n#gtucyber #gtü #gebzetekniküniversitesi #websitesi #yapayzeka\n\nhttps://www.instagram.com/p/DhTM3mclSFC/
+URL:https://www.instagram.com/p/DhTM3mclSFC/
+LOCATION:İşletme Binası
+END:VEVENT
+BEGIN:VEVENT
+UID:DhPecJ9ttnw-2026-12-27@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:⏳ Son tarih: IEEE Topluluğu – Winter Camp Başvurusu
+DESCRIPTION:Winter Camp ile geleceğin bankacılığını keşfet! Dijital becerilerini geliştir\, global bir bakış açısı kazan ve kurumsal hayata hazırlan.\n\nAlanında uzman isimlerle bir araya geleceğin\, interaktif eğitimlerle kendini geliştireceğin bu deneyimde kariyerine güçlü bir başlangıç yap! 💙\n\n🎓 Üniversite 1. ve 2. sınıf öğrencilerine özel\n💻 Online\n⏳ 2 hafta\n📜 Sertifikalı eğitim programı\n📅 Program Tarihleri: 25 Ocak – 5 Şubat 2027\n📌 Son Başvuru Tarihi: 27 Aralık\n\nGeleceğine yön vermek için link anbeankampus bio’da\, hemen başvur!\n\nYeteneklerin parladığı yere davetlisin! ✨\n\nhttps://www.instagram.com/p/DhPecJ9ttnw/
+URL:https://www.instagram.com/p/DhPecJ9ttnw/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DhTBvcmNM4B-2026-12-30@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;TZID=Europe/Istanbul:20261230T100000
+DTEND;TZID=Europe/Istanbul:20261230T120000
+SUMMARY:IEEE Topluluğu – TEFAŞ A.Ş. Teknik Gezisi
+DESCRIPTION:🏭 TEFAŞ A.Ş. Teknik Gezisi\n\n30 Aralık Çarşamba günü saat 10.00'da\, TEFAŞ A.Ş. üretim tesislerine teknik gezi düzenliyoruz! 🙌🏻\n\nBu gezide\; üretim süreçlerini ve endüstriyel otomasyon sistemlerini yakından tanıma\, gerçek iş ortamını gözlemleme ve mühendislik uygulamaları hakkında bilgi edinme fırsatı yakalayacaksın! ⚙️\n\n📅 30 Aralık 2026 Çarşamba\n🕙 10.00 – 12.30\n\n🔗Kontenjan sınırlıdır\, BIO'daki linki doldurmayı unutma!\n\n#SeninHayalinSeninGeleceğin #IEEE #GTÜ #WIE\n\nhttps://www.instagram.com/p/DhTBvcmNM4B/
+URL:https://www.instagram.com/p/DhTBvcmNM4B/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhdJyTaivKs-2027-01-01@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:⏳ Son tarih: Savunma Teknolojileri Topluluğu – Teknik Takım Kaptanlığı Başvurusu
+DESCRIPTION:​Büyük projeler\, ilk adımı atan liderlerle başlar. 🚀\n​GTÜ Savunma Teknolojileri Topluluğu olarak 2026–2027 döneminde dört kritik alanda sahaya çıkacak teknik takımlarımızın Takım Kaptanlarını arıyoruz:\n​• Jet Motoru Tasarımı (TEKNOFEST)\n• Çip Tasarımı (TEKNOFEST)\n• Havacılıkta Yapay Zekâ ve Veri Analitiği (TEKNOFEST)\n• Mikro Turbojet (AR-GE)\n​Bölüm ayrımı gözetmeksizin\; ekibine liderlik etmeye hazır\, üretme tutkusu yüksek tüm GTÜ öğrencilerini bekliyoruz.\n​🔗 Başvuru linki biyografimizde ve hikayemizde!\n⏳ Son başvuru: 01.01.2027\n​#GTÜ #GTÜSAT #TEKNOFEST #SavunmaTeknolojileri #Mühendislik\n\nhttps://www.instagram.com/p/DhdJyTaivKs/
+URL:https://www.instagram.com/p/DhdJyTaivKs/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhGYLnngeH--2027-01-15@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:⏳ Son tarih: Yapı Kulübü – Beton Kano Yarışması Takım Başvurusu
+DESCRIPTION:Betondan kendi kanonu tasarlamaya\, döküp suya indirmeye hazır mısın? 🛶⚡\n\nYapı Kulübü olarak İTÜ Beton Kano Yarışması’nda üniversitemizi temsil edecek takımımızı kuruyoruz! \n\nSıfırdan bir kano tasarlamaktan laboratuvarda kendi hafif betonumuzu geliştirmeye\, kalıp ve döküm sürecinden yarışma gününe kadar birlikte üreteceğimiz dinamik takım arkadaşlarımızı arıyoruz. \n\nTasarım\, analiz\, laboratuvar ya da üretim tarafında yer almak isteyen İnşaat Mühendisliği\, Mimarlık ve farklı disiplinlerden tüm arkadaşlarımızı bekliyoruz!\n\n🎯 Kimler Başvurabilir: İnşaat Mühendisliği ve Mimarlık olmak üzere tüm sınıflardan öğrenciler \n\n🛠️ Süreçte Neler Var: 3D tasarım\, yapısal analiz\, hafif beton tasarımı\, kalıp & döküm ve yarışma etabı \n\n📅 Son Başvuru Tarihi: 15.01.2027\n\nTakımımızda yerini almak ve bu serüvene\n\nhttps://www.instagram.com/p/DhGYLnngeH-/
+URL:https://www.instagram.com/p/DhGYLnngeH-/
+END:VEVENT
+BEGIN:VEVENT
+UID:DhPecJ9ttnw-2027-01-25@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:IEEE Topluluğu – Winter Camp Eğitim Programı
+DESCRIPTION:Winter Camp ile geleceğin bankacılığını keşfet! Dijital becerilerini geliştir\, global bir bakış açısı kazan ve kurumsal hayata hazırlan.\n\nAlanında uzman isimlerle bir araya geleceğin\, interaktif eğitimlerle kendini geliştireceğin bu deneyimde kariyerine güçlü bir başlangıç yap! 💙\n\n🎓 Üniversite 1. ve 2. sınıf öğrencilerine özel\n💻 Online\n⏳ 2 hafta\n📜 Sertifikalı eğitim programı\n📅 Program Tarihleri: 25 Ocak – 5 Şubat 2027\n📌 Son Başvuru Tarihi: 27 Aralık\n\nGeleceğine yön vermek için link anbeankampus bio’da\, hemen başvur!\n\nYeteneklerin parladığı yere davetlisin! ✨\n\nhttps://www.instagram.com/p/DhPecJ9ttnw/
+URL:https://www.instagram.com/p/DhPecJ9ttnw/
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:DhPecJ9ttnw-2027-02-05@iyte-takvim
+DTSTAMP:20261231T120835Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:IEEE Topluluğu – Winter Camp Eğitim Programı
+DESCRIPTION:Winter Camp ile geleceğin bankacılığını keşfet! Dijital becerilerini geliştir\, global bir bakış açısı kazan ve kurumsal hayata hazırlan.\n\nAlanında uzman isimlerle bir araya geleceğin\, interaktif eğitimlerle kendini geliştireceğin bu deneyimde kariyerine güçlü bir başlangıç yap! 💙\n\n🎓 Üniversite 1. ve 2. sınıf öğrencilerine özel\n💻 Online\n⏳ 2 hafta\n📜 Sertifikalı eğitim programı\n📅 Program Tarihleri: 25 Ocak – 5 Şubat 2027\n📌 Son Başvuru Tarihi: 27 Aralık\n\nGeleceğine yön vermek için link anbeankampus bio’da\, hemen başvur!\n\nYeteneklerin parladığı yere davetlisin! ✨\n\nhttps://www.instagram.com/p/DhPecJ9ttnw/
+URL:https://www.instagram.com/p/DhPecJ9ttnw/
+LOCATION:Online
+END:VEVENT
+END:VCALENDAR
