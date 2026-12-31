@@ -366,5 +366,61 @@
     "aciklanamayan": []
    }
   }
+ },
+ {
+  "zaman": "2026-12-31T04:44+03:00",
+  "sorulan": 116,
+  "okunan": 99,
+  "en_yuksek_kullanim": 47,
+  "yarida_kaldi": null,
+  "okunamayan": [
+   "iytehaydos",
+   "iyte__kat",
+   "iztechmath",
+   "iyteanthropo",
+   "tog.iyte",
+   "iyte_sehirciliktoplulugu",
+   "vortech.ultimate",
+   "iyte_econ",
+   "iytekorekultur",
+   "makerssocietyiztech",
+   "iytemuzikbilim",
+   "iyteokculuk",
+   "tarih_toplulugu_iyte",
+   "iyte_ft",
+   "iyte_atak",
+   "iytegencyesilay",
+   "iytewindsurf"
+  ],
+  "sorunlu": {},
+  "son_7_gun": {
+   "ikisinde_de": 52,
+   "aciklamasi_farkli": [
+    "iyteches DhU0FfxhZ65",
+    "iztech.cybersec DhYKJ-Ejbon"
+   ],
+   "apify_kacirmis": [
+    "ieeeiyte.ea DhZxEYcjo5S",
+    "ieeeiyte.ea DhlI88ciEzU"
+   ],
+   "apify_taramasindan_sonra": 0,
+   "api_goremedi": {
+    "hesap_okunamiyor": [
+     "iyte_econ DhU2xn4gpL_",
+     "iytehaydos DhaxvzRCkwk",
+     "iytehaydos DhikyN9MsPP",
+     "vortech.ultimate DhkNZgIsx15"
+    ],
+    "ortak_gonderi": [
+     "deununsesi DhfPpLiBdmh",
+     "ieeeiyte.comsoc DhVJFufxwY3",
+     "ieeeiyte.emb Dhk48SYxa5h",
+     "ieuracing DhXd5PellMq",
+     "profdryusufbaran DhX5NDLDSpj",
+     "profdryusufbaran DhXpExzJI-v"
+    ],
+    "aciklanamayan": []
+   }
+  }
  }
 ]
