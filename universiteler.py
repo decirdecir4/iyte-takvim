@@ -48,6 +48,10 @@ UNIVERSITELER = [
      "renk": {"ana": ("#4f46e5", "#847eed"), "acik": ("#847eed", "#a9a5f2"), "koyu": ("#3f38b7", "#6c67c2")}, "ornek": "#4f46e5"},
     {"slug": "gtu", "kisa": "GTÜ", "ad": "Gebze Teknik Üniversitesi", "sehir": "Kocaeli", "ara": "gebze technical university",
      "renk": {"ana": ("#0f766e", "#4d9a94"), "acik": ("#579f9a", "#82b8b4"), "koyu": ("#0c5e58", "#3f7e79")}, "ornek": "#0f766e"},
+    {"slug": "bilkent", "kisa": "Bilkent", "rozet": "BİL", "ad": "Bilkent Üniversitesi", "sehir": "Ankara", "ara": "ihsan doğramacı bilkent university",
+     "renk": {"ana": ("#2563eb", "#789ef3"), "acik": ("#6692f1", "#a0bbf7"), "koyu": ("#1e4fbc", "#6282c7")}, "ornek": "#2563eb"},
+    {"slug": "koc", "kisa": "Koç", "rozet": "KÜ", "ad": "Koç Üniversitesi", "sehir": "İstanbul", "ara": "ku koc university",
+     "renk": {"ana": ("#9f1239", "#c36c84"), "acik": ("#bc5974", "#d598a9"), "koyu": ("#7f0e2e", "#a0596c")}, "ornek": "#9f1239"},
 ]
 # Bütün üniversitelerin bir arada göründüğü ana sayfa: hiçbir üniversitenin rengi olmayan koyu gri
 ANA_RENK = {"ana": ("#3a3f4a", "#8a92a3"), "acik": ("#646b7a", "#a9b0bf"), "koyu": ("#23262e", "#6d7586")}
