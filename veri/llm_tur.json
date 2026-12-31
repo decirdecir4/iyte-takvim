@@ -2723,6 +2723,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "DgiP9-OqFJP-2026-12-14": {
+  "tur": "Yarışma",
+  "baslik": "Yılbaşı Fotoğraf Turnuvası Son Gönderme",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DgiP9-OqFJP-2026-12-31": {
+  "tur": "Yarışma",
+  "baslik": "Yılbaşı Fotoğraf Turnuvası Bitişi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DgiR2IOKF9--2026-12-06": {
   "tur": "Konser & Sahne",
   "baslik": "Bilişim Ödülleri Töreni",
@@ -3297,6 +3309,12 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "TEDxKHAS: Tuba Ünsal Söyleşisi",
   "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DgphmhLKJca-2026-12-27": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Koordinatör Alımları Başvurusu",
+  "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
  "Dgpj5fqOLr8-2026-12-09": {
@@ -4773,6 +4791,18 @@
   "tur": "Söyleşi & Seminer",
   "baslik": "Prof. Alkan Kabakçıoğlu ile İstatistiksel Fizik Söyleşisi",
   "model": "gemini-4-hydrogen",
+  "surum": 2
+ },
+ "DhBDNNrIy76-2026-12-24": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Analog Fotoğrafçılık ve Arşiv Çalışması",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhBDNNrIy76-2026-12-30": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Analog Fotoğrafçılık ve Arşiv Çalışması",
+  "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
  "DhBF9k4RfSL-2026-12-17": {
@@ -7283,6 +7313,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dhk0a4MIeU5-2027-02-14": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Unilever Future Leaders Programme Başvurusu",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "Dhk48SYxa5h-2027-01-05": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Moleküler Biyoloji ve Genetik 101",
@@ -7292,6 +7328,12 @@
  "Dhk6XgQg1_b-2027-02-14": {
   "tur": "Başvuru & İlan",
   "baslik": "Unilever Future Leaders Programme Başvurusu",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhk7GcYR9H6-2027-01-01": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Kitap Çekilişi Son Katılım",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
