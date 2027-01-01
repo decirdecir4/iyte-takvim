@@ -8470,5 +8470,11 @@
   "baslik": "Bansko Gezisi Çekilişi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
+ },
+ "DhnJNy9Rolv-2027-01-06": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Kartpostal Atölyesi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
  }
 }
