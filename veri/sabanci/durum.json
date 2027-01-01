@@ -2,7 +2,7 @@
  "son_gonderi": {
   "css.sabanci": "2026-12-19",
   "ea.sabanciuni": "2026-12-11",
-  "eik_sabanci": "2026-12-26",
+  "eik_sabanci": "2026-12-31",
   "feminist.sabanci": "2026-12-11",
   "ieeesabanci": "2026-12-26",
   "iessabanci": "2026-12-31",
@@ -30,35 +30,35 @@
   "vegansabanci": "2026-12-21"
  },
  "son_sorulan": {
-  "css.sabanci": "2026-12-31",
+  "css.sabanci": "2027-01-01",
   "ea.sabanciuni": "2026-12-31",
-  "eik_sabanci": "2026-12-31",
+  "eik_sabanci": "2027-01-01",
   "feminist.sabanci": "2026-12-31",
-  "ieeesabanci": "2026-12-31",
-  "iessabanci": "2026-12-31",
+  "ieeesabanci": "2027-01-01",
+  "iessabanci": "2027-01-01",
   "irdpsabanci": "2026-12-31",
-  "kulupcins": "2026-12-31",
-  "muzikussabanci": "2026-12-31",
+  "kulupcins": "2027-01-01",
+  "muzikussabanci": "2027-01-01",
   "radyo.su": "2026-12-31",
-  "sabancibkfk": "2026-12-31",
-  "sabanciedebiyatkulubu": "2026-12-31",
+  "sabancibkfk": "2027-01-01",
+  "sabanciedebiyatkulubu": "2027-01-01",
   "sabanciggk": "2026-12-31",
   "sabancimotorsports": "2026-12-31",
   "sabancirunclub": "2026-12-31",
-  "seahawks.ultimate": "2026-12-31",
+  "seahawks.ultimate": "2027-01-01",
   "su.rover": "2026-12-31",
   "su_dance": "2026-12-31",
-  "su_gastro": "2026-12-31",
-  "sudosk": "2026-12-31",
+  "su_gastro": "2027-01-01",
+  "sudosk": "2027-01-01",
   "suins_sabanci": "2026-12-31",
-  "sumunazara": "2026-12-31",
+  "sumunazara": "2027-01-01",
   "suoyunculari": "2026-12-31",
   "supundits": "2026-12-31",
-  "susnowsabanci": "2026-12-31",
+  "susnowsabanci": "2027-01-01",
   "sutjek": "2026-12-31",
-  "suvoa_sabanci": "2026-12-31",
+  "suvoa_sabanci": "2027-01-01",
   "suwellclub": "2026-12-31",
-  "vegansabanci": "2026-12-31"
+  "vegansabanci": "2027-01-01"
  },
  "okunamayan": [
   "ea.sabanciuni",
@@ -68,5 +68,5 @@
   "supundits"
  ],
  "ilk_tarama": "2026-12-31",
- "son_tarama": "2026-12-31T14:54:32+03:00"
+ "son_tarama": "2027-01-01T14:01:50+03:00"
 }
