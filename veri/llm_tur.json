@@ -8476,5 +8476,35 @@
   "baslik": "Kartpostal Atölyesi",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
+ },
+ "DhnqOGIImD3-2027-01-30": {
+  "tur": "Başvuru & İlan",
+  "baslik": "Harvard HSIL Hackathon Son Başvurusu",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhnqOGIImD3-2027-04-16": {
+  "tur": "Yarışma",
+  "baslik": "Harvard HSIL Hackathon - 1. Gün",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhnqOGIImD3-2027-04-17": {
+  "tur": "Yarışma",
+  "baslik": "Harvard HSIL Hackathon - 2. Gün",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhntfoVIzyT-2027-01-07": {
+  "tur": "Konser & Sahne",
+  "baslik": "Yılın Yıldızları Ödül Töreni",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhnwii-iPiy-2027-01-02": {
+  "tur": "Atölye & Eğitim",
+  "baslik": "Birlikte Ders Çalışma Etkinliği",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
  }
 }
