@@ -9431,6 +9431,18 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dhp3BGVCJjn-2027-01-01": {
+  "tur": "Diğer",
+  "baslik": "Uluslararası Siyaset ve Dönem Başkanlıkları Günü",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "Dhp3BGVCJjn-2027-02-28": {
+  "tur": "Diğer",
+  "baslik": "Geçici Genel Sekreterlik Görevi",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhpjqeZovcl-2027-02-14": {
   "tur": "Başvuru & İlan",
   "baslik": "UFLP 2027 Başvuruları",
