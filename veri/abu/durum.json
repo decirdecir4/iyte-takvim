@@ -20,29 +20,29 @@
   "tdgkabun": "2025-12-09"
  },
  "son_sorulan": {
-  "abu.espor": "2027-01-01",
-  "abu.hukuktoplulugu": "2026-12-30",
+  "abu.espor": "2027-01-02",
+  "abu.hukuktoplulugu": "2027-01-02",
   "abu.muzik": "2027-01-01",
   "abu.sft": "2027-01-01",
-  "abu_arcdes": "2026-12-30",
-  "abuhakveombudsmanlik": "2026-12-30",
+  "abu_arcdes": "2027-01-02",
+  "abuhakveombudsmanlik": "2027-01-02",
   "abukariyertoplulugu": "2026-12-30",
   "abun.munazara": "2026-12-30",
-  "abunpsikoloji": "2027-01-01",
-  "abuperspektif": "2027-01-01",
+  "abunpsikoloji": "2027-01-02",
+  "abuperspektif": "2027-01-02",
   "abusosyalsorumluluk": "2027-01-01",
-  "abuyelkenvesusporlari": "2026-12-30",
+  "abuyelkenvesusporlari": "2027-01-02",
   "ankarabilimunigfb": "2026-12-30",
   "dataplus.ankarabilim": "2026-12-30",
   "gdscankarabilim": "2026-12-30",
-  "ieeeankarabilim": "2027-01-01",
-  "medya_abu": "2026-12-30",
-  "tdgkabun": "2026-12-30"
+  "ieeeankarabilim": "2027-01-02",
+  "medya_abu": "2027-01-02",
+  "tdgkabun": "2027-01-02"
  },
  "okunamayan": [
   "abu.sft",
   "ankarabilimunigfb"
  ],
  "ilk_tarama": "2026-12-30",
- "son_tarama": "2027-01-01T14:00:50+03:00"
+ "son_tarama": "2027-01-02T13:21:37+03:00"
 }

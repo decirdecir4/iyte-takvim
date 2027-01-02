@@ -5237,6 +5237,12 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dgx7RtyTUPu-2026-12-14": {
+  "tur": "Toplantı",
+  "baslik": "Tanışma ve Yeni Dönem Toplantısı",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DgxEcUJtEPX-2026-12-11": {
   "tur": "Söyleşi & Seminer",
   "baslik": "Bilişim Teknolojileri Zirvesi",
@@ -9443,9 +9449,27 @@
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  },
+ "Dhp4-1pBuUm-2027-02-06": {
+  "tur": "Söyleşi & Seminer",
+  "baslik": "Kimya Bilim ve Sektör Günleri",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
  "DhpjqeZovcl-2027-02-14": {
   "tur": "Başvuru & İlan",
   "baslik": "UFLP 2027 Başvuruları",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhqWMgKHo7G-2027-02-06": {
+  "tur": "Sosyal Sorumluluk",
+  "baslik": "Küba ile Dayanışma Etkinliği",
+  "model": "gemini-3.5-flash-lite",
+  "surum": 2
+ },
+ "DhqXCknxSBi-2027-01-06": {
+  "tur": "Toplantı",
+  "baslik": "Komite Toplantısı",
   "model": "gemini-3.5-flash-lite",
   "surum": 2
  }
